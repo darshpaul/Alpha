@@ -34,6 +34,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE_SLOT: ${{ github.event.inputs.slot }}
+          PYTHONUNBUFFERED: "1"
         run: python pipeline.py
 
       - name: Commit updated edition
@@ -41,5 +42,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add editions.json seen_ids.json feedback.json taste_profile.txt 2>/dev/null || true
-          git diff --staged --quiet || git commit -m "Publish edition $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "Publish edition $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase origin main
+            git push
+          fi

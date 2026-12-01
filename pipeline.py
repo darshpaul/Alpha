@@ -24,27 +24,74 @@ WRITER_MODEL = os.getenv("WRITER_MODEL", "gemini-3.8-flash")
 FALLBACK_MODEL = os.getenv("FALLBACK_MODEL", "gemini-3.5-flash-lite")
 EMBED_MODEL = os.getenv("EMBED_MODEL", "gemini-embedding-001")
 
-client = genai.Client()
+HTTP_HEADERS = {"User-Agent": "FrontierNews/1.0 (+https://github.com/darshpaul/Alpha)"}
 
-def generate_with_retry(model: str, contents, config=None, fallback_model: str | None = None):
-    models = [model] + ([fallback_model] if fallback_model and fallback_model != model else [])
+
+def _build_client() -> genai.Client:
+    try:
+        return genai.Client(
+            http_options=types.HttpOptions(
+                timeout=45_000,
+                retry_options=types.HttpRetryOptions(
+                    attempts=2,
+                    initial_delay=1.5,
+                    max_delay=5.0,
+                ),
+            )
+        )
+    except Exception:
+        return genai.Client()
+
+
+client = _build_client()
+_UNHEALTHY_MODELS: set[str] = set()
+
+
+def generate_with_retry(
+    model: str,
+    contents,
+    config=None,
+    fallback_model: str | None = None,
+    validator=None,
+):
+    candidates = [model] + ([fallback_model] if fallback_model and fallback_model != model else [])
+    models = [m for m in candidates if m not in _UNHEALTHY_MODELS] or [candidates[-1]]
     last_err = None
-    for m in models:
-        for attempt, delay in enumerate((0, 4, 10, 20), start=1):
+
+    for idx, m in enumerate(models):
+        has_fallback = idx < len(models) - 1
+        delays = (0, 3) if has_fallback else (0, 3, 8, 16)
+        for attempt, delay in enumerate(delays, start=1):
             if delay:
                 time.sleep(delay)
             try:
                 kwargs = {"model": m, "contents": contents}
                 if config is not None:
                     kwargs["config"] = config
-                return client.models.generate_content(**kwargs)
-            except (errors.ServerError, errors.APIError) as e:
+                res = client.models.generate_content(**kwargs)
+                if not getattr(res, "text", None):
+                    raise RuntimeError(f"Empty response text from {m}")
+                if validator is not None:
+                    validator(res.text)
+                return res
+            except Exception as e:
                 last_err = e
                 code = getattr(e, "code", None)
-                if code not in (429, 500, 502, 503, 504):
+                if isinstance(e, errors.APIError) and code in (401, 403):
                     raise
-                print(f"[warn] {m} returned {code} on attempt {attempt}; retrying...")
-        print(f"[warn] {m} exhausted retries; trying fallback if available...")
+                if isinstance(e, errors.APIError) and code in (400, 404) and not has_fallback:
+                    raise
+                label = f"HTTP {code}" if code else type(e).__name__
+                print(
+                    f"[warn] {m} failed ({label}) on attempt {attempt}/{len(delays)}: {e}",
+                    flush=True,
+                )
+        if has_fallback:
+            _UNHEALTHY_MODELS.add(m)
+            print(
+                f"[warn] Marking {m} unhealthy for this run; switching to {models[idx + 1]}...",
+                flush=True,
+            )
     raise last_err
 
 class TriageScore(BaseModel):
@@ -69,7 +116,7 @@ class EditorialArticle(BaseModel):
 
 def fetch_hf_daily_papers(limit: int = 25) -> list[dict]:
     url = "https://huggingface.co/api/daily_papers"
-    r = httpx.get(url, timeout=20)
+    r = httpx.get(url, timeout=20, follow_redirects=True, headers=HTTP_HEADERS)
     r.raise_for_status()
     items = []
     for entry in r.json()[:limit]:
@@ -93,10 +140,12 @@ def fetch_hf_daily_papers(limit: int = 25) -> list[dict]:
 
 def fetch_arxiv(query: str, domain_hint: str, max_results: int = 20) -> list[dict]:
     url = (
-        f"http://export.arxiv.org/api/query?search_query={query}"
+        f"https://export.arxiv.org/api/query?search_query={query}"
         f"&sortBy=submittedDate&sortOrder=descending&max_results={max_results}"
     )
-    feed = feedparser.parse(url)
+    r = httpx.get(url, timeout=20, follow_redirects=True, headers=HTTP_HEADERS)
+    r.raise_for_status()
+    feed = feedparser.parse(r.text)
     items = []
     for e in feed.entries:
         abstract = " ".join(e.summary.split())
@@ -115,7 +164,9 @@ def fetch_arxiv(query: str, domain_hint: str, max_results: int = 20) -> list[dic
     return items
 
 def fetch_rss(url: str, source_name: str, domain_hint: str, limit: int = 15) -> list[dict]:
-    feed = feedparser.parse(url)
+    r = httpx.get(url, timeout=20, follow_redirects=True, headers=HTTP_HEADERS)
+    r.raise_for_status()
+    feed = feedparser.parse(r.text)
     items = []
     for e in feed.entries[:limit]:
         link = e.get("link", "")
@@ -133,18 +184,27 @@ def fetch_rss(url: str, source_name: str, domain_hint: str, limit: int = 15) -> 
         })
     return items
 
+def _safe_fetch(label: str, fn, *args) -> list[dict]:
+    try:
+        items = fn(*args)
+        print(f"[info] Fetched {len(items)} items from {label}.", flush=True)
+        return items
+    except Exception as e:
+        print(f"[warn] Feed {label} failed ({type(e).__name__}: {e}); continuing...", flush=True)
+        return []
+
 def gather_candidates(slot: Literal["10AM", "8PM"]) -> list[dict]:
     candidates = []
     if slot == "10AM":
-        candidates += fetch_hf_daily_papers(25)
-        candidates += fetch_arxiv("cat:q-fin.TR+OR+cat:q-fin.MF+OR+cat:q-fin.PM+OR+cat:q-fin.EC", "Finance", 20)
-        candidates += fetch_rss("https://www.bis.org/doclist/wppubls.rss", "BIS", "Finance", 10)
-        candidates += fetch_rss("https://www.federalregister.gov/api/v1/documents.rss?conditions%5Btype%5D%5B%5D=RULE", "Federal Register", "Politics", 10)
+        candidates += _safe_fetch("HF Daily Papers", fetch_hf_daily_papers, 25)
+        candidates += _safe_fetch("arXiv q-fin", fetch_arxiv, "cat:q-fin.TR+OR+cat:q-fin.MF+OR+cat:q-fin.PM+OR+cat:q-fin.EC", "Finance", 20)
+        candidates += _safe_fetch("BIS", fetch_rss, "https://www.bis.org/doclist/wppubls.rss", "BIS", "Finance", 10)
+        candidates += _safe_fetch("Federal Register", fetch_rss, "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Btype%5D%5B%5D=RULE", "Federal Register", "Politics", 10)
     else:
-        candidates += fetch_rss("https://www.nber.org/rss/new.xml", "NBER", "Econ", 20)
-        candidates += fetch_arxiv("cat:econ.GN+OR+cat:econ.TH", "Econ", 15)
-        candidates += fetch_rss("https://philpapers.org/rss/social-and-political-philosophy.xml", "PhilPapers", "Politics", 15)
-        candidates += fetch_hf_daily_papers(15)
+        candidates += _safe_fetch("NBER", fetch_rss, "https://www.nber.org/rss/new.xml", "NBER", "Econ", 20)
+        candidates += _safe_fetch("arXiv econ", fetch_arxiv, "cat:econ.GN+OR+cat:econ.TH", "Econ", 15)
+        candidates += _safe_fetch("PhilPapers", fetch_rss, "https://philpapers.org/rss/social-and-political-philosophy.xml", "PhilPapers", 15)
+        candidates += _safe_fetch("HF Daily Papers", fetch_hf_daily_papers, 15)
 
     seen = set(json.loads(SEEN_PATH.read_text())) if SEEN_PATH.exists() else set()
     unique = {}
@@ -156,8 +216,24 @@ def gather_candidates(slot: Literal["10AM", "8PM"]) -> list[dict]:
 def embed_texts(texts: list[str]) -> list[list[float]]:
     if not texts:
         return []
-    res = client.models.embed_content(model=EMBED_MODEL, contents=texts)
-    return [e.values for e in res.embeddings]
+    out: list[list[float]] = []
+    for start in range(0, len(texts), 50):
+        chunk = texts[start : start + 50]
+        last_err = None
+        for attempt, delay in enumerate((0, 3, 8), start=1):
+            if delay:
+                time.sleep(delay)
+            try:
+                res = client.models.embed_content(model=EMBED_MODEL, contents=chunk)
+                out.extend(e.values for e in res.embeddings)
+                last_err = None
+                break
+            except Exception as e:
+                last_err = e
+                print(f"[warn] embed_content failed on attempt {attempt}: {e}", flush=True)
+        if last_err is not None:
+            raise last_err
+    return out
 
 def cosine_sim(a: np.ndarray, b: np.ndarray) -> float:
     denom = np.linalg.norm(a) * np.linalg.norm(b)
@@ -235,6 +311,7 @@ CANDIDATES:
             response_schema=TriageBatch,
             temperature=0.2,
         ),
+        validator=TriageBatch.model_validate_json,
     )
     batch = TriageBatch.model_validate_json(res.text)
     return {s.id: s for s in batch.scores}
@@ -261,8 +338,9 @@ Abstract: {paper['abstract']}"""
             temperature=0.3,
         ),
         fallback_model=FALLBACK_MODEL,
+        validator=EditorialArticle.model_validate_json,
     )
-    time.sleep(1.5)
+    time.sleep(1.0)
     art = EditorialArticle.model_validate_json(res.text)
     return {
         "id": paper["id"],
@@ -279,9 +357,10 @@ Abstract: {paper['abstract']}"""
 def run_edition(slot: Literal["10AM", "8PM"]):
     candidates = gather_candidates(slot)
     if not candidates:
-        print("No new candidates found.")
+        print("No new candidates found.", flush=True)
         return
 
+    print(f"[info] Scoring and triaging {len(candidates)} unique candidates for {slot}...", flush=True)
     feedback = load_feedback()
     taste_scores = score_taste(candidates, feedback)
     taste_rules = maybe_refresh_taste_constitution(feedback)
@@ -311,7 +390,20 @@ def run_edition(slot: Literal["10AM", "8PM"]):
     if wildcards:
         winners.append(wildcards[0][2])
 
-    articles = [synthesize_article(p) for p in winners]
+    if not winners:
+        print("No candidates passed triage.", flush=True)
+        return
+
+    articles = []
+    for idx, p in enumerate(winners, start=1):
+        print(f"[info] Synthesizing article {idx}/{len(winners)}: {p['id']}...", flush=True)
+        try:
+            articles.append(synthesize_article(p))
+        except Exception as e:
+            print(f"[warn] Skipping {p['id']} after synthesis failure: {e}", flush=True)
+
+    if not articles:
+        raise RuntimeError("All candidate syntheses failed.")
 
     pst = dt.timezone(dt.timedelta(hours=-8))
     today_label = dt.datetime.now(pst).strftime("%m %d %y")
@@ -323,7 +415,7 @@ def run_edition(slot: Literal["10AM", "8PM"]):
     seen = set(json.loads(SEEN_PATH.read_text())) if SEEN_PATH.exists() else set()
     seen.update(a["id"] for a in articles)
     SEEN_PATH.write_text(json.dumps(sorted(seen)))
-    print(f"Published {len(articles)} articles for {today_label} {slot}.")
+    print(f"Published {len(articles)} articles for {today_label} {slot}.", flush=True)
 
 if __name__ == "__main__":
     force = os.getenv("FORCE_SLOT", "").strip()
