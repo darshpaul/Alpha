@@ -1,5 +1,6 @@
 import os
 import json
+import time
 import hashlib
 import datetime as dt
 from pathlib import Path
@@ -10,7 +11,7 @@ import feedparser
 import numpy as np
 from pydantic import BaseModel
 from google import genai
-from google.genai import types
+from google.genai import types, errors
 
 DATA_DIR = Path(".")
 EDITIONS_PATH = DATA_DIR / "editions.json"
@@ -20,9 +21,31 @@ SEEN_PATH = DATA_DIR / "seen_ids.json"
 
 TRIAGE_MODEL = os.getenv("TRIAGE_MODEL", "gemini-3.5-flash-lite")
 WRITER_MODEL = os.getenv("WRITER_MODEL", "gemini-3.8-flash")
+FALLBACK_MODEL = os.getenv("FALLBACK_MODEL", "gemini-3.5-flash-lite")
 EMBED_MODEL = os.getenv("EMBED_MODEL", "gemini-embedding-001")
 
 client = genai.Client()
+
+def generate_with_retry(model: str, contents, config=None, fallback_model: str | None = None):
+    models = [model] + ([fallback_model] if fallback_model and fallback_model != model else [])
+    last_err = None
+    for m in models:
+        for attempt, delay in enumerate((0, 4, 10, 20), start=1):
+            if delay:
+                time.sleep(delay)
+            try:
+                kwargs = {"model": m, "contents": contents}
+                if config is not None:
+                    kwargs["config"] = config
+                return client.models.generate_content(**kwargs)
+            except (errors.ServerError, errors.APIError) as e:
+                last_err = e
+                code = getattr(e, "code", None)
+                if code not in (429, 500, 502, 503, 504):
+                    raise
+                print(f"[warn] {m} returned {code} on attempt {attempt}; retrying...")
+        print(f"[warn] {m} exhausted retries; trying fallback if available...")
+    raise last_err
 
 class TriageScore(BaseModel):
     id: str
@@ -179,7 +202,7 @@ def maybe_refresh_taste_constitution(feedback: list[dict]) -> str:
     prompt = f"""Distill the reader's intellectual taste into 6 razor-sharp bullet rules (3 'Seek', 3 'Reject') for filtering frontier research.
 LIKED:\n{chr(10).join(likes)}
 DISLIKED:\n{chr(10).join(dislikes)}"""
-    res = client.models.generate_content(model=TRIAGE_MODEL, contents=prompt)
+    res = generate_with_retry(model=TRIAGE_MODEL, contents=prompt)
     TASTE_PATH.write_text(res.text.strip())
     return res.text.strip()
 
@@ -204,7 +227,7 @@ READER TASTE CONSTITUTION:
 CANDIDATES:
 {json.dumps(payload)}"""
 
-    res = client.models.generate_content(
+    res = generate_with_retry(
         model=TRIAGE_MODEL,
         contents=prompt,
         config=types.GenerateContentConfig(
@@ -229,7 +252,7 @@ Authors: {paper['authors']}
 Source: {paper['source']}
 Abstract: {paper['abstract']}"""
 
-    res = client.models.generate_content(
+    res = generate_with_retry(
         model=WRITER_MODEL,
         contents=prompt,
         config=types.GenerateContentConfig(
@@ -237,7 +260,9 @@ Abstract: {paper['abstract']}"""
             response_schema=EditorialArticle,
             temperature=0.3,
         ),
+        fallback_model=FALLBACK_MODEL,
     )
+    time.sleep(1.5)
     art = EditorialArticle.model_validate_json(res.text)
     return {
         "id": paper["id"],
