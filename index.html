@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="FRONTIER" />
+  <meta name="theme-color" content="#EBEBEB" />
+  <title>FRONTIER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #EBEBEB;
+      --ink: #161616;
+      --body: #262626;
+      --muted: #8A8A8A;
+      --faint: #A8A8A8;
+      --rule: #D6D6D6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 14px;
+      line-height: 1.45;
+      letter-spacing: -0.01em;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 460px;
+      margin: 0 auto;
+      padding: calc(env(safe-area-inset-top, 0px) + 42px) 22px calc(env(safe-area-inset-bottom, 0px) + 64px);
+    }
+    .topbar {
+      display: flex;
+      align-items: baseline;
+      gap: 22px;
+      margin-bottom: 34px;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+    button {
+      background: none;
+      border: none;
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      padding: 0;
+      text-align: left;
+    }
+    .muted { color: var(--muted); }
+    .active { color: var(--ink); font-weight: 500; }
+    .slots { display: flex; gap: 16px; }
+    .list { display: flex; flex-direction: column; gap: 15px; }
+    .headline-btn {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      width: 100%;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    .headline-btn:hover { opacity: 0.65; }
+    .vote-mark { color: var(--muted); font-size: 12px; flex-shrink: 0; }
+    .utility {
+      margin-top: 34px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .utility button:hover { color: var(--ink); }
+    .reader-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 24px;
+      font-size: 12.5px;
+    }
+    .depth-toggle { display: flex; gap: 14px; }
+    .article-title {
+      font-size: 14.5px;
+      font-weight: 500;
+      line-height: 1.45;
+      margin-bottom: 8px;
+    }
+    .article-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .art-box { margin-bottom: 22px; }
+    .art-box img {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      filter: grayscale(100%) contrast(1.06);
+      display: block;
+    }
+    .art-caption {
+      font-size: 11px;
+      color: var(--faint);
+      margin-top: 6px;
+    }
+    .article-body {
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--body);
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 26px;
+    }
+    .source-link {
+      display: inline-block;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-decoration: none;
+      margin-bottom: 28px;
+    }
+    .source-link:hover { color: var(--ink); }
+    .reader-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      padding-top: 14px;
+      border-top: 1px solid var(--rule);
+    }
+    .footer-group { display: flex; align-items: center; gap: 16px; }
+    .vote-btn { font-size: 14px; color: var(--muted); padding: 2px 4px; }
+    .vote-btn.active { color: var(--ink); font-weight: 500; }
+    .sync-status { font-size: 11.5px; color: var(--faint); }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(235, 235, 235, 0.96);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 48px 22px;
+      z-index: 50;
+      overflow-y: auto;
+    }
+    .modal { width: 100%; max-width: 460px; }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      font-size: 13px;
+    }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+    .field input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--rule);
+      padding: 6px 0;
+      font: inherit;
+      font-size: 13px;
+      color: var(--ink);
+      outline: none;
+    }
+    .field input:focus { border-bottom-color: var(--ink); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="app"></div>
+
+  <script>
+    const FALLBACK_DATA = {
+      editions: {
+        "11 30 26": {
+          "10AM": [
+            {
+              id: "preview:1",
+              headline: "Run publish.yml to load live frontier alpha",
+              domain: "AI",
+              source: "System",
+              authors: "FRONTIER Pipeline",
+              url: "https://arxiv.org",
+              motif: "engraving printing press",
+              brief: [
+                "This placeholder appears until editions.json is generated by pipeline.py via GitHub Actions.",
+                "Trigger the Publish Edition workflow in your repository to populate live 10AM and 8PM editions."
+              ],
+              expanded: [
+                "This placeholder appears until editions.json is generated by pipeline.py via GitHub Actions.",
+                "Once live, 10AM editions pull tactical alpha from Hugging Face Daily Papers, arXiv q-fin, BIS Working Papers, and Federal Register rules.",
+                "8PM editions pull structural alpha from NBER, arXiv econ, PhilPapers, and cross-domain deep dives.",
+                "Use the + and - controls below to train your personal embedding taste filter and LLM constitution.",
+                "Configure your GitHub Personal Access Token under Sync on the home screen to persist votes across devices."
+              ]
+            }
+          ],
+          "8PM": []
+        }
+      }
+    };
+
+    const state = {
+      data: FALLBACK_DATA,
+      date: "",
+      slot: "10AM",
+      domain: "All",
+      view: "home", // home | reader | archive
+      articleIndex: 0,
+      depth: localStorage.getItem("frontier_depth") || "brief",
+      votes: JSON.parse(localStorage.getItem("frontier_votes") || "{}"),
+      syncCfg: JSON.parse(localStorage.getItem("frontier_sync") || '{"repo":"","branch":"main","token":""}'),
+      syncStatus: "",
+      showSyncModal: false,
+      artCache: {}
+    };
+
+    async function init() {
+      try {
+        const res = await fetch("./editions.json?t=" + Date.now());
+        if (res.ok) {
+          const json = await res.json();
+          if (json && json.editions && Object.keys(json.editions).length) {
+            state.data = json;
+          }
+        }
+      } catch (_) {}
+      const dates = Object.keys(state.data.editions).sort().reverse();
+      state.date = dates[0] || "";
+      const slots = state.data.editions[state.date] || {};
+      state.slot = (slots["8PM"] && slots["8PM"].length && new Date().getHours() >= 15) ? "8PM" : "10AM";
+      render();
+    }
+
+    function currentArticles() {
+      const list = (state.data.editions[state.date] && state.data.editions[state.date][state.slot]) || [];
+      return state.domain === "All" ? list : list.filter(a => a.domain === state.domain);
+    }
+
+    async function fetchArt(motif) {
+      if (!motif || state.artCache[motif] !== undefined) return;
+      state.artCache[motif] = null;
+      try {
+        const url = `https://api.artic.edu/api/v1/artworks/search?q=${encodeURIComponent(motif)}&query[term][is_public_domain]=true&fields=id,title,artist_title,image_id&limit=3`;
+        const r = await fetch(url);
+        const j = await r.json();
+        const hit = (j.data || []).find(d => d.image_id);
+        if (hit) {
+          state.artCache[motif] = {
+            src: `https://www.artic.edu/iiif/2/${hit.image_id}/full/843,/0/default.jpg`,
+            caption: [hit.title, hit.artist_title].filter(Boolean).join(" — ")
+          };
+          render();
+        }
+      } catch (_) {}
+    }
+
+    async function castVote(article, voteVal) {
+      const prev = state.votes[article.id];
+      if (prev === voteVal) {
+        delete state.votes[article.id];
+      } else {
+        state.votes[article.id] = voteVal;
+      }
+      localStorage.setItem("frontier_votes", JSON.stringify(state.votes));
+      state.syncStatus = state.syncCfg.token ? "syncing..." : "local";
+      render();
+
+      if (state.syncCfg.token && state.syncCfg.repo) {
+        await syncFeedbackToGitHub(article, state.votes[article.id] || 0);
+      }
+    }
+
+    async function syncFeedbackToGitHub(article, voteVal) {
+      const { repo, branch, token } = state.syncCfg;
+      const api = `https://api.github.com/repos/${repo}/contents/feedback.json`;
+      const headers = {
+        Authorization: `Bearer ${token}`,
+        Accept: "application/vnd.github+json",
+        "Content-Type": "application/json"
+      };
+      try {
+        let sha = null;
+        let existing = [];
+        const getRes = await fetch(`${api}?ref=${encodeURIComponent(branch || "main")}`, { headers });
+        if (getRes.ok) {
+          const file = await getRes.json();
+          sha = file.sha;
+          existing = JSON.parse(atob(file.content.replace(/\n/g, "")));
+        }
+        const idx = existing.findIndex(f => f.id === article.id);
+        if (voteVal === 0) {
+          if (idx !== -1) existing.splice(idx, 1);
+        } else {
+          const entry = {
+            ...(idx !== -1 ? existing[idx] : {}),
+            id: article.id,
+            headline: article.headline,
+            domain: article.domain,
+            summary: (article.brief || []).join(" "),
+            vote: voteVal,
+            ts: new Date().toISOString()
+          };
+          if (idx !== -1) existing[idx] = entry;
+          else existing.push(entry);
+        }
+        const putRes = await fetch(api, {
+          method: "PUT",
+          headers,
+          body: JSON.stringify({
+            message: `Feedback: ${article.id} (${voteVal})`,
+            content: btoa(unescape(encodeURIComponent(JSON.stringify(existing, null, 2)))),
+            branch: branch || "main",
+            ...(sha ? { sha } : {})
+          })
+        });
+        state.syncStatus = putRes.ok ? "synced" : "sync err";
+      } catch (_) {
+        state.syncStatus = "sync err";
+      }
+      render();
+    }
+
+    function render() {
+      const app = document.getElementById("app");
+      let html = `
+        <div class="topbar">
+          <button class="${state.view === 'archive' ? 'active' : ''}" onclick="toggleArchive()">${state.date}</button>
+          <div class="slots">
+            <button class="${state.slot === '10AM' && state.view !== 'archive' ? 'active' : 'muted'}" onclick="setSlot('10AM')">10AM</button>
+            <button class="${state.slot === '8PM' && state.view !== 'archive' ? 'active' : 'muted'}" onclick="setSlot('8PM')">8PM</button>
+          </div>
+        </div>
+      `;
+
+      if (state.view === "archive") {
+        const dates = Object.keys(state.data.editions).sort().reverse();
+        html += `<div class="list">` + dates.map(d =>
+          `<button class="headline-btn" onclick="selectDate('${d}')"><span>${d}</span></button>`
+        ).join("") + `</div>`;
+      } else if (state.view === "reader") {
+        const list = currentArticles();
+        const art = list[state.articleIndex];
+        if (!art) { state.view = "home"; return render(); }
+        fetchArt(art.motif);
+        const img = state.artCache[art.motif];
+        const paras = state.depth === "expanded" ? (art.expanded || art.brief) : (art.brief || []);
+        const v = state.votes[art.id] || 0;
+
+        html += `
+          <div class="reader-nav">
+            <button class="muted" onclick="goHome()">← Back</button>
+            <div class="depth-toggle">
+              <button class="${state.depth === 'brief' ? 'active' : 'muted'}" onclick="setDepth('brief')">Brief</button>
+              <button class="${state.depth === 'expanded' ? 'active' : 'muted'}" onclick="setDepth('expanded')">Expanded</button>
+            </div>
+          </div>
+          <div class="article-title">${art.headline}</div>
+          <div class="article-meta">${art.domain} · ${art.source} · ${art.authors}</div>
+          ${img ? `<div class="art-box"><img src="${img.src}" alt="" /><div class="art-caption">${img.caption}</div></div>` : ""}
+          <div class="article-body">${paras.map(p => `<p>${p}</p>`).join("")}</div>
+          <a class="source-link" href="${art.url}" target="_blank" rel="noopener">Read paper ↗</a>
+          <div class="reader-footer">
+            <div class="footer-group">
+              <button onclick="stepArticle(-1)" ${state.articleIndex === 0 ? 'disabled style="opacity:0.3"' : ''}>Prev</button>
+              <button onclick="stepArticle(1)" ${state.articleIndex >= list.length - 1 ? 'disabled style="opacity:0.3"' : ''}>Next</button>
+            </div>
+            <div class="footer-group">
+              <span class="sync-status">${state.syncStatus}</span>
+              <button class="vote-btn ${v === 1 ? 'active' : ''}" onclick="voteCurrent(1)">+</button>
+              <button class="vote-btn ${v === -1 ? 'active' : ''}" onclick="voteCurrent(-1)">−</button>
+            </div>
+          </div>
+        `;
+      } else {
+        const list = currentArticles();
+        html += `<div class="list">` + (list.length ? list.map((a, i) => {
+          const v = state.votes[a.id];
+          const mark = v === 1 ? "+" : v === -1 ? "−" : "";
+          return `<button class="headline-btn" onclick="openArticle(${i})"><span>${a.headline}</span><span class="vote-mark">${mark}</span></button>`;
+        }).join("") : `<div class="muted">No stories in this edition.</div>`) + `</div>`;
+
+        const domains = ["All", "AI", "Econ", "Finance", "Politics"];
+        html += `
+          <div class="utility">
+            ${domains.map(d => `<button class="${state.domain === d ? 'active' : ''}" onclick="setDomain('${d}')">${d}</button>`).join("")}
+            <button onclick="openSyncModal()">Sync</button>
+          </div>
+        `;
+      }
+
+      if (state.showSyncModal) {
+        html += `
+          <div class="modal-backdrop">
+            <div class="modal">
+              <div class="modal-head">
+                <span class="active">GitHub Feedback Sync</span>
+                <button class="muted" onclick="closeSyncModal()">Close</button>
+              </div>
+              <div class="field">
+                <label>Repository (owner/repo)</label>
+                <input id="cfg-repo" value="${state.syncCfg.repo || ''}" placeholder="username/frontier-news" />
+              </div>
+              <div class="field">
+                <label>Branch</label>
+                <input id="cfg-branch" value="${state.syncCfg.branch || 'main'}" />
+              </div>
+              <div class="field">
+                <label>Fine-grained PAT (Contents: Read & Write)</label>
+                <input id="cfg-token" type="password" value="${state.syncCfg.token || ''}" placeholder="github_pat_..." />
+              </div>
+              <button class="active" onclick="saveSyncModal()">Save</button>
+            </div>
+          </div>
+        `;
+      }
+
+      app.innerHTML = html;
+    }
+
+    window.toggleArchive = () => { state.view = state.view === "archive" ? "home" : "archive"; render(); };
+    window.selectDate = (d) => { state.date = d; state.view = "home"; render(); };
+    window.setSlot = (s) => { state.slot = s; state.view = "home"; render(); };
+    window.setDomain = (d) => { state.domain = d; render(); };
+    window.openArticle = (i) => { state.articleIndex = i; state.view = "reader"; state.syncStatus = ""; window.scrollTo(0, 0); render(); };
+    window.goHome = () => { state.view = "home"; render(); };
+    window.setDepth = (d) => { state.depth = d; localStorage.setItem("frontier_depth", d); render(); };
+    window.stepArticle = (delta) => { state.articleIndex += delta; state.syncStatus = ""; window.scrollTo(0, 0); render(); };
+    window.voteCurrent = (val) => { const art = currentArticles()[state.articleIndex]; if (art) castVote(art, val); };
+    window.openSyncModal = () => { state.showSyncModal = true; render(); };
+    window.closeSyncModal = () => { state.showSyncModal = false; render(); };
+    window.saveSyncModal = () => {
+      state.syncCfg = {
+        repo: document.getElementById("cfg-repo").value.trim(),
+        branch: document.getElementById("cfg-branch").value.trim() || "main",
+        token: document.getElementById("cfg-token").value.trim()
+      };
+      localStorage.setItem("frontier_sync", JSON.stringify(state.syncCfg));
+      state.showSyncModal = false;
+      render();
+    };
+
+    init();
+  </script>
+</body>
+</html>
