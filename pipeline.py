@@ -31,11 +31,9 @@ def _build_client() -> genai.Client:
     try:
         return genai.Client(
             http_options=types.HttpOptions(
-                timeout=45_000,
+                timeout=30_000,
                 retry_options=types.HttpRetryOptions(
-                    attempts=2,
-                    initial_delay=1.5,
-                    max_delay=5.0,
+                    attempts=1,
                 ),
             )
         )

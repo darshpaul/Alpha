@@ -21,6 +21,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -41,7 +43,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add editions.json seen_ids.json feedback.json taste_profile.txt 2>/dev/null || true
+          for f in editions.json seen_ids.json feedback.json taste_profile.txt; do
+            if [ -f "$f" ]; then
+              git add "$f"
+            fi
+          done
           if ! git diff --staged --quiet; then
             git commit -m "Publish edition $(date -u +'%Y-%m-%d %H:%M UTC')"
             git pull --rebase origin main
