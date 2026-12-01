@@ -164,6 +164,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 01 26": {
+      "10AM": [
+        {
+          "id": "hf:2611.41846",
+          "headline": "Autonomous coding agents solve robotic fine manipulation",
+          "domain": "AI",
+          "source": "arXiv / HF (13\u2191)",
+          "authors": "Zekai Li, Jiayi Yu, Jinlu Zhang",
+          "url": "https://arxiv.org/abs/2611.41846",
+          "motif": "clockmaker workbench engraving",
+          "brief": [
+            "Vision-language model robotic agents fail at fine-grained manipulation due to millimeter-level perception deficits and unstable contact control. Human engineering currently bridges this gap task by task, capping scalability.",
+            "Harness squared deploys an off-the-shelf coding agent to autonomously build task-specific visuomotor skills and visual localizers via reinforcement learning experts in simulation, eliminating manual engineering."
+          ],
+          "expanded": [
+            "General-purpose robotic agents driven by vision-language models dominate broad benchmarks but stall out on contact-rich, millimeter-precise manipulation tasks. While prompt engineering and skill libraries optimize high-level sequencing, they cannot compensate for fundamental perceptual blur and unstable contact physics. These missing capabilities require specialized training, which historically demands intensive human engineering for every new task.",
+            "The authors introduce Harness squared, a system where a standardized coding agent automates the entire engineering pipeline. Operating in simulation without task-specific prompt customization, the agent constructs targeted visuomotor skills for unmanageable execution stages and visual localizers for precise perception. Underlying skills are acquired through reinforcement learning from expert demonstrations, completely bypassing manual reward shaping.",
+            "Evaluated across eight fine-grained RoboDojo benchmarks, Harness squared elevates average task success from the previous best of thirty-eight point five percent to sixty-nine point zero percent. Furthermore, on physical dual-arm hardware utilizing zero real-world demonstrations, the system outperforms a vision-language-action model trained on one hundred real-world demonstrations per insertion task.",
+            "This architecture shifts the robotics bottleneck from hardware tuning and manual reward design to autonomous code generation and simulation fidelity. By delegating the creation of low-level control policies and localizers to an LLM-based coding agent, researchers can decouple high-level semantic planning from low-level physical execution without increasing human supervision.",
+            "The framework enables zero-shot physical deployment of complex manipulation routines previously locked behind extensive data collection and imitation learning. It breaks the dependency on human-crafted task heuristics, signaling a transition toward self-improving robotic agents that autonomously synthesize their own execution primitives."
+          ]
+        },
+        {
+          "id": "hf:2611.35456",
+          "headline": "Nested bitstreams enable efficient video model memory",
+          "domain": "AI",
+          "source": "arXiv / HF (11\u2191)",
+          "authors": "Ahmadreza Jeddi, Enming Zhang, Jasper Gerigk",
+          "url": "https://arxiv.org/abs/2611.35456",
+          "motif": "engraved nested boxes",
+          "brief": [
+            "Visual tokens in streaming vision-language models compress significantly along their feature dimensions with minimal downstream accuracy loss. Under fixed memory constraints, trading raw precision for extended temporal coverage preserves critical historical context.",
+            "Memryoshka implements a training-free adaptive memory system using nested bitstreams. A uniform price per bit allocates storage dynamically across frames, tokens, and precision tiers, allowing historical representations to truncate cleanly without re-evaluating past video segments."
+          ],
+          "expanded": [
+            "Standard streaming vision-language models struggle with long-horizon tasks due to the prohibitive memory footprint of uncompressed visual tokens. Existing mitigation strategies drop frames or merge tokens at fixed precisions, creating rigid bottlenecks that discard crucial historical details or overwhelm context windows prematurely.",
+            "The authors introduce Memryoshka, an adaptive-fidelity memory architecture that eliminates the need for retraining. Visual representations are structured as nested bitstreams where initial prefixes capture coarse semantics and subsequent bits restore fine-grained spatial and temporal fidelity.",
+            "Operating under a shared marginal price per bit, the system dynamically optimizes storage allocation across frames, tokens, and precision levels. On standard long-video benchmarks, Memryoshka matches the exact average accuracy of uncapped full-precision memory baselines.",
+            "Crucially, this performance parity is achieved using a persistent storage footprint of just 7.2 megabytes. This represents a roughly one-thousand-fold reduction compared to the raw memory required to store one hour of uncompressed visual tokens.",
+            "The mechanism breaks the traditional tradeoff between temporal horizon and feature depth in streaming perception pipelines. By enabling progressive truncation of stored codes without historical revisitation, it unlocks real-time, low-memory video understanding for edge devices and resource-constrained environments."
+          ]
+        },
+        {
+          "id": "hf:2611.41862",
+          "headline": "Sampler Replay Fixes Train Inference Mismatch",
+          "domain": "AI",
+          "source": "arXiv / HF (11\u2191)",
+          "authors": "Milad Aghajohari, Kamran Chitsaz, Sarath Chandar",
+          "url": "https://arxiv.org/abs/2611.41862",
+          "motif": "engraved brass mechanism",
+          "brief": [
+            "Reinforcement learning with verifiable rewards suffers from train inference mismatch because optimization targets the trainer rather than the inference sampler. Sampler Replay inverts this paradigm by optimizing the sampler directly through the retention of hidden states and logits during training.",
+            "By replaying sampler artifacts through the trainer forward pass, the algorithm eliminates gradient distortion caused by quantization and staleness. Mathematical proof confirms that prior heuristic methods such as Score Centering represent degenerate subsets of this unified replay framework."
+          ],
+          "expanded": [
+            "Train inference mismatch degrades reinforcement learning performance in verifiable reward settings because standard pipelines optimize the trainer model while deployment relies on a distinct, often quantized sampler. This architectural divergence introduces systematic gradient errors during policy updates.",
+            "The authors introduce Sampler Replay, an algorithm that stores hidden states, logits, and routing decisions generated during sampler rollouts. These artifacts are replayed directly inside the trainer forward pass to reconstruct the exact gradient landscape experienced by the inference engine.",
+            "Empirical evaluations across multiple model scales and tasks demonstrate that Sampler Replay stabilizes optimization under severe degradation vectors, including weight quantization, activation compression, KV cache constraints, and policy staleness, outperforming standard off-policy baselines.",
+            "Theoretical analysis establishes that Sampler Replay generalizes several previously isolated mitigation techniques. Specifically, Score Centering is mathematically proven to be a constrained special case of Sampler Replay where only logit vectors are preserved and replayed.",
+            "This mechanism enables the reliable deployment of aggressive quantization schemes in reasoning models without sacrificing alignment stability. It bridges the gap between efficient inference hardware constraints and high precision reward optimization."
+          ]
+        },
+        {
+          "id": "bis:21b5212651",
+          "headline": "Chinese import demand drives global inflation divergence",
+          "domain": "Econ",
+          "source": "BIS",
+          "authors": "Gabriel Zelpo",
+          "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
+          "motif": "heavy iron anchor",
+          "brief": [
+            "Domestic structural shocks in China generate divergent global inflation trajectories across 56 economies over the period spanning 2007 to 2025.",
+            "Bayesian structural vector autoregression isolates domestic Chinese demand and supply shocks, tracking international transmission channels via local projections."
+          ],
+          "expanded": [
+            "Global inflation responses to Chinese economic shocks depend fundamentally on whether the shock originates from domestic demand or domestic supply.",
+            "Methodology relies on a sign-restricted Bayesian SVAR to isolate internal Chinese disturbances from wider global shocks, paired with panel local projections across fifty-six distinct economies.",
+            "Quantitative findings indicate that Chinese demand expansions generate positive inflation pressures internationally, whereas supply-side shocks produce contrasting transmission mechanisms.",
+            "Second-order implications reveal that traditional models treating Chinese economic output as a homogenous deflationary force fail to capture contemporary price transmission dynamics.",
+            "This research breaks conventional assumptions regarding import-led price stability and enables more precise forecasting of cross-border macroeconomic spillovers."
+          ]
+        },
+        {
+          "id": "bis:a93e3875a0",
+          "headline": "Tail events degrade public trust in monetary policy",
+          "domain": "Econ",
+          "source": "BIS",
+          "authors": "Jasmine Xiao",
+          "url": "https://www.bis.org/publications/working-paper-1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events",
+          "motif": "storm over desolate landscape",
+          "brief": [
+            "Public misperceptions of central bank reaction functions during rare economic shocks amplify macroeconomic volatility and distort stabilization efforts. When extreme tail events occur, private agents conflate price surges with policy inaction, driving up inflation expectations and generating perverse output spikes.",
+            "Using a dynamic stochastic general equilibrium model and US vector autoregression data, the research proves that agents misinterpret large adverse oil shocks as evidence of weak monetary tightening. This cognitive friction anchors higher inflation expectations and alters standard transmission mechanisms."
+          ],
+          "expanded": [
+            "Monetary policy transmission relies heavily on accurate public comprehension of central bank reaction functions. However, during rare and severe tail events that fall outside historical experience, incomplete information regarding both shock distributions and policy parameters leads to systematic misperceptions that actively destabilize economic outcomes.",
+            "The author constructs a dynamic stochastic general equilibrium model where households and firms simultaneously learn about monetary responses and shock structures by observing macro aggregates. This framework is paired with a nonlinear vector autoregression model using US data to isolate how shock magnitude alters policy credibility and inflation dynamics.",
+            "Quantitative findings indicate that large adverse supply shocks cause agents to severely underestimate the central bank's inflation response. Because extreme shocks are statistically rare, agents misinterpret the resulting price increases as proof of a passive monetary stance, which unanchors inflation expectations and temporarily pushes output above trend.",
+            "These cognitive feedback loops create second-order persistence in macroeconomic variables. Rather than recognizing the transitory nature of the exogenous shock and the counteracting policy stance, agents bake the perceived policy failure into their forward-looking pricing and wage-setting behaviors.",
+            "This dynamic breaks standard central bank communication models during crises and highlights the urgent need for preemptive narrative control. If the public systematically underestimates policy aggressiveness during black swan events, standard interest rate levers lose efficacy and require disproportionate tightening to re-anchor expectations."
+          ]
+        },
+        {
+          "id": "hf:2611.41506",
+          "headline": "Diffusion transformer feedback optimizes latent space training",
+          "domain": "AI",
+          "source": "arXiv / HF (34\u2191)",
+          "authors": "Andrey Chugunov, Maksim Nakhodnov, Aibek Alanov",
+          "url": "https://arxiv.org/abs/2611.41506",
+          "motif": "engraved printing plate",
+          "brief": [
+            "External vision encoders historically provided representation supervision for latent diffusion models, creating dependency on models like DINO. GuaVAE eliminates external dependencies by using the diffusion transformer itself as a supervision source.",
+            "The method aligns trainable diffusion transformer features with classifier-free guidance signals from a frozen network, backpropagating the loss directly into the variational autoencoder encoder to produce generation-optimized latents."
+          ],
+          "expanded": [
+            "Latent diffusion models require structured latent spaces to generate high-fidelity images. Prior optimization techniques relied on frozen self-supervised encoders to shape these spaces, decoupling representation learning from the generative architecture itself.",
+            "GuaVAE introduces an end-to-end training pipeline where a trainable diffusion transformer receives supervision from classifier-free guidance features extracted at low noise levels from a frozen pretrained network. This alignment loss is backpropagated through the diffusion model directly to update the variational autoencoder encoder weights.",
+            "Quantitative evaluations on ImageNet at 256 by 256 resolution demonstrate a gFID of 3.73 without classifier-free guidance, surpassing existing self-contained baselines and DINO-guided representation alignment methods. When employing classifier-free guidance during inference, the model achieves a gFID of 1.43.",
+            "Scaling experiments indicate that utilizing larger diffusion transformer backbones during variational autoencoder tuning yields measurable improvements in downstream generation quality, confirming that internal diffusion representations scale effectively as supervision signals.",
+            "This architecture eliminates the computational overhead and pipeline complexity of maintaining auxiliary vision encoders for latent space tuning. By internalizing representation supervision, the framework enables self-contained scaling loops for generative image models."
+          ]
+        },
+        {
+          "id": "bis:b502ac846d",
+          "headline": "FOMC announcements drive global secular interest rate declines",
+          "domain": "Finance",
+          "source": "BIS",
+          "authors": "Steve Pak Yeung Wu",
+          "url": "https://www.bis.org/publications/working-paper-1393-us-monetary-policy-macroeconomic-news-and-global-secular-decline-interest-rates",
+          "motif": "engraved pendulum clock",
+          "brief": [
+            "Global long-term interest rates have declined secularly since the 1990s due to cumulative yield compression occurring specifically during United States monetary policy announcement windows. This empirical link demonstrates that international bond yields are disproportionately anchored by Federal Reserve policy events rather than purely domestic macroeconomic fundamentals.",
+            "The transmission mechanism operates through synchronized global risk repricing and dollar-denominated liquidity channels during scheduled FOMC releases. As market participants adjust long-horizon discount rates in response to Federal Reserve communications, foreign sovereign bond markets absorb these shifts automatically, institutionalizing a persistent downward bias in global yields over three decades."
+          ],
+          "expanded": [
+            "The secular compression of global long-term interest rates observed since the 1990s lacks a comprehensive explanation within traditional closed-economy macroeconomic frameworks. This paper posits that the global downward trend in bond yields is not an aggregate coincidence of localized savings gluts or demographic shifts, but rather the cumulative result of price discovery concentrated within precise United States monetary policy announcement intervals.",
+            "The author analyzes high-frequency yield data across international sovereign bond markets spanning multiple decades, isolating price movements specifically during Federal Reserve Open Market Committee meeting windows. By comparing asset price variance during these scheduled communication intervals against non-announcement periods, the study quantifies the exact contribution of United States monetary policy shocks to international term premium erosion.",
+            "Quantitative evaluation reveals that a vast majority of the multi-decade decline in global long-term yields originates directly from cumulative directional shocks registered during FOMC announcement windows. The empirical estimates indicate that foreign bond markets systematically overreact or permanently reprice during these United States policy events, effectively importing Federal Reserve monetary stance into domestic yield curves worldwide.",
+            "This mechanism implies that international monetary sovereignty is heavily constrained by the gravitational pull of United States policy communications, neutralizing independent foreign central bank efforts to steer long-term inflation and growth expectations. Global bond markets treat the Federal Reserve as the primary setter of the international discount factor, rendering domestic macroeconomic news in secondary jurisdictions largely subordinate during policy releases.",
+            "These findings break the assumption that global bond yields are determined by decentralized domestic fundamentals and expose the fragility of international interest rate parity under dominant central bank heuristics. For policymakers, this dynamic enables coordinated global financial tightening or easing via a single institutional channel, while simultaneously disabling local monetary autonomy across emerging and advanced economies alike."
+          ]
+        },
+        {
+          "id": "hf:2611.38050",
+          "headline": "Coding agents fail production libraries despite high tests",
+          "domain": "AI",
+          "source": "arXiv / HF (13\u2191)",
+          "authors": "Heli Qi, Minghao Liu, Jiarui Liu",
+          "url": "https://arxiv.org/abs/2611.38050",
+          "motif": "engraved mechanical schematic",
+          "brief": [
+            "Autonomous coding agents reliably generate functional components for large software projects from scratch but fail to assemble cohesive multi-feature production libraries. Evaluation across 150 complex repository tasks reveals that frontier models achieve high test pass rates while maintaining low complete feature acceptance.",
+            "The NL2Repo-Pro benchmark measures performance via Feature Acceptance Rate rather than aggregate test passes. While top-tier systems pass over eighty percent of individual tests, complete end-to-end repository success remains severely restricted by compounding integration errors across dependency layers."
+          ],
+          "expanded": [
+            "Recent advancements in software engineering agents have shifted focus from isolated function generation to full repository synthesis. However, existing benchmarks struggle to evaluate multi-feature dependencies and granular success, often overstating capability through binary whole-task verdicts or aggregate test pass metrics.",
+            "The NL2Repo-Pro benchmark evaluates 150 real production libraries with a median size of seventy-four thousand lines of code across five programming languages and fourteen project types. Agents receive structured natural-language requirements and dependency layers without network access or original test suites, and are graded feature by feature via isolated test suites.",
+            "Evaluating four frontier systems reveals that Claude Opus 5.5 leads the cohort, passing 87.2 percent of individual tests yet securing a Feature Acceptance Rate of only 61.7 percent. Out of 150 total libraries, the strongest model fully completes only 7 repositories, while remaining systems score between 22.5 and 47.1 percent in Feature Acceptance Rate.",
+            "This performance gap exposes structural limitations in current agent architectures regarding compounding dependency failures. High test pass rates mask systemic integration flaws, proving that passing individual unit tests does not correlate with delivering functionally complete, verified production codebases.",
+            "These findings redefine the reliability ceiling for autonomous software development. While agents effectively automate boilerplate and component generation, the inability to deliver fully accepted multi-feature libraries indicates that human oversight remains strictly necessary for production-grade software engineering."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
