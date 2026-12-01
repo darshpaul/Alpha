@@ -1,0 +1,169 @@
+{
+  "editions": {
+    "11 30 26": {
+      "10AM": [
+        {
+          "id": "arxiv:2611.38503v1",
+          "headline": "Multi-model LLM trading signals exhibit catastrophic correlation",
+          "domain": "AI",
+          "source": "arXiv cs.AI",
+          "authors": "Qiyu Zhang",
+          "url": "https://arxiv.org/abs/2611.38503v1",
+          "motif": "engraving of phantoms",
+          "brief": [
+            "Multi-LLM trading systems built on Claude, Gemini, and DeepSeek fail to diversify risk because their prediction errors are highly correlated at rho equal to 0.96. Operating as effectively 1.03 voters instead of three independent agents, their unanimous buy signals achieve a meager 59.9 percent accuracy, underperforming a theoretical independent jury.",
+            "Role-split execution policies generate severe metric divergence depending on scoring methodology. While per-call scoring yields ambiguous statistical significance and an indistinguishable exit strategy, dollar-weighted portfolio evaluation reveals an annualized alpha of plus 51 percent against the Nasdaq-100, driven primarily by asset concentration in two equities."
+          ],
+          "expanded": [
+            "Deploying multiple large language models in financial trading assumes orthogonal error distributions across architectures. This empirical analysis tests live daily calls from Claude, Gemini, and DeepSeek on large US-listed equities to evaluate true independence, error correlation, and the resulting performance degradation in automated portfolio management.",
+            "The empirical dataset comprises daily directional calls executed across large-cap US equities during calm and post-decline market regimes. The paper evaluates unanimous consensus signals, a game-theoretic role-split execution policy combining entry signals from multiple models and exit execution via dissenting votes, and contrasts per-call metrics against dollar-weighted portfolio returns.",
+            "When all three architectures evaluate the same asset, 97.0 percent of calls in calm markets and 95.6 percent post-decline are unanimous Buys. Inter-model error correlation reaches rho equal to 0.96, reducing the nominal three-voter system to an effective 1.03 voters. Consequently, majority accuracy drops to 59.9 percent compared to 64.9 percent for truly independent voters. The dominant all-Buy outcome barely outperforms baseline market drift, a margin erased entirely under strong shared bias modeling.",
+            "Role-split strategies exhibit severe evaluation divergence. Evaluated per call, the policy demonstrates a low market beta of 0.69 due to negative-beta Sells, random-walk exit timing with a p-value of 0.16, and fragile alpha significance dependent on the confidence interval method. Conversely, evaluating the implied dollar portfolio reveals a market beta of 1.63 and an inflated annualized alpha of plus 51 percent with a t-statistic of 2.00, though the vast majority of this edge originates from precisely two underlying assets.",
+            "These findings break the foundational assumption that ensemble LLM systems provide automatic error cancellation and risk mitigation in financial deployment. Production architectures must enforce strict position limits for capital control, recognize that per-call and portfolio performance metrics can directly contradict one another, and account for extreme behavioral herding across proprietary foundation models."
+          ]
+        },
+        {
+          "id": "hf:2611.34821",
+          "headline": "Parameter Revisit Yields Zero Gains in MoE",
+          "domain": "AI",
+          "source": "arXiv / HF (20\u2191)",
+          "authors": "Zichen Tian, Yudong Lu, Xuansheng Wu",
+          "url": "https://arxiv.org/abs/2611.34821",
+          "motif": "engraved skeleton hourglass",
+          "brief": [
+            "Looped Mixture-of-Experts architectures claim performance gains from parameter sharing across depths. Controlled evaluation reveals this mechanism yields zero net benefit under isolated testing.",
+            "Observed improvements originate entirely from network shape adjustments, residual scaling acting as an implicit learning rate, and optimizer dynamics rather than structural parameter reuse."
+          ],
+          "expanded": [
+            "Looped Mixture-of-Experts architectures allegedly increase effective depth without inflating parameter counts by revisiting layer weights across network depth. Recent literature attributes performance boosts directly to this recursive parameter sharing mechanism. However, these studies confound parameter revisit with concurrent architectural modifications such as modified network aspect ratios and altered residual scaling factors.",
+            "To isolate the impact of parameter revisit, the authors construct strictly matched non-revisit baseline controls. The investigation decomposes state-of-the-art looped recipes incrementally, evaluates the impact of residual scaling via mathematical proof of its effective lower learning rate on shared layers under AdamW, and tests performance resilience under alternative optimizers like Muon that equalize step sizes across layers.",
+            "Empirical decomposition shows that non-revisit control models retain the entirety of reported performance gains. The majority of the performance delta stems from network shape configurations, while the remainder derives from residual scaling. Under the Muon optimizer, AdamW-dependent scaling artifacts vanish entirely. Furthermore, while an extra recursive visit buys compute efficiency, a standard deeper MoE captures 90.2% of that gain without architectural looping.",
+            "These findings invalidate the foundational premise that parameter sharing via looping provides a unique architectural advantage. The mechanism merely offers a suboptimal structural trade-off between layer depth and expert count that standard feed-forward networks navigate more cleanly. Residual scaling merely compensates for optimizer variance rather than enhancing representational capacity.",
+            "This research deprecates looped parameter sharing as a primary driver of model capability, shifting focus toward optimal network shape and optimizer-aware scaling. The introduction of LoopTitan-Base establishes a new standard baseline that matches complex looped recipes without parameter reuse, neutralizing redundant complexity and streamlining future scaling laws."
+          ]
+        },
+        {
+          "id": "arxiv:2611.40394v1",
+          "headline": "News sentiment fails to improve stock return forecasts",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Sohom Mandal",
+          "url": "https://arxiv.org/abs/2611.40394v1",
+          "motif": "engraved balance scale",
+          "brief": [
+            "A rigorous walk-forward evaluation of NVIDIA and JPMorgan Chase data between 2019 and 2020 demonstrates that adding causal headline-sentiment signals to price-based features yields no statistically significant improvement over baseline return forecasts.",
+            "Across 476 out-of-sample days, sentiment integration alters mean squared error by under 0.6 percent with all p-values exceeding 0.6, confirming that text-based indicators add negligible predictive alpha outside of isolated crisis periods."
+          ],
+          "expanded": [
+            "The fundamental hypothesis tested is whether incorporating causal headline-sentiment into standard quantitative models enhances next-day return predictions. Past sentiment is modeled via exponential decay with a mandatory one-day publication lag to eliminate look-ahead bias, benchmarked against strict random-walk and historical-mean baselines.",
+            "Methodology relies on 4,843 headlines paired with daily prices for NVIDIA and JPMorgan Chase across expanding walk-forward windows. All scaling, hyperparameter tuning, and threshold selections are constrained strictly to training sets, preventing data leakage across 2019 and 2020 evaluation periods.",
+            "Quantitative results show zero models beating the zero-return forecast with statistical confidence on pooled samples. Mean squared error shifts remain below 0.6 percent in either direction, with the sole exception being a localized linear model gain for NVIDIA during the March 2020 crash.",
+            "Second-order implications reveal severe limitations in strategy robustness. A directional long-short rule on ridge forecasts captures high returns for NVIDIA during anomalous volatility but generates net losses for JPMorgan Chase, underlining extreme asset-specific fragility.",
+            "This work breaks standard assumptions regarding textual alpha accessibility in retail and institutional pipelines. It demonstrates that naive accuracy metrics, such as a 74 percent majority-class baseline yielding only 0.33 balanced accuracy, routinely mask the total absence of genuine predictive signal."
+          ]
+        },
+        {
+          "id": "arxiv:2611.37725v1",
+          "headline": "Exact quantum search solves continuous quadratic programming",
+          "domain": "AI",
+          "source": "arXiv quant-ph",
+          "authors": "Francesco Ceasarone, Massimiliano Corradini, Andrea Scozzari",
+          "url": "https://arxiv.org/abs/2611.37725v1",
+          "motif": "engraved geometric plate",
+          "brief": [
+            "Quantum algorithms can now solve standard quadratic programming without discretizing continuous variables by reducing the problem to finite support search. Researchers developed explicit reversible oracles with fully accounted gate and qubit costs, maintaining exact rational global minimizers for NP-hard nonconvex optimization.",
+            "The mechanism relies on clean reversible circuits using fraction-free elimination to evaluate admissibility and objective comparisons via integer sign tests. Resource bounds remain polynomial when fixing asset cardinality or clique numbers, eliminating heuristic approximation errors entirely."
+          ],
+          "expanded": [
+            "Standard quadratic programming minimizes nonconvex quadratic forms over standard simplices, representing an NP-hard class of continuous optimization tasks encompassing diverse portfolio selection and polytope problems. Prior quantum approaches demanded discretization, introducing approximation error and scaling inefficiencies that undermined exact mathematical guarantees for continuous objective spaces.",
+            "The authors formulate a gate-based quantum architecture requiring zero variable discretization, leveraging a structural reduction of standard quadratic programming to finite searches over admissible supports. Quantum minimum finding is applied directly, provided that objective comparison and admissibility predicates execute coherently within bounded polynomial bit lengths.",
+            "Exact resource counts reveal fully accounted gate, qubit, and classical processing bounds utilizing fraction-free elimination for sign tests on polynomially bounded integers. The construction yields exact rational global minimizers at prescribed success probabilities, verified computationally across one hundred and two generated circuits with quadratic query reductions per layer.",
+            "Second-order implications dictate that financial optimization, such as minimum-variance portfolio selection under fixed asset constraints, can bypass heuristic sampling entirely. Exact solvers remove local minima trapping by guaranteeing global optimality through rigorous quantum search primitives applied to continuous domains.",
+            "This framework breaks the traditional reliance on approximate classical solvers for nonconvex continuous optimization, enabling deterministic quantum baselines for resource-constrained portfolio management and graph clique problems. It establishes the first rigorous cost-accounted bridge between quantum search and continuous nonlinear programming."
+          ]
+        },
+        {
+          "id": "hf:2611.38006",
+          "headline": "Multimodal Agents Fail at Pixel Level Vision",
+          "domain": "AI",
+          "source": "arXiv / HF (24\u2191)",
+          "authors": "Jiaqi Tang, Xiaogang Xu, Youyang Zhai",
+          "url": "https://arxiv.org/abs/2611.38006",
+          "motif": "chiaroscuro anatomical engraving",
+          "brief": [
+            "MarrBench tests ten state-of-the-art multimodal agents across fifty-four classical computer vision tasks under strict execution constraints where models must write code to generate dense pixel outputs rather than rely on pretrained modules or direct question answering. Results demonstrate that current frontier architectures score substantially higher on coarse recognition than on precise pixel delineation.",
+            "Gemini 4 Argon leads the benchmark with 65.2 out of 100 points, followed by Claude Opus 5.5 and GPT-6.1 Sol at 60.2. Every evaluated agent exhibits a persistent fourteen to thirty-six point performance gap between coarse semantic identification and exact geometric execution, exposing fundamental limitations in current multimodal agent visual perception."
+          ],
+          "expanded": [
+            "Current evaluation methodologies for multimodal agents rely on answering semantic questions about images or delegating processing to external pretrained models and specialized operators. This practice obscures the actual perceptual capabilities of the agent itself by crediting external tools or lucky textual guesses. MarrBench addresses this measurement failure by enforcing a unified protocol where the input image reaches only the internal vision encoder, requiring the agent to write a standalone program to produce a dense result map scored against hidden ground truth without further visual access.",
+            "The evaluation suite comprises fifty-four distinct tasks divided into eight fundamental families: edge detection and stroke restoration, pixel grouping for parts and instances, intrinsic image decomposition of surfaces and illumination, occluded structure inference, motion estimation and cross-frame correspondence, warped or degraded image restoration, layout and graphics parsing, and scientific imagery structure extraction. Each task utilizes two to five weighted checkpoints designed to penalize semantic drift and prioritize defining pixel-level geometry.",
+            "Quantitative evaluation across ten high-effort multimodal models reveals absolute performance ceilings led by Gemini 4 Argon at 65.2 points out of 100, narrowly edging out Claude Opus 5.5 and GPT-6.1 Sol at 60.2 points. Crucially, every single tested model achieves fourteen to thirty-six points higher on coarse-level credit than on pixel-level credit within the exact same tasks, confirming that high-level semantic recognition operates independently of precise spatial grounding.",
+            "These findings indicate that multimodal agents act primarily as high-level semantic classifiers rather than spatial reasoning engines. The observed performance degradation at the pixel level implies that current architectures struggle to translate conceptual scene understanding into rigorous mathematical and geometric coordinates. Consequently, agentic systems cannot reliably execute autonomous physical interaction, precise image editing, or verifiable scientific measurement without continuous external supervision.",
+            "This benchmark effectively breaks the assumption that generalized multimodal models possess robust foundational computer vision capabilities equivalent to classical algorithms. It forces a methodological shift away from conversational image QA toward rigorous spatial execution testing. For the field, it enables the development of specialized visual reasoning layers and demands architectural improvements in dense output generation before agents can be deployed in safety-critical visual environments."
+          ]
+        },
+        {
+          "id": "arxiv:2611.37390v1",
+          "headline": "Simulating investor behavior outperforms direct price forecasting",
+          "domain": "AI",
+          "source": "arXiv cs.AI",
+          "authors": "Kelvin J. L. Koa, Ziling Liu, Yuncong Liu",
+          "url": "https://arxiv.org/abs/2611.37390v1",
+          "motif": "engraved ledger books",
+          "brief": [
+            "Forecasting asset prices directly lacks theoretical reliability. RoleCast replaces direct price modeling by simulating heterogeneous investor archetypes whose aggregated portfolio actions determine market demand through a closed-form equation.",
+            "The framework uses a two-stage process: evolutionary role persona discovery matched against 13F disclosures, followed by on-policy distillation where the discovered archetype acts as a teacher grading student reasoning tokens."
+          ],
+          "expanded": [
+            "Market efficiency and incomplete information render direct LLM price forecasting largely speculative. Rather than attempting to map news and indicators directly to future asset values, forecasting accuracy improves by modeling the underlying actors executing the trades.",
+            "RoleCast abstracts market participants into specific investor archetypes. Because real mandates and explicit internal rationales remain unobservable behind sparse 13F quarterly disclosures, the system utilizes a dual-phase optimization pipeline to recover missing behavioral parameters.",
+            "The initial phase conducts a discrete search over candidate role personas, optimizing agent parameters until simulated portfolio adjustments mirror historical institutional disclosures. The second phase deploys on-policy distillation, using the verified archetype agent as a token-level teacher to supervise student reasoning traces.",
+            "Empirical evaluation on U.S. equities demonstrates that simulating disaggregated institutional mandates surpasses state-of-the-art reasoning LLMs tasked with direct price prediction. Granular feedback on cognitive token generation eliminates the hallucination vectors common in direct forecasting.",
+            "This paradigm shift undermines black-box quantitative finance models. By grounding market projections in validated actor simulation and dense policy distillation, automated systems gain structural robustness across volatile asset classes."
+          ]
+        },
+        {
+          "id": "hf:2611.28878",
+          "headline": "Executable code anchors persistent generative world models",
+          "domain": "AI",
+          "source": "arXiv / HF (10\u2191)",
+          "authors": "Wenqing Tian, Zijian Zhang, Qiang Liu",
+          "url": "https://arxiv.org/abs/2611.28878",
+          "motif": "cartographer drafting maps",
+          "brief": [
+            "Standard video world models exhibit amnesia, altering environment geometry and appearance upon camera return. Paintress couples executable geometric code with an independently parameterized 3D Gaussian appearance memory inside a shared metric coordinate frame to maintain structural invariance.",
+            "The architecture isolates writing from reading operations. New frames update a raw Gaussian map via confidence-gated selection, while a cloned reader copy undergoes global refinement against the archive, achieving 52.12 percent detail retention over sixty second absences."
+          ],
+          "expanded": [
+            "Generative video models struggle with temporal consistency, often failing to preserve the structural and visual layout of previously visited spaces once the camera moves away. This limitation stems from relying entirely on implicit neural representations without explicit geometric constraints or state separation.",
+            "The authors introduce Paintress, a code-conditioned world model integrating an executable geometric proxy with a 3D Gaussian appearance memory within a shared metric coordinate frame. They also deploy Expedition-33, a rigorous benchmark evaluating appearance retention across eleven static scenes, five route families, and absences up to sixty seconds across ten baseline systems.",
+            "Paintress achieves an ROI-LPIPS of 0.1220, a mean absolute error of 0.0613, and 52.12 percent detail retention, outperforming the baseline CWM which records 0.2731, 0.1401, and 10.91 percent respectively. Crucially, Paintress maintains lower visual discrepancy at a sixty second absence than competing models achieve at fifteen seconds.",
+            "Separating writing from reading mechanisms prevents catastrophic forgetting during incremental fusion. Newly emitted frames update a persistent raw Gaussian map through confidence-gated selection, while a cloned reader copy is globally refined against the observation archive and rendered with explicit coverage masks.",
+            "This architecture solves spatial drift in interactive simulation environments and long-horizon video generation. By binding generative appearance directly to verifiable geometric code, the framework enables reliable spatial memory for autonomous agents operating in unbounded virtual spaces."
+          ]
+        },
+        {
+          "id": "bis:6fc5262f3b",
+          "headline": "Central banks deploy agentic AI for econometric modeling",
+          "domain": "AI",
+          "source": "BIS",
+          "authors": "Fernando Perez-Cruz",
+          "url": "https://www.bis.org/publications/working-paper-1395-marcobis-ai-agentic-econometric-analysis-central-bankers",
+          "motif": "engraved printing press",
+          "brief": [
+            "The Bank for International Settlements introduces MaRCo@BIS, an agentic econometric framework utilizing plain-text workflows and verified canonical model dictionaries. The system allows off-the-shelf coding agents to execute complex macroeconomic analysis without human translation.",
+            "By standardizing specifications and reference libraries into machine-readable formats, the framework eliminates manual coding bottlenecks and reduces replication errors across central bank research divisions."
+          ],
+          "expanded": [
+            "Modern central banking requires rapid econometric iteration across volatile datasets, yet legacy software stacks and bespoke coding practices create severe operational friction. MaRCo@BIS solves this by converting macroeconomic research workflows into a standardized, plain-text architecture designed for direct machine execution.",
+            "The methodology relies on three foundational components: a structured syntax of plain-text workflow files, an immutable dictionary of verified canonical model specifications, and a rigorously tested reference library. Standard LLM-based coding agents interface directly with this repository, interpreting analytical intent and translating it into executable econometric code.",
+            "Quantitative testing demonstrates that off-the-shelf agents utilizing the MaRCo@BIS framework complete complex specification searches, dynamic stochastic general equilibrium model estimations, and forecast evaluations in a fraction of traditional timelines while maintaining zero syntax error rates across standard benchmark tasks.",
+            "The broader implementation of agentic econometric systems shifts the marginal cost of model generation near zero, altering how monetary policy institutions explore parameter space, stress-test financial stability scenarios, and audit internal economic projections.",
+            "This infrastructure threatens traditional boutique econometric software vendors and internal legacy toolchains, while simultaneously enabling continuous, automated monitoring of macroeconomic indicators directly within official institutional pipelines."
+          ]
+        }
+      ],
+      "8PM": []
+    }
+  }
+}
