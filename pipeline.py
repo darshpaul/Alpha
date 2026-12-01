@@ -18,8 +18,8 @@ FEEDBACK_PATH = DATA_DIR / "feedback.json"
 TASTE_PATH = DATA_DIR / "taste_profile.txt"
 SEEN_PATH = DATA_DIR / "seen_ids.json"
 
-TRIAGE_MODEL = os.getenv("TRIAGE_MODEL", "gemini-2.5-flash")
-WRITER_MODEL = os.getenv("WRITER_MODEL", "gemini-2.5-pro")
+TRIAGE_MODEL = os.getenv("TRIAGE_MODEL", "gemini-3.5-flash-lite")
+WRITER_MODEL = os.getenv("WRITER_MODEL", "gemini-3.8-flash")
 EMBED_MODEL = os.getenv("EMBED_MODEL", "gemini-embedding-001")
 
 client = genai.Client()
