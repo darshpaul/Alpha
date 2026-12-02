@@ -329,6 +329,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 02 26": {
+      "10AM": [
+        {
+          "id": "arxiv:2612.02302v1",
+          "headline": "Popular retail trading scripts fail rigorous pre-registered tests",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Henry Zhang",
+          "url": "https://arxiv.org/abs/2612.02302v1",
+          "motif": "empty auction room engraving",
+          "brief": [
+            "Henry Zhang tests the falsifiable premises of retail technical analysis scripts using pre-registered rules and zero parameter search across standard execution gates. Every single drawn construct, oscillator claim, and volatility-squeeze premise fails to beat a simple long-only baseline.",
+            "The single rising regression channel that cleared discovery gates lost 22 basis points per session in validation. All channel breakouts reverted symmetrically, Fibonacci deciles underperformed adjacent intervals, and rule grid successes were mere artifacts of prevailing market drift."
+          ],
+          "expanded": [
+            "Technical analysis scripts popular on retail charting platforms rely on drawn constructs like Fibonacci retracements, regression channels, moving-average ribbons, and pivot-anchored channels. Zhang abstracts these into falsifiable premises to test the core assumptions rather than individual author implementations.",
+            "The methodology employs a frozen rule set with conventional parameters and no parameter optimization across eight textbook oscillator claims, volatility-squeeze premises, five pivot channels, a 232-cell single-condition daily rule grid, and a hidden-Markov-model regime system. Every test was pre-registered and executed through a single open-source engine evaluated against a fixed battery of nine performance gates and compared directly to a buy-and-hold long benchmark.",
+            "Zero tested premises survived validation. One rising regression channel premise passed all nine discovery gates only to generate a negative 22 basis points per session return during validation. In the validation window, all drawn-construct premises underperformed a passive long position. The 0.618 Fibonacci decile underperformed both neighboring deciles in both test windows. Volatility squeezes preceded price moves half the size of an ordinary trading session, and channel breakouts exhibited simultaneous mean reversion on both upper and lower boundaries.",
+            "The findings demonstrate that widely utilized retail charting scripts contain no persistent alpha and fail basic out-of-sample validation. The four discovery-phase passers identified within the 232-cell rule grid consisted of identical features executing in opposing directions, confirming they were structural artifacts of a specific historical window where passive market exposure generated positive returns.",
+            "This research dismantles the quantitative validity of retail technical analysis constructs, proving that visual chart patterns and proprietary indicator scripts lack predictive mechanisms. The results break the foundational assumptions of automated retail trading systems and force a reallocation of analytical focus toward structural market frictions and macro fundamentals."
+          ]
+        },
+        {
+          "id": "arxiv:2612.02319v1",
+          "headline": "Crypto ETF Options Flow Fails Weekend Prediction",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Henry Zhang",
+          "url": "https://arxiv.org/abs/2612.02319v1",
+          "motif": "engraved compass and balance",
+          "brief": [
+            "Friday options flow in spot bitcoin and ether exchange-traded funds contains zero predictive power for subsequent weekend cryptocurrency returns. Analysis across sixty weekends from July 2025 to September 2026 demonstrates that standard bullish and bearish retail flow classifications perform at a random fifty percent coin toss.",
+            "Extended multi-day pooling reveals weak contrarian tendencies driven largely by macroeconomic trending regimes rather than structural edge. A single isolated correlation between twenty-day basket bullish share and two-week Ethereum returns remains unvalidated, requiring a frozen two-year forward test to confirm or discard."
+          ],
+          "expanded": [
+            "Financial markets assume that institutional derivatives positioning during standard United States market hours reliably dictates subsequent price trajectories in assets operating continuously through the weekend. This investigation tests whether printed options flow from major cryptocurrency funds anticipates weekend spot movements.",
+            "The empirical methodology evaluates a pre-specified grid of twelve distinct Friday signals against seven weekend return targets across sixty consecutive weekends from July 2025 through September 2026. Commercial options flow data covering IBIT, ETHA, FBTC, GBTC, ARKB, and BITO is classified using standard aggressor and contract type labeling rules.",
+            "Testing eighty-four distinct cells yields a minimum p-value of 0.011, falling well short of the Bonferroni significance threshold of 0.0006. Directional accuracy rests precisely at fifty percent over forty-eight-hour horizons, confirming that commercial options flow prints provide zero explanatory power for weekend crypto volatility.",
+            "A secondary exploratory grid examining aggregated flow windows from one to twenty days uncovers a pervasive contrarian sign. However, granular decomposition proves this apparent predictive strength stems from non-stationary trending regimes in call volume shares rather than genuine alpha, as detrending reduces predictive correlations from -0.26 to -0.11.",
+            "A solitary anomaly emerges where twenty-day basket bullish share exhibits a Spearman correlation of -0.42 against two-week Ethereum returns. Lacking a theoretical mechanism and failing rigorous multiple-testing corrections, this pattern has been isolated into a frozen forward test comprising twenty-five non-overlapping Friday calls spanning a two-year evaluation window to eliminate data-snooping bias."
+          ]
+        },
+        {
+          "id": "hf:2612.02431",
+          "headline": "Evolving static model evaluators via human feedback",
+          "domain": "AI",
+          "source": "arXiv / HF (61\u2191)",
+          "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng",
+          "url": "https://arxiv.org/abs/2612.02431",
+          "motif": "engraved scale weights",
+          "brief": [
+            "Evaluating open-ended generative outputs requires context-dependent metrics that current fixed models and proxy measures fail to provide consistently. Converting binary human preferences into scalable evaluation procedures remains a significant bottleneck for automated alignment.",
+            "The EvalOpt framework fixes base model weights while utilizing disagreement-based preference mining and depth-first evaluator evolution. Across nineteen domains, it achieves 69.6 percent held-out decisive-pair accuracy under matched budgets, outperforming baseline methods by up to eight percentage points."
+          ],
+          "expanded": [
+            "Existing proxy metrics and static model-based evaluators fail to capture the multi-dimensional, context-dependent judgments required for open-ended tasks. While humans reliably distinguish between output quality pairs, translating those comparative signals into an automated, high-fidelity evaluation function without altering underlying model weights remains unsolved.",
+            "EvalOpt addresses this by implementing a dual mechanism of disagreement-based preference mining and depth-first evaluator evolution. The system maintains continuous improvement directions across revisions using validation data retention, ensuring unsuccessful candidate iterations guide subsequent updates without destroying previously validated progress.",
+            "Across nineteen distinct evaluation domains, EvalOpt achieves a 69.6 percent held-out decisive-pair accuracy. This performance exceeds the initial seed evaluator by 8.0 percentage points and the strongest baseline, GEPA, by 5.5 percentage points under identical feedback and search resource allocations.",
+            "Granular analysis demonstrates specific efficiency gains over standard alternatives. In four targeted domains, EvalOpt exceeds fixed-patience continuation by 3.9 points, while preference mining outperforms random sampling by 1.8 points in existing-label replay under constrained feedback budgets.",
+            "Independent blinded human judgments confirm practical superiority, favoring EvalOpt-guided outputs over seed-guided alternatives at tie-aware preference rates of 60.8 percent for critique-guided refinement and 59.1 percent for reward-guided training. This breaks reliance on static judge models, enabling robust preference optimization for complex generative domains."
+          ]
+        },
+        {
+          "id": "hf:2611.39630",
+          "headline": "Vision language model biases resist text prompts",
+          "domain": "AI",
+          "source": "arXiv / HF (10\u2191)",
+          "authors": "Paul Gavrikov, Arnas Uselis, Jovita Lukasik",
+          "url": "https://arxiv.org/abs/2611.39630",
+          "motif": "engraved printing plate",
+          "brief": [
+            "Multimodal models exhibit rigid inductive biases that frequently diverge from human perception across spatial, chromatic, spectral, and semantic dimensions. While textual prompts can successfully override certain superficial tendencies like overlaid text, they fail completely on deeply embedded visual cues.",
+            "This failure stems from a representation bottleneck where resistant features are weakly encoded in visual tokens. Injecting learnable steering vectors directly into frozen vision encoders bypasses text limits, pushing control success rates from 68 percent up to 99 percent."
+          ],
+          "expanded": [
+            "Multimodal architectures inherit severe training biases that misalign with task-specific test requirements. Although natural language prompting appears to offer an intuitive steering mechanism, its actual operational boundaries remain poorly quantified across open-weight vision language models.",
+            "The authors constructed a controlled behavioral testbed comprising seven distinct cue conflicts spanning spatial, chromatic, spectral, and semantic features. Each conflicting cue enforced a mutually exclusive classification target, allowing precise measurement of model reliance against human baselines.",
+            "Targeted textual prompts achieved near-total steering for superficial artifacts like overlaid text exceeding 98 percent compliance, but completely failed on complex feature dimensions. Internal probing revealed that features resisting text prompts were barely decodable from standard visual tokens, proving an informational bottleneck.",
+            "Relying solely on prompting for safety alignment or behavioral correction leaves models vulnerable to out-of-distribution failures driven by unresolvable visual priors. In-context learning paradigms proved uniformly ineffective at bridging this internal representation gap.",
+            "To overcome these limitations, the researchers introduced learnable steering tokens injected directly into frozen vision encoders. This intervention raised steering efficacy on stubborn spatial-frequency and foreground-background biases from a maximum of 68 percent via prompting to a range of 87 to 99 percent."
+          ]
+        },
+        {
+          "id": "arxiv:2612.02021v1",
+          "headline": "Unconstrained portfolio training beats constrained optimization layers",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Christian Abou Hamad, Dorian Delacour, Theodore Gourgues-Nassans",
+          "url": "https://arxiv.org/abs/2612.02021v1",
+          "motif": "engraved balance scales",
+          "brief": [
+            "End-to-end portfolio learning trains covariance models directly on realized risk, traditionally using the same long-only optimizer applied in practice. Testing over 26 years of US equities shows that enforcing long-only constraints during training yields no significant risk reduction for long-only portfolios while creating severe blind spots for broader mandates.",
+            "Forbidding short sales zeroes out gradient signals for excluded assets, distorting market risk pricing. Allowing unconstrained training or minimal short exposure eliminates these blind spots and preserves downstream flexibility without sacrificing target performance."
+          ],
+          "expanded": [
+            "End-to-end portfolio optimization couples predictive covariance networks directly with downstream portfolio construction algorithms. The prevailing intuition dictates that training models under the exact operational constraints of the target mandate\u2014specifically prohibiting short sales\u2014yields superior out-of-sample risk reduction. This paper tests whether architectural alignment improves performance or actively degrades the underlying learning signal.",
+            "The study evaluates covariance networks across 26 years of US equities from 2000 to 2025 using a universe of 1,000 stocks per rebalance. The authors compare identical architectures trained under three distinct rules: fully unconstrained models permitting short sales, strict long-only models, and an intermediate regime allowing short exposure capped at 5 percent of capital.",
+            "When evaluated on long-only minimum-variance portfolios, all three training regimes achieve virtually identical risk profiles, with unconstrained and long-only variants differing by less than one percent in realized variance. Conversely, when tested on long-short mandates, the long-only-trained network fails, increasing realized variance by approximately 30 percent and underperforming in 24 out of 26 years. Permitting a five percent short exposure limit during a brief fine-tuning phase removes roughly half of this excess variance.",
+            "The underlying mechanism stems from gradient starvation. Long-only minimum-variance portfolios hold only a fraction of a large market universe. Small parameter updates to excluded stocks do not alter final portfolio weights, leaving large swathes of the covariance matrix receiving zero direct gradient during backpropagation. This hides structural mispricings between high-beta and low-beta assets that remain masked until constraints are lifted.",
+            "These findings indicate that practitioners can abandon computationally expensive constrained decision-focused layers during training. Utilizing unised, unconstrained covariance estimation formulas provides universal utility across mandates, slashing computational overhead while eliminating the hidden gradient blind spots generated by hard operational constraints."
+          ]
+        },
+        {
+          "id": "arxiv:2612.01659v1",
+          "headline": "Exact superhedging bounds reduce equity option costs",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PR",
+          "authors": "Wenqing Zhang",
+          "url": "https://arxiv.org/abs/2612.01659v1",
+          "motif": "engraved merchant ledger",
+          "brief": [
+            "Robust superhedging of physically settled puts under transaction costs and position bounds requires exact finite endpoint representations. A single position must cover all return boxes compatible with historical observations.",
+            "Applying conditional return supports to 361 SPY, QQQ, and IWM options reduces mean capital requirements by up to 58.33 basis points, though lower capital increases shortfall risks after support exits."
+          ],
+          "expanded": [
+            "We examine robust superhedging of physically settled put options in discrete-time markets featuring proportional transaction costs and bounded stock positions. Successive gross returns inhabit a finite union of closed boxes, establishing the theoretical framework for exact finite endpoint hedging.",
+            "Methodology relies on proving that at each observed history, a single position must cover every compatible return box. A finite-tree hedge extends to intermediate prices via monetary value interpolation of the stock position, yielding a finite-horizon recursion and dual formulas for bounded positions.",
+            "Empirical testing on 361 near-at-the-money SPY, QQQ, and IWM puts demonstrates that replacing paired marginal ranges with ranges conditional on the first return sign cuts mean superhedging capital by 24.83 basis points with bounded short positions and 58.33 basis points without short sales.",
+            "Historical ETF-path exercises reveal second-order vulnerabilities, proving that decreased initial capital requirements do not correlate with reduced losses following a conditional-range support exit.",
+            "The findings break naive assumptions of capital optimization in constrained execution, while enabling tighter bounds for institutional risk desks operating under strict inventory and transaction cost limits."
+          ]
+        },
+        {
+          "id": "arxiv:2612.01559v1",
+          "headline": "Factor construction mechanics dictate outsized portfolio alphas",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Christoph Scheuch, Stefan Voigt",
+          "url": "https://arxiv.org/abs/2612.01559v1",
+          "motif": "engraved brass compass",
+          "brief": [
+            "Identical financial characteristics yield divergent risk-adjusted returns based entirely on their underlying quantitative construction methodologies. Evaluating 23,040 specifications across 170 traits via a Bayesian hierarchical model isolates true characteristic alpha from specification-driven construction premiums.",
+            "Out-of-sample portfolios optimized for maximum construction premiums generate a 3.5 percent annual CAPM alpha with a 1.56 Sharpe ratio. These gains concentrate in microcap equities and require high trading velocity, rendering the net premium vulnerable to transaction costs."
+          ],
+          "expanded": [
+            "Financial literature routinely treats anomaly factors as monolithic entities derived from specific asset characteristics. This paper demonstrates that the exact mathematical formulation used to construct a factor overrides the underlying characteristic itself in determining realized risk-adjusted performance.",
+            "The authors analyze 23,040 distinct specification combinations for each of 170 asset characteristics. A Bayesian hierarchical framework decomposes total factor return into an intrinsic characteristic component and a structural construction premium driven by weighting, sorting, and portfolio formation choices.",
+            "Out-of-sample testing reveals that portfolios engineered for maximum construction premiums deliver a CAPM alpha 3.5 percentage points higher per annum than low-premium counterparts, alongside a Sharpe ratio of 1.56. However, these returns are heavily dependent on microcap exposure and intense portfolio turnover.",
+            "Second-order analysis indicates that the observed premium is not a free lunch provided by market inefficiencies. The excess return is almost entirely consumed by execution friction, as microcap liquidity constraints and frequent rebalancing costs offset the gross alpha generation.",
+            "This finding breaks the assumption that published academic factor returns are readily accessible via simple replication. It enables a more rigorous approach to asset management by forcing quantitative researchers to model execution costs and liquidity drag directly into factor construction optimization."
+          ]
+        },
+        {
+          "id": "arxiv:2611.41813v1",
+          "headline": "Language model predicts earnings call vocabulary before market adjustment",
+          "domain": "Finance",
+          "source": "arXiv q-fin.GN",
+          "authors": "Kevin Foley, Jonathan Hartadi, Shivesh Prakash",
+          "url": "https://arxiv.org/abs/2611.41813v1",
+          "motif": "engraved printing press",
+          "brief": [
+            "A constrained language model pretrained exclusively on historical texts from 1976 to 1995 accurately forecasts specific vocabulary choices made by corporate executives during quarterly earnings calls. Operating one week prior to the event, the system detects predictable lexical patterns that the prediction market currently overlooks.",
+            "Utilizing historical transcript data and mention frequencies across 70,231 Kalshi contracts, the model achieves a 2.7 percent improvement in Brier score over baseline history models. Trading strategies exploiting the resulting price divergence yield an average return of 5.4 cents per contract after fees."
+          ],
+          "expanded": [
+            "Corporate earnings call transcripts contain structural verbal patterns that reflect ongoing operational realities and management sentiment. Prediction markets like Kalshi offer standardized binary contracts based on whether executives utter specific designated words during these broadcasts, creating a quantified framework for testing linguistic predictability against market efficiency.",
+            "The analytical architecture, designated NoLBERT-Mentions, processes the two preceding earnings calls of target firms using an encoder trained on a temporally isolated corpus spanning 1976 through 1995. This historical constraint tests whether modern financial lexicon models are strictly necessary to capture structural corporate communication habits or if foundational linguistic mechanics suffice.",
+            "Evaluated across 70,231 prediction contracts from earnings calls in 2025 and 2026, the model improves Brier score performance by 2.7 percent compared to a history-only baseline, matching the predictive accuracy of encoders trained on contemporary financial data. Integrating the model output with the prevailing Kalshi market price one week prior to the call reduces forecasting error by 2.3 percent.",
+            "Market prices react incrementally to this informational edge, traversing one-third of the total distance toward the model's implied probability within the week before the call and fully converging by the hour of the broadcast. Systematic trading strategies executed on the pricing discrepancy generate 5.4 cents per contract net of fees with a t-statistic of 3.7.",
+            "These findings demonstrate that corporate linguistic signaling contains exploitable predictability that standard market pricing fails to discount a full week ahead of public disclosure. The parity between a model utilizing a 1976-1995 pretraining corpus and modern alternatives suggests that executive rhetoric follows deeply entrenched structural conventions rather than rapidly evolving contemporary idioms."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
