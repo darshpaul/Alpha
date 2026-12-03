@@ -493,7 +493,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "arxiv:2612.01859v1",
+          "headline": "Storage fleets require more energy than single models",
+          "domain": "Econ",
+          "source": "arXiv eess.SY",
+          "authors": "Philip Q. Hanser",
+          "url": "https://arxiv.org/abs/2612.01859v1",
+          "motif": "copper storage vats",
+          "brief": [
+            "Single-reservoir models fail to capture the operational constraints of multi-unit storage fleets, overstating individual asset class ratings by up to 77 percent. Accounting for coupled reservoirs and correlated weather demands reveals severe valuation and energy-reserve errors in renewable-heavy power systems.",
+            "Simulations across 76 years of Spanish data and New England winter models demonstrate that standard independence assumptions underestimate multi-year energy needs by 27 percent. When fuel inventories correlate with cold spells, required firm capacity multiplies by up to 10."
+          ],
+          "expanded": [
+            "Evaluating grid reliability with high shares of variable renewables requires transitioning from single-reservoir approximations to multi-unit storage fleets and coupled reservoir dynamics. Standard frameworks decompose expected energy not served into power-limited and energy-limited boundary terms, pricing storage power and energy separately. However, treating a fleet of diverse storage units as an aggregate single reservoir breaks down unless dispatch precisely equalizes remaining operational hours across all assets and matches the sustained-power envelope.",
+            "The analysis models the joint state of charge of a storage fleet as a reflected stochastic process confined within a multidimensional box defined by individual unit ranges. The methodology applies 76 years of historical Spanish weather data alongside regional load profiles for New England to track boundary interactions, state-space reflections, and cross-reservoir dependencies under extreme stress events.",
+            "Quantitative findings prove that single-reservoir pricing conventions overstate the capacity value of added storage units by 21 percent to 77 percent. Furthermore, systems relying on hydrogen-like seasonal storage that assume reservoirs start each year completely full underestimate total long-duration energy requirements by 27 percent. In New England grids featuring electrified heating, correlated fuel depletion during prolonged cold spells multiplies the required added firm capacity by up to 10 and doubles inventory requirements.",
+            "These discrepancies invalidate standard capacity credit calculations and resource adequacy planning models currently deployed in decarbonized electricity markets. Second-order effects include sudden price spikes during multi-day generation lulls, severe undervaluation of long-duration seasonal storage assets, and hidden exposure to systemic generation shortfalls that current risk metrics fail to capture.",
+            "The findings break current industry reliance on independent asset valuation and annual reset assumptions in capacity markets. Policymakers and system operators must adopt joint-state fleet modeling and correlated weather stress-testing to avoid catastrophic resource shortfalls as thermal generation phases out and weather-dependent storage scales."
+          ]
+        },
+        {
+          "id": "arxiv:2612.01840v1",
+          "headline": "Extended weather records expose persistent storage energy limits",
+          "domain": "Econ",
+          "source": "arXiv eess.SY",
+          "authors": "Philip Q. Hanser",
+          "url": "https://arxiv.org/abs/2612.01840v1",
+          "motif": "dry riverbed etching",
+          "brief": [
+            "Expanding the weather record from four to seventy-six years reveals that unserved energy splits into a classical power-limited term and an uncomputed energy-limited boundary term. Multi-day renewable droughts create a heavy-tailed phase that extends energy limitation impacts up to forty hours of storage capacity.",
+            "A stratified weather simulation method reduces computational requirements by a factor of up to forty while isolating marginal values for storage power and energy. Electrified heating shifts seasonal risk to winter, altering the valuation balance between power and energy credits."
+          ],
+          "expanded": [
+            "Grid reliability models relying on short historical weather windows systematically underestimate the tail risk of long renewable droughts. Extending the observational baseline to seventy-six years captures multi-day wind and solar generation shortfalls that expose severe structural vulnerabilities in high-renewables power systems relying on battery storage.",
+            "The analysis extends the Spanish operational dataset from 1950 to 2025 and applies a weather-stratified simulation technique. This stratification reduces the necessary simulated years by a factor of three to forty, isolating drawdown episodes where cumulative deficits exceed the total energy rating of installed storage assets.",
+            "Expected energy not served cleanly decomposes into a power-limited term computable via classical capacity-outage convolution and an energy-limited boundary term driven by drawdown duration. While short records limit this boundary term to twelve hours, the seventy-six-year dataset proves it persists up to forty hours due to heavy-tailed multi-day droughts.",
+            "At a system reliability standard of 0.1 days per year of loss of load expectation, energy assets capture the value of short-duration storage while power assets capture long-duration value. Round-trip efficiency losses diminish the capacity credit for power but leave the energy credit unaffected, altering investment incentives.",
+            "Electrified heating shifts the remaining risk profile into the winter season in regions like New England, fundamentally changing the marginal contribution of storage resources. Standard capacity crediting that relies on simple day counts misallocates revenue streams, shifting value incorrectly from energy capacity to power capacity."
+          ]
+        },
+        {
+          "id": "nber:fd7fda389c",
+          "headline": "Tariff refund expectations suppress import contraction rates",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36063#fromrss",
+          "motif": "legal parchment and ledger",
+          "brief": [
+            "U.S. import response to tariff increases under the second Trump administration varies by legal statute. Goods targeted under the International Emergency Economic Powers Act, featuring statutory interest-bearing refunds, experienced significantly smaller import contractions than goods taxed under Section 232.",
+            "Importers price in the probability of a future refund, lowering the expected marginal tariff rate. Consequently, IEEPA tariff pass-through to producer prices remains muted relative to permanent Section 232 duties, while import elasticities to unrefunded shipping costs exhibit no structural deviation."
+          ],
+          "expanded": [
+            "Import response to trade restrictions depends strictly on the mechanism of implementation rather than nominal rate hikes alone. Legal statutes carrying refund provisions alter corporate calculus by inserting a probability discount into expected tariff burdens.",
+            "The study isolates trade flows across identical periods following the 2025 tariff implementations. By comparing IEEPA actions\u2014which mandate eventual interest-bearing refunds\u2014against Section 232 national security tariffs without refund channels, the authors control for baseline macroeconomic shocks.",
+            "Data reveals that import volumes for IEEPA-tariffed goods fell considerably less than those under Section 232. Furthermore, pass-through rates of IEEPA tariffs into final producer prices were substantially lower, while control variables such as shipping cost elasticities showed zero statistical divergence.",
+            "These dynamics indicate that temporary or legally contested trade barriers generate muted economic distortions compared to permanent duties. Firms treat expected refunds as cash-flow buffering instruments, altering inventory stocking and order timing strategies.",
+            "This mechanism breaks standard static trade models that assume full and immediate tariff incidence. It enables firms with strong legal or political lobbying capacity to absorb protectionist shocks through liquidity management rather than immediate supply chain realignment."
+          ]
+        },
+        {
+          "id": "nber:23732b097d",
+          "headline": "Middle powers forge autonomous trade blocs against fragmentation",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36068#fromrss",
+          "motif": "engraved merchant ledger",
+          "brief": [
+            "Middle powers restructured global trade flows following the April 2025 United States tariff announcements, systematically expanding preferential trade agreements among themselves while actively reducing direct economic exposure to the American market.",
+            "A quantitative trade model demonstrates that middle power coalitions can secure positive welfare gains through tariff coordination and deep internal integration, establishing self-enforcing economic mass capable of counteracting unilateral great power protectionism."
+          ],
+          "expanded": [
+            "The international trade architecture faces severe systemic fragmentation as great powers resort to unilateral tariff escalation, threatening the stability of the multilateral trading system and forcing non-hegemonic economies to reassess long-term dependency models.",
+            "Researchers utilized a structural quantitative trade model calibrated to global bilateral trade matrices to simulate the welfare consequences of middle power coalition formation under scenarios of aggressive, universal tariff retaliation.",
+            "Empirical data following the April 2025 tariff shock reveals that middle powers increased intra-bloc trade volumes and institutionalized preferential agreements, offsetting losses from US exposure and yielding net positive welfare gains via coordinated internal integration.",
+            "Second-order implications indicate that successful middle power coalitions alter the strategic calculus of great powers, transforming bipolar trade conflicts into a multi-tiered system where economic gravity shifts toward organized regional hubs.",
+            "This dynamic breaks the absolute dominance of bilateral hegemony in trade dispute resolution and enables a viable mechanism for sustaining global commercial exchange even if the WTO framework experiences total functional collapse."
+          ]
+        },
+        {
+          "id": "nber:cc4fe06f84",
+          "headline": "Prediction weights expose machine learning training data",
+          "domain": "AI",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36078#fromrss",
+          "motif": "precision brass astrolabe",
+          "brief": [
+            "Machine learning models require transparent metrics to satisfy regulatory demands and explain individual decisions without exposing proprietary training sets. A new mathematical framework calculates exact prediction weights, quantifying the direct contribution of every single observation in a training dataset toward any specific algorithmic output.",
+            "Derived for both standard econometric models and complex machine learning architectures, these weights translate black-box computations into auditable vectors. Empirical tests across housing markets and the film industry demonstrate that decision logic can be fully audited and communicated without revealing underlying source code or sensitive raw data."
+          ],
+          "expanded": [
+            "The opacity of modern machine learning algorithms creates severe compliance hurdles for regulated industries and undermines user trust in automated decisions. Current evaluation methods rely on post-hoc approximations that fail to provide exact accountability regarding how specific historical inputs shape future predictions. This research introduces prediction weights as a rigorous, mathematically exact metric to audit algorithmic information extraction directly from the underlying training data.",
+            "The authors derive explicit analytical formulas for prediction weights across a broad spectrum of quantitative techniques, ranging from classical linear econometrics to non-linear machine learning strategies. By tracking gradient pathways and coefficient sensitivities, the methodology isolates the precise numerical leverage exerted by individual data points. The approach is validated using empirical datasets from the residential housing market and the commercial film industry, demonstrating cross-sector applicability.",
+            "Quantitative implementation reveals that algorithmic influence is highly concentrated among a small fraction of training observations, exposing unexpected vulnerabilities to data poisoning and selection bias. In housing price predictions, specific outliers disproportionately sway valuation outputs by orders of magnitude compared to median records. Similarly, box-office revenue models show extreme sensitivity to niche historical comps, proving that aggregate predictions often rest on fragile micro-foundations.",
+            "These findings alter the calculus of data privacy and model governance by proving that aggregate predictions inherently leak structural information about their training inputs. Because prediction weights quantify the exact leverage of individual records, malicious actors can potentially reverse-engineer sensitive training data through targeted query analysis. Consequently, compliance frameworks must treat prediction weights not just as audit tools, but as surfaces vulnerable to membership inference attacks.",
+            "This methodology enables verifiable algorithmic accountability, allowing regulatory bodies to mandate transparent model disclosures without forcing firms to surrender proprietary source code. It breaks the traditional trade-off between predictive accuracy and interpretability by retrofitting transparency onto complex neural networks and ensemble methods. Ultimately, it equips risk managers with the quantitative tools required to stress-test machine learning credibility before deployment in high-stakes economic environments."
+          ]
+        },
+        {
+          "id": "arxiv:2612.02245v1",
+          "headline": "Crypto custodians share banking vulnerabilities to quantum attack",
+          "domain": "Finance",
+          "source": "arXiv cs.CR",
+          "authors": "Luciano Juvinski",
+          "url": "https://arxiv.org/abs/2612.02245v1",
+          "motif": "vault door engraving",
+          "brief": [
+            "Virtual asset service providers face quantum decryption risks that align closely with traditional banking infrastructure rather than decentralized public blockchains. While distributed networks rely on fragmented user action, centralized custodians concentrate migration authority within single organizations operating under prudential supervision.",
+            "Quantitative estimates reveal that tokenized assets with off-chain records tolerate severe cryptographic failure through legal reconciliation, whereas native crypto assets held in custody remain fully exposed to protocol upgrade schedules and compromised key infrastructure."
+          ],
+          "expanded": [
+            "Quantum computing threatens the public-key cryptography underpinning digital asset systems. This research evaluates the structural exposure of virtual asset service providers in Brazil and the United States, comparing their vulnerability profiles directly against traditional banking institutions and native public blockchains.",
+            "The methodology synthesizes regulatory frameworks governing financial intermediaries with recent empirical estimates of exposed cryptographic keys across Bitcoin, Ethereum, and Solana. It contrasts decentralized governance models against institutional custody cases including Anchorage Digital, DTCC, Nuclea, Parfin, and Liqi.",
+            "Empirical findings demonstrate that while public blockchains expose private keys permanently across millions of uncoordinated users, institutional custodians retain the technical capacity for coordinated asset migration. The residual quantum risk concentrates strictly in native crypto assets locked inside custodial infrastructure.",
+            "Second-order implications separate asset classes by their underlying legal architecture. Tokenized assets tied to off-chain ownership registries permit post-event reconciliation and recovery, whereas native digital tokens lack external legal backing and depend entirely on the timely deployment of post-quantum cryptography.",
+            "This vulnerability structure breaks the assumption that virtual asset providers inherit the resilience of public blockchains. It forces custodians to adopt centralized banking migration patterns, weaponizing prudential oversight to execute systemic cryptographic upgrades before Shor-scale quantum hardware matures."
+          ]
+        },
+        {
+          "id": "nber:79d14a8eb0",
+          "headline": "Financial crises permanently suppress emerging green technology innovation",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36061#fromrss",
+          "motif": "rusted iron machinery",
+          "brief": [
+            "Financial shocks disproportionately destroy young firms developing new technologies because emerging sectors rely heavily on constrained external capital compared to mature industries.",
+            "Micro-level evidence from German patent data proves credit tightening forces young innovators out of green sectors, explaining one-fifth of post-crisis stagnation."
+          ],
+          "expanded": [
+            "Macroeconomic paradigm transitions depend on complementary innovations to diffuse new technologies across industries. When financial crises disrupt capital allocation, investment does not decline uniformly; emerging technological sectors suffer disproportionately higher losses than mature incumbents.",
+            "The analysis integrates a Schumpeterian endogenous growth model featuring financial frictions with microeconomic causal evidence drawn from German firm patenting behavior surrounding the Global Financial Crisis of 2008.",
+            "Path dependence forces firms to accumulate expertise in prior paradigms, causing young firms to self-select into emerging technologies. Because young firms face severe financial constraints, liquidity shocks depress new technology innovation, stalling aggregate carbon-reducing patent shares.",
+            "Credit contractions permanently alter industrial composition by eliminating the cohort of young firms best positioned to drive structural transitions, creating long-term productivity and environmental growth penalties.",
+            "This mechanism breaks the assumption that market-driven recovery is neutral across technological vintages, proving that monetary tightening actively locks economies into carbon-heavy legacy paradigms."
+          ]
+        },
+        {
+          "id": "nber:cd1ae9365c",
+          "headline": "Vertical integration drives higher wholesale electricity prices",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36073#fromrss",
+          "motif": "industrial chimney etching",
+          "brief": [
+            "Vertical integration in electricity markets operates anti-competitively under conditions of demand uncertainty and incomplete insurance. Risk-averse firms hedging retail obligations with fixed forward contracts acquire large long positions that distort bidding incentives upward.",
+            "Empirical analysis of unit-hour auction data reveals that integrated entities bid significantly less aggressively than pure generation rivals. Introducing load-following contracts successfully eliminates this structural distortion, intensifying competition and improving market welfare."
+          ],
+          "expanded": [
+            "Conventional economic theory posits that vertical integration mitigates market power by aligning generation assets with retail demand, thereby reducing incentives to inflate wholesale spot prices. This paper demonstrates the exact inverse under specific contracting constraints. When firms are risk-averse and restricted to standard fixed-quantity forward contracts that fail to insure stochastic demand shocks, integration actively promotes anti-competitive bidding behavior.",
+            "The authors evaluate this dynamic using granular unit-hour auction data from wholesale electricity markets. The empirical strategy tracks bidding profiles, contractual obligations, and net positions of vertically integrated firms versus generation-only market participants. This setup isolates the hedging requirements driven by volatile retail load obligations and quantifies their direct transmission into strategic bidding anomalies.",
+            "Quantitative findings indicate that integrated firms consistently hold large long positions in the forward market to protect against retail liabilities. To safeguard these positions, these actors submit higher, less competitive bids in the spot auction compared to pure generators. The structural presence of standard forward contracts creates an endogenous profit incentive to elevate wholesale settlement prices.",
+            "Second-order implications challenge the foundational design of energy risk management and regulatory oversight. Standard financial hedging tools, rather than stabilizing markets, can weaponize compliance mandates against consumer welfare by altering the underlying auction dynamics. Risk aversion combined with rigid contracting transforms hedging into a tacit mechanism for price manipulation.",
+            "These findings break the assumption that traditional forward contracts are universally welfare-enhancing in imperfectly insured markets. Conversely, the introduction of load-following contracts\u2014instruments capable of dynamically hedging quantity risk\u2014successfully neutralizes the anti-competitive mechanism, intensifying spot market competition and raising overall economic welfare."
+          ]
+        }
+      ]
     }
   }
 }
