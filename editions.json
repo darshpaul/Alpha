@@ -655,6 +655,171 @@
           ]
         }
       ]
+    },
+    "12 03 26": {
+      "10AM": [
+        {
+          "id": "arxiv:2612.04137v1",
+          "headline": "Active Weight Reinforcement Learning Beats Portfolio Benchmarks",
+          "domain": "Finance",
+          "source": "arXiv q-fin.CP",
+          "authors": "Joshua Rosaler, Keiko Kimura, Hanyi Chen",
+          "url": "https://arxiv.org/abs/2612.04137v1",
+          "motif": "engraved brass compass",
+          "brief": [
+            "Reinforcement learning agents trained on active weight deviations rather than full portfolio weights systematically outperform both static benchmarks and traditional mean-variance optimization models. By predicting tilts relative to a given baseline instead of absolute allocations, the agent operates in a reduced action space specifically optimized for information ratio maximization.",
+            "Tested across eleven SPY GICS sector ETFs against cap-weighted and equal-weighted benchmarks, the differential information ratio reward function successfully drives excess returns. The mechanism bypasses the high-dimensional noise inherent in full portfolio generation, directly isolating benchmark alpha through disciplined relative positioning."
+          ],
+          "expanded": [
+            "Most reinforcement learning applications in portfolio optimization commit a structural error by forcing agents to compute absolute asset weights from scratch at every timestep. This approach exponentially scales the exploration problem and degrades sample efficiency. Shifting the action space to active weights\u2014expressing positions solely as deviations from a known benchmark\u2014constrains the policy domain and aligns directly with the objective of active management.",
+            "The methodology replaces standard reward functions with the differential information ratio, a mathematical generalization of the differential Sharpe ratio adapted for benchmark-relative performance. Empirical testing utilizes a universe of eleven SPY GICS sector exchange-traded funds. The models are evaluated out-of-sample against both a standard market-cap-weighted SPY benchmark and an equal-weighted benchmark, running parallel comparisons against classical active mean-variance optimization strategies.",
+            "Quantitative evaluation confirms that the active reinforcement learning architecture surpasses both static benchmarks and traditional mean-variance optimization counterparts in out-of-sample information ratio. The agent achieves this through steady convergence on risk-adjusted excess returns, avoiding the extreme turnover spikes and covariance matrix estimation errors that typically plague static quantitative portfolio construction.",
+            "These results indicate that policy gradient methods fail in finance not due to intrinsic limitations of reinforcement learning, but due to poorly specified action spaces and reward structures. By forcing the agent to learn the entire portfolio distribution, prior studies effectively discarded the structural information already encoded in market capitalization or naive weighting schemes.",
+            "This framework enables the deployment of deep reinforcement learning in institutional asset management where beating a benchmark is the sole mandate. It breaks the reliance on noisy covariance inversions required by mean-variance optimization, replacing them with model-free policy adjustments that directly target tracking error efficiency and information ratio expansion."
+          ]
+        },
+        {
+          "id": "arxiv:2612.03106v1",
+          "headline": "Larger training datasets fail to eliminate model memorization",
+          "domain": "AI",
+          "source": "arXiv cs.AI",
+          "authors": "Bradford Levy, Humzah Merchant",
+          "url": "https://arxiv.org/abs/2612.03106v1",
+          "motif": "engraved printing press plate",
+          "brief": [
+            "Modern language models retain look-ahead bias regarding historical data despite shifting development paradigms and massive scale increases. Analyzing over 160 checkpoints reveals that scaling data volume relative to fixed model capacity attenuates rote retention at a logarithmic rate.",
+            "This attenuation is sufficiently slow that extreme data-to-capacity ratios still fail to eliminate memorization entirely. High-frequency themes, macroeconomic trends, and major financial headlines remain persistently encoded, undermining the validity of zero-shot evaluations on historical data."
+          ],
+          "expanded": [
+            "Prior literature established that artificial intelligence models suffer from look-ahead bias when processing information prior to their knowledge cutoffs. However, those findings relied on outdated scaling paradigms. This study evaluates whether contemporary development regimes resolve the issue of data contamination and rote memorization.",
+            "The authors executed a controlled experiment alongside an observational study tracking more than 160 distinct model checkpoints. This dual approach measured how varying training data volume against fixed parameter counts impacts the retrieval of pre-cutoff factual sequences and recurring thematic narratives.",
+            "Empirical results indicate a nuanced reality. While increasing training data size for a fixed model capacity does attenuate memorization, the decay rate is remarkably slow. Even at extreme ratios where data volume vastly exceeds model capacity, residual memorization persists without asymptotic convergence to zero.",
+            "Consequently, information exhibiting high repetition in the training corpus escapes generalization and is directly stored. Macroeconomic indicators, major geopolitical events, and headline financial results are routinely memorized rather than inferred, systematically distorting model performance metrics.",
+            "This dynamic invalidates standard benchmark assumptions regarding out-of-sample testing on historical periods. It necessitates new evaluation protocols that explicitly filter high-frequency thematic repetitions or apply heavier penalties to models exhibiting deterministic historical recall."
+          ]
+        },
+        {
+          "id": "arxiv:2612.02887v1",
+          "headline": "Observable Augmented Martingale Optimal Transport Narrows Bounds",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Charlie Che, Pradeepta Das, Tongseok Lim",
+          "url": "https://arxiv.org/abs/2612.02887v1",
+          "motif": "engraved balancing scales",
+          "brief": [
+            "Multi-asset derivatives pricing suffers from loose model-free bounds because standard martingale optimal transport leaves cross-asset dependence unspecified. We introduce observable-augmented martingale optimal transport, integrating finitely many statically traded instruments into the marginal calibration framework.",
+            "Dual optimization yields explicit super- and sub-hedging certificates via sparse linear programming. Tested on three-date worst-of autocallables with $10^{12}$ paths, imposing thirty observable prices narrows worst-case pricing intervals by up to sixty-six percent."
+          ],
+          "expanded": [
+            "Model-free pricing of multi-asset exotic derivatives typically relies on martingale optimal transport, which calibrates to one-dimensional risk-neutral marginals at each date. However, this approach fails to constrain intertemporal and cross-asset dependence, resulting in overly wide robust pricing and hedging intervals that render risk management impractical for complex structures.",
+            "We augment the standard martingale optimal transport framework by incorporating finitely many statically traded observables as linear pricing constraints. This methodology expands the static hedge space beyond separable vanilla portfolios. Under continuous separable integrable growth bounds and a relative-interior condition on observable prices, we prove augmented duality and establish the existence of optimal martingale laws and static observable multipliers.",
+            "Applying this framework to a three-date SPX and NDX worst-of autocallable across grids with ten to the power of twelve paths yields significant quantitative tightening. When marginals and thirty observable prices are imposed exactly from a synthetic martingale law, robust pricing intervals narrow by forty-seven to sixty-six percent across four dependence scenarios.",
+            "When empirical marginals, thirty observable prices, and an autocall target price are sourced from an independent benchmark library with observable prices constrained within five percent bands, the robust interval narrows by forty-eight percent while successfully containing the true benchmark autocall price.",
+            "This methodology breaks the computational and theoretical limits of unconstrained martingale optimal transport by transforming intractable infinite-dimensional problems into sparse linear programs. The resulting explicit row duals provide immediate, actionable super- and sub-hedging certificates for multi-asset exotic books."
+          ]
+        },
+        {
+          "id": "hf:2611.36547",
+          "headline": "Dynamic routing enables extreme Mixture of Experts pruning",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Maximilian Kleinegger, Dan Alistarh",
+          "url": "https://arxiv.org/abs/2611.36547",
+          "motif": "engraved skeleton keys",
+          "brief": [
+            "Mixture-of-Experts models resist pruning past fifty percent sparsity because existing methods rely on static objectives that ignore prompt-level routing variance. Static removal collapses accuracy or forces narrow task specialization.",
+            "KEEP evaluates prompts during the prefill phase via a lightweight linear predictor to dynamically select active experts for decoding. Co-designed memory management across GPU, RAM, and disk eliminates storage bottlenecks, preserving model performance at high sparsity levels."
+          ],
+          "expanded": [
+            "Mixture-of-Experts architectures offer high capacity but suffer from massive memory footprints during inference. Pruning static subsets of experts typically triggers catastrophic accuracy degradation once sparsity exceeds fifty percent, preventing efficient edge or constrained deployment.",
+            "The authors demonstrate that expert utilization is highly dynamic, varying significantly across individual prompts, domains, and between prefill and decoding phases. Static pruning fails to capture this input-dependent variance, treating uniform expert subsets as universally important.",
+            "KEEP introduces a two-stage mechanism. It executes the prefill phase on the unpruned model to capture routing decisions, then applies a lightweight offline-calibrated linear predictor to select the exact expert subset required for the decoding phase.",
+            "Across models ranging from 35 billion to 749 billion parameters, KEEP retains ninety-nine percent of dense model accuracy at fifty percent sparsity, and ninety to ninety-seven percent accuracy at seventy-five percent sparsity.",
+            "By coupling dynamic expert selection with a hardware-aware serving engine that caches active weights across GPU and host memory, KEEP avoids disk read latency during decoding, increasing end-to-end inference throughput by up to three times compared to standard engines."
+          ]
+        },
+        {
+          "id": "arxiv:2612.04096v1",
+          "headline": "Factor volatility drives stock correlation matrix diffusion",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Sebastien Valeyre",
+          "url": "https://arxiv.org/abs/2612.04096v1",
+          "motif": "engraved brass compass",
+          "brief": [
+            "Measuring time-varying stock correlation matrices is obscured by high-frequency noise. Using five-minute intraday returns for 500 equities, the covariance structure is reduced to 23 market-neutral risk factors to isolate true matrix increments.",
+            "A stochastic volatility model where correlations remain constant at the factor level successfully reproduces observed eigenvector diffusion. Leading eigenvectors dynamically allocate to the most volatile factors without requiring complex matrix-level stochastic processes."
+          ],
+          "expanded": [
+            "Stock return correlation matrices evolve continuously, but empirical observation is severely contaminated by measurement noise. Conventional estimation techniques fail to separate true structural shifts from random noise fluctuations across high-dimensional equity portfolios.",
+            "The methodology aggregates 500 individual stocks into 23 distinct market-neutral risk factors derived from fundamental financial data. This dimensionality reduction filters noise, enabling precise measurement of matrix increments through the scaling behavior of the largest eigenvalue and its spectral distribution.",
+            "Empirical analysis reveals that the largest eigenvalue scales predictably with the time lag. A parsimonious model driven strictly by the stochastic volatility of underlying risk factors outperforms five benchmark models, including Wishart processes, Wright-Fisher diffusions, and random walks on rotation matrices.",
+            "Because the 23 risk factors are non-orthogonal, stochastic factor volatility alone induces significant and realistic rotation of the eigenvectors. The model demonstrates that leading eigenvectors consistently invest in whichever factors exhibit peak volatility at any given trading date.",
+            "This mechanism replaces complex, multi-parameter matrix diffusion models with a single-parameter calibration focused solely on factor variance. The approach enables robust forecasting of portfolio risk and correlation breakdowns without over-fitting to historical noise."
+          ]
+        },
+        {
+          "id": "arxiv:2612.02801v1",
+          "headline": "Cooperative pricing resolves defaultable insurance equity circularity",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Philippe Artzner, Delia Coculescu, Freddy Delbaen",
+          "url": "https://arxiv.org/abs/2612.02801v1",
+          "motif": "chiaroscuro balance scales",
+          "brief": [
+            "Insurance pricing under default risk is inherently circular because premia and equity finance asset bases, asset levels dictate contractual recoveries, and those recoveries dictate required premia. Traditional actuarial cost-allocation models fail when firms can default.",
+            "A utility-free cooperative framework utilizing fuzzy Arrow-Debreu coalitional games resolves this circularity without requiring subjective risk preferences. The model jointly determines contract-level premia, endogenous equity capital, and insolvency risk allocations under non-convex market conditions."
+          ],
+          "expanded": [
+            "When an insurer faces potential default, pricing shifts from a standard collective risk cost-allocation problem to a interdependent equilibrium puzzle. Premiums and equity capitalize the asset base, asset values determine recovery rates, and recovery rates determine what policyholders should logically pay. This paper constructs a rigorous mathematical framework to price insurance and allocate insolvency risk simultaneously without assuming policyholder utility functions or requiring ex post surplus participation.",
+            "The authors develop a fuzzy Arrow-Debreu coalitional game to bypass the limitations of classical convex pricing models. Because default risk introduces non-convexities that invalidate standard core-existence theorems, the proof relies on convex, commonotonic, default-free valuation functionals satisfying strict continuity constraints. This establishes that the induced non-convex insurance game maintains a non-empty core.",
+            "The quantitative core of the paper demonstrates that each contract can be priced precisely as the expected value of its defaultable payoff using a pricing measure drawn from the subgradient of the aggregate liability. Simultaneously, the insurer's required equity contribution is determined endogenously as the exact economic value of its limited-liability payoff, linking capital buffers directly to risk generation.",
+            "Second-order implications challenge traditional regulatory capital requirements by tying solvency cushions mathematically to the marginal liability subgradient rather than arbitrary static ratios. This mechanism ensures that the firm retains its internal surplus efficiently while charging policyholders an exact price reflecting their contribution to joint default probability.",
+            "This framework breaks the reliance on subjective expected utility models in insurance mathematics and enables exact pricing in distressed or thin capitalization regimes. It provides regulators and actuaries with an explicit equilibrium premium rule that harmonizes contract pricing and balance-sheet equity under actual default probabilities."
+          ]
+        },
+        {
+          "id": "arxiv:2612.01811v1",
+          "headline": "Neural architecture search removes financial model tailoring",
+          "domain": "Finance",
+          "source": "arXiv cs.LG",
+          "authors": "Gianluca Peri, Francesco D'Angelo, Andrea Nocentini",
+          "url": "https://arxiv.org/abs/2612.01811v1",
+          "motif": "engraved brass compass",
+          "brief": [
+            "Neural architecture search eliminates manual model design for financial time series forecasting without significant performance degradation. By automating LSTM configuration through classification-with-rejection evaluation frameworks, the system processes heterogeneous limit order book data without manual tuning.",
+            "Removing human inductive bias standardizes multi-asset forecasting pipelines. The automated framework generalizes across top-of-the-book and full-depth order book inputs, trading compute overhead for universal architectural applicability."
+          ],
+          "expanded": [
+            "State-of-the-art financial forecasting architectures rely heavily on manual inductive biases and ad-hoc engineering for specific data granularities. This paper demonstrates that automated neural architecture search on baseline long short-term memory networks achieves comparable predictive performance while eliminating manual design constraints entirely.",
+            "The authors deploy neural architecture search across diverse financial datasets, including top-of-the-book feeds and full limit order book snapshots. Performance is evaluated through the lens of classification-with-rejection, introducing a risk-mitigation metric previously unused in systematic architecture optimization for market forecasting.",
+            "Empirical benchmarks indicate that automated LSTM configurations match the predictive accuracy of heavily engineered domain-specific models. The search framework consistently converges on robust recurrent structures capable of ingesting varied input dimensions with negligible degradation in directional accuracy.",
+            "Universal architecture search reduces engineering overhead in algorithmic trading infrastructure by decoupling feature representation from model design. Automated pipelines can reconfigure forecasting layers dynamically as market microstructure or data feed specifications evolve over time.",
+            "This methodology breaks the dependency on specialized financial machine learning research teams for every new data feed ingestion. It enables automated, zero-touch deployment of trading models across fragmented asset classes, shifting human capital from architectural design to execution infrastructure."
+          ]
+        },
+        {
+          "id": "arxiv:2612.04009v1",
+          "headline": "Factor loadings follow linear rank distribution empirically",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Sebastien Valeyre",
+          "url": "https://arxiv.org/abs/2612.04009v1",
+          "motif": "engraved ledger table",
+          "brief": [
+            "Portfolio weights proportional to asset rank are empirically optimal because factor loadings naturally scale linearly with characteristic rank across major US equities. Rather than existing merely as an ad-hoc heuristic to mitigate outlier distortion, rank-linearity emerges as a fundamental characteristic of constrained principal component analysis.",
+            "Investors sorting assets without quantile preferences generate a uniform distribution of capital across the rank spectrum. This uniform sorting mechanism forces factor loadings into exact linear alignment with characteristic rank for nine of fourteen tested market features, governing the structural transmission of risk."
+          ],
+          "expanded": [
+            "Factor portfolios historically rely on rank-based weighting schemes primarily to suppress the disproportionate influence of statistical outliers in noisy datasets. This paper demonstrates that linear rank weighting is not simply an arbitrary risk-management convention but an accurate description of empirical reality in large capitalization US equities.",
+            "The analysis measures factor loadings associated with specific asset characteristics without imposing preliminary shape assumptions by employing principal component analysis under structural constraints. This agnostic methodology isolates the true mathematical shape of the loading curves across fourteen distinct financial characteristics.",
+            "Quantitative measurements reveal that factor loadings exhibit strict linearity relative to characteristic rank in nine out of fourteen evaluated characteristics. This linear relationship holds true for nearly all of the strongest known market anomalies, confirming that the structural relationship between rank and factor exposure is systematic rather than coincidental.",
+            "These findings suggest that asset pricing models must account for linear rank geometry as a baseline condition rather than an approximation. The prevalence of linearity across dominant characteristics implies that standard portfolio construction techniques inadvertently align with an underlying market invariant driven by aggregate capital allocation mechanics.",
+            "This proof breaks the assumption that rank-based weighting is merely a robust heuristic, repositioning it as a reflection of underlying market equilibrium physics. It enables more precise modeling of factor crowding and improves the theoretical foundations of quantitative portfolio optimization under capacity constraints."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
