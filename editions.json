@@ -819,7 +819,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "hf:2612.05675",
+          "headline": "Coding agents fold proteins using retrieved templates",
+          "domain": "AI",
+          "source": "arXiv / HF (15\u2191)",
+          "authors": "Tong Zheng, Yanshuo Chen, Xidong Wu",
+          "url": "https://arxiv.org/abs/2612.05675",
+          "motif": "anatomical copper engraving",
+          "brief": [
+            "Frontier coding agents predict three-dimensional protein structures from amino acid sequences across CASP16 targets when evaluated under fixed time budgets without auxiliary neural networks. The benchmark tests twelve models from Google, OpenAI, and Anthropic in both open-book and closed-book settings to establish baseline capabilities.",
+            "Top models achieve a mean GDT_TS of 56.9 with database access, matching AlphaFold 3 on targets with close structural templates, but drop to 24.1 in closed-book conditions. Traditional force fields and Rosetta feedback fail to improve candidate selection above random chance."
+          ],
+          "expanded": [
+            "General-purpose coding agents demonstrate unexpected proficiency in structural biology tasks when provided with appropriate database access and execution environments. This study evaluates twelve frontier coding systems using the Dream-Folding-Bench framework to measure all-atom structure prediction performance on CASP16 targets without relying on specialized folding neural networks.",
+            "The evaluation methodology contrasts open-book settings, where agents access sequence and structure databases, against closed-book settings, which strip database access. Models operate under fixed time budgets, writing and executing their own code to generate three-dimensional coordinates from raw amino acid inputs.",
+            "The leading agent, Fable 5.2, records a mean GDT_TS of 56.9 in the open-book condition, rivaling AlphaFold 3 when valid structural templates exist in the retrieved databases. Conversely, performance collapses to 24.1 GDT_TS in the closed-book setting, dropping below half of reference performance on novel targets lacking detectable database matches.",
+            "Second-order analysis reveals that traditional biophysical validation tools perform poorly as internal critics for autonomous agents. Specifically, feedback from Rosetta and standard molecular force fields performs on par with random guessing when agents attempt to select the superior output between two generated structural candidates.",
+            "These findings indicate that current language-driven coding agents function primarily as sophisticated retrieval and pipeline orchestration engines rather than ab initio thermodynamic reasoners. This capability breaks traditional boundaries between general software engineering benchmarks and specialized scientific prediction tasks, while exposing critical gaps in automated error correction."
+          ]
+        },
+        {
+          "id": "arxiv:2612.05850v1",
+          "headline": "Isolating product emission footprints via debiased trade data",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Quinten De Wettinck",
+          "url": "https://arxiv.org/abs/2612.05850v1",
+          "motif": "engraved balance scale",
+          "brief": [
+            "Integrating sustainability metrics into economic complexity requires granular product-level indicators, but fine-grained trade data suffers from severe unobserved confounding. Existing weighted-average approaches fail to separate true product contributions from aggregate country-level outcomes, rendering them unreliable for lifecycle analysis.",
+            "The Product-level Debiased Machine Learning framework isolates the precise contribution of four-digit Harmonized System export categories to national outcomes while controlling for high-dimensional confounders. This method successfully recovers true product rankings and aligns closely with external lifecycle emission benchmarks where standard indicators fail."
+          ],
+          "expanded": [
+            "Macroeconomic outcome metrics struggle to incorporate granular sustainability targets due to a lack of clean, disaggregated data. National aggregates like total emissions are heavily confounded by unobserved country-specific and product-specific characteristics. Traditional proxy methods assign national totals downward via weighted averages, ignoring structural variations in production efficiency and compounding estimation bias.",
+            "The authors introduce Product-level Debiased Machine Learning to parse four-digit Harmonized System export data against national outcomes. The methodology implements high-dimensional controls for both country and product dimensions, removing confounding factors that obscure the genuine environmental footprint of individual traded commodities. This separates the direct contribution of specific goods from broader macroeconomic noise.",
+            "When applied to national CO2 emissions, the P-DML estimates align significantly better with independent, lifecycle-based product emission benchmarks than conventional weighted-average indicators. In semi-synthetic validation settings where true product emission factors are synthetically generated and known, P-DML successfully recovers the exact true product rankings, whereas standard weighted averages completely fail to resolve the correct hierarchy.",
+            "Addressing confounding bias at the product level transforms how researchers map macroeconomic outputs to microeconomic inputs. By establishing a rigorous statistical bridge between aggregate national performance and specific export categories, the framework eliminates the distortion that traditionally plagues top-down environmental accounting and trade-based footprint attribution.",
+            "This mechanism enables precise carbon border adjustment tracking, targeted supply chain interventions, and empirically sound ESG integration into global trade networks. It breaks the reliance on blunt, sector-wide emission averages, replacing them with granular, bias-corrected indices capable of withstanding rigorous econometric scrutiny."
+          ]
+        },
+        {
+          "id": "nber:622f267ea5",
+          "headline": "Macroeconomic model isolates drivers of currency exchange rates",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36066#fromrss",
+          "motif": "engraved currency plates",
+          "brief": [
+            "A new macroeconomic model maps the cross-section of exchange rates into a two-factor structure driven by global output shocks and financial risk repricing. Currency exposures are strictly determined by two variables: national commodity export shares and sovereign dollar asset holdings.",
+            "Countries heavily exposed to commodities or maintaining low dollar reserves react aggressively to global output and financial shocks. Conversely, economies with minimal commodity reliance and high dollar assets exhibit low volatility dominated almost entirely by idiosyncratic shocks."
+          ],
+          "expanded": [
+            "The cross-section of currency exchange rates has long lacked a unified structural framework that links micro-level country characteristics directly to macro-level asset pricing anomalies. Traditional models struggle to explain why different currencies react orthogonally to identical global shocks. This paper introduces a macroeconomic general equilibrium framework where currency returns are governed by a two-factor structure. The model demonstrates that a nation's structural balance sheet dictates its foreign exchange beta.",
+            "Methodologically, the authors construct a structural asset pricing model that explicitly incorporates international trade in commodities alongside financial intermediation frictions involving dollar-denominated assets. By estimating the model-implied factor structure using cross-country data, the framework isolates global output shocks from pure financial shocks that alter the global price of risk. The interaction between commodity dependence and dollar liquidity serves as the primary transmission channel for external shocks.",
+            "Quantitative estimation reveals sharp heterogeneity across the global currency spectrum. Economies with high commodity exposure or depleted dollar asset reserves experience high-beta exposures to both global output fluctuations and risk-repricing shocks. In contrast, nations with low commodity exposure and substantial dollar asset portfolios display dampened volatility, with their exchange rate movements governed primarily by idiosyncratic domestic factors rather than systemic global contagion.",
+            "These findings alter the interpretation of currency carry trades and global safe-haven dynamics. The implicit safety of the US dollar and similar reserve currencies is not merely a sentiment-driven phenomenon but a mechanical byproduct of global asset distribution and balance sheet structure. When global financial conditions tighten, countries lacking dollar buffers absorb disproportionate exchange rate depreciation as capital flees toward structural creditors.",
+            "This framework breaks simplistic purchasing power parity assumptions and enables more precise vulnerability mapping for emerging market central banks. By quantifying exact exposures based on observable commodity shares and dollar reserves, policymakers can better forecast exchange rate collapses during global risk-off events and design targeted reserve accumulation strategies to insulate domestic financial systems."
+          ]
+        },
+        {
+          "id": "nber:93fd21d369",
+          "headline": "Nitrogen extraction dictated global state capacity and urbanization",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36062#fromrss",
+          "motif": "engraved agricultural terrace",
+          "brief": [
+            "Human population limits and state formation over the last twelve thousand years depended entirely on the mechanical methods used to replace soil nitrogen depleted by harvests. Societies relied sequentially on long fallow, manure, legumes, paddy flooding, night soil, and finally the 1913 Haber-Bosch industrial process.",
+            "While surplus per individual farm household remained relatively constant across technologies, surplus per square kilometer varied by a factor of up to 120. Intensive systems concentrated population density, enabling 96 percent of historical cities and nearly all major empires to occupy less than two percent of arable land."
+          ],
+          "expanded": [
+            "The historical carrying capacity of human civilizations was constrained less by absolute land area than by the biological nitrogen fixation required to sustain continuous cereal agriculture. Each harvest strips reactive nitrogen from the soil, creating a hard physical ceiling on human density until nutrient replacement mechanisms are successfully scaled.",
+            "The study maps agricultural regimes onto the HYDE 3.5 spatial grid from 100 CE to 1900, cross-referencing implied agricultural yields and population densities against documented historical settlement records, urbanization rates, and the territorial extents of historical states.",
+            "Quantitative metrics reveal that while household-level surplus stayed flat, areal surplus under paddy and flood farming was 35 to 120 times higher than under long fallow systems. Between 1000 BCE and 1800, between 38 and 45 percent of all humans lived on the densest two percent of land, with 88 to 96 percent of cities exceeding 100,000 residents anchored entirely to intensive farming regimes.",
+            "This extreme spatial inequality dictated geopolitical power structures, allowing 49 of the 52 historical polities holding over five million subjects to emerge exclusively within high-density, nitrogen-intensive river basins and floodplains rather than vast pastoral steppes.",
+            "The post-1800 demographic explosion broke these historical constraints via synthetic nitrogen synthesis, fossil-fuel mechanization, and global shipping, though agricultural vulnerability persists today in regions like Sub-Saharan Africa and parts of South Asia where access to industrial inputs remains constrained."
+          ]
+        },
+        {
+          "id": "hf:2612.03907",
+          "headline": "Recurloop Transformer Maximizes Compute Efficiency Through Dual Superposition",
+          "domain": "AI",
+          "source": "arXiv / HF (19\u2191)",
+          "authors": "Wenjun Feng, Yifei Shen, Hao Liu",
+          "url": "https://arxiv.org/abs/2612.03907",
+          "motif": "engraved brass gears",
+          "brief": [
+            "Scaling transformer performance without expanding physical parameter counts requires exploiting superposition across both vertical depth and horizontal token dimensions. Naive single-stream composition of these loops causes representational interference between token identity and carried historical state, degrading capacity relative to standard looped baselines.",
+            "The Recurloop architecture resolves this conflict via gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and periodic multi-pass scheduling. Preserving an unperturbed pathway for token identity enables cleaner information fusion, delivering up to 2.39x FLOP efficiency and substantial wall-clock speedups on identical hardware."
+          ],
+          "expanded": [
+            "Scaling paradigms in large language models have traditionally treated parameter count, compute, and data volume as tightly coupled variables, leaving finite-parameter efficiency underexplored. Superposition offers an alternative route by forcing shared weights to perform multiple computational steps across orthogonal autoregressive dimensions. However, attempting to simultaneously loop vertical depth within tokens and horizontal cross-token states creates destructive interference. Token identities and historical context collide within a single stream, destroying the representational fidelity required for complex reasoning and matching only baseline performance.",
+            "The Recurloop architecture utilizes mechanistic analysis and ablation insights to decouple these conflicting pathways. It implements an asymmetric two-stream multiplexing scheme alongside gated RMS-rescaled feedback and a periodic multi-pass schedule. By isolating the unperturbed token pathway from the recurrent historical state loop, the model prevents signal degradation during iterative processing. This structural separation permits clean information fusion between current inputs and accumulated context without requiring proportional expansions in physical parameter scale or dataset repetition.",
+            "Evaluated across model scales from 113 million to 1.3 billion parameters, Recurloop consistently outperforms standard architectures and conventional looped baselines under strictly matched token and FLOP budgets. The model achieves up to 2.39x FLOP efficiency, or 2.0x efficiency in non-repeated data regimes, alongside 1.64x to 1.85x H100 wall-clock training speedups. At the 1.3 billion parameter scale, Recurloop demonstrates enhanced entity tracking and scratchpad-free code execution, outperforming the Qwen3.5-2B-Base model across ten benchmark tasks as well as specific math and coding evaluations.",
+            "The integration of Parallel KV caching aligns inference execution with the training paradigm, enabling full-prefix decoding capabilities. At the 1.3 billion parameter tier, this decoding strategy yields a 7.6 point performance gain while retaining 87% to 93% of standard single-pass inference speed. These results prove that recurrent weight-sharing mechanisms can scale effectively without incurring the typical autoregressive latency bottlenecks or degradation in memory bandwidth utilization.",
+            "Recurloop disrupts the prevailing assumption that scaling model capacity strictly demands proportional increases in hardware footprint and physical memory allocation. By proving that fixed parameter counts can be driven to higher effective dense capacities through structured dual-dimension superposition, the architecture lowers the training and inference cost floor for frontier capability models. The release of open-weights, code, and training configurations establishes a new baseline for compute-optimal transformer design."
+          ]
+        },
+        {
+          "id": "hf:2612.03306",
+          "headline": "Vision Language Models Navigate Hidden Spaces Without Training",
+          "domain": "AI",
+          "source": "arXiv / HF (17\u2191)",
+          "authors": "Sangoh Lee, Sangwoo Mo, Wook-Shin Han",
+          "url": "https://arxiv.org/abs/2612.03306",
+          "motif": "closed wooden cabinet",
+          "brief": [
+            "Pretrained vision-language models possess latent exploration capabilities capable of matching oracle-view accuracy without dedicated reinforcement learning or external exploration policies. By prompting models to articulate missing evidence, predict action outcomes, and review observations sequentially, frozen architectures autonomously direct camera and interaction commands.",
+            "Across 2,420 ESI-Bench trials, Qwen3.8-27B achieves 72.8 percent accuracy, trailing oracle benchmarks by only 0.7 points while outperforming external exploration baselines by 11.2 points on held-out scenes. Physical mobile manipulators utilizing this zero-shot protocol reach 66.9 percent success against a 24.4 percent baseline from initial views."
+          ],
+          "expanded": [
+            "Standard vision-language models operate reactively on visible pixels, failing when critical task evidence is occluded behind objects or enclosed inside containers. Resolving hidden targets traditionally requires training separate exploration modules to direct active perception. This research demonstrates that zero-shot prompting alone unlocks hidden navigational strategies latent within pretrained architectures.",
+            "The evaluation uses ESI-Bench across 17 tasks comprising 2,420 distinct questions paired with physical mobile manipulator tests. The framework forces the frozen VLM to explicitly state required evidence, simulate the visual outcome of a prospective action, and evaluate incoming observations before executing subsequent commands or issuing a final answer.",
+            "Quantitative results show Qwen3.8-27B and Muse Glimmer-30B attain 72.8 percent and 68.3 percent average task accuracy, reaching within 0.7 and 2.5 points of human-operated oracle views. On held-out scenes, Qwen surpasses five dedicated exploration baselines by 11.2 points while utilizing fewer total actions. Physical hardware tests yield a 66.9 percent success rate across 160 trials.",
+            "Explicit reasoning loops are mandatory to sustain performance; internal chain-of-thought prompting raises Qwen's benchmark accuracy by 5.9 points compared to a marginal 0.5-point gain without reasoning. Error analysis indicates failures stem from premature termination or incorrect inference despite possessing sufficient evidence, rather than action exhaustion.",
+            "This capability eliminates the necessity for separate active perception subnets and reinforcement learning loops in embodied agents. Generalist vision models can now autonomously perform closed-loop information-seeking behaviors natively, shifting the bottleneck of robotic manipulation from policy training to reasoning density."
+          ]
+        },
+        {
+          "id": "nber:b4517b19ff",
+          "headline": "Mobile money taxation destroys network value in Tanzania",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36065#fromrss",
+          "motif": "ink stained ledger",
+          "brief": [
+            "A transaction levy on mobile money in Tanzania reduces overall transaction volume by a third while exhibiting extreme baseline sensitivity. Users respond to the mere presence of the tax rather than its marginal rate, showing zero recovery after multiple rate cuts until the levy is fully removed.",
+            "The fiscal burden propagates through the payment graph to untaxed nodes, causing business wage disbursements to drop by ten percent. The deadweight loss totals forty-seven cents per shilling raised, exceeding standard value-added tax inefficiencies by multiples."
+          ],
+          "expanded": [
+            "Taxing mobile money infrastructure shrinks the total transaction base by one-third through immediate behavioral withdrawal. Economic agents treat the implementation of the levy as a structural regime shift rather than a standard price signal.",
+            "Researchers analyzed complete transaction ledgers from Tanzania's three primary mobile money providers surrounding the July 2021 levy on transfers and cash withdrawals. The empirical design compares taxed transfer volumes against untaxed counterparts to isolate network elasticity.",
+            "The tax reduces taxed transaction volume by 23 percent and average transaction value by 13 percent, yielding an elasticity of approximately 10. Subsequent rate cuts of 30 percent fail to recover transaction volume, demonstrating complete hysteresis in user participation.",
+            "The friction cascades across the social and commercial graph, forcing senders to curtail activity when their direct contacts go inactive. Corporate wage disbursements delivered via mobile wallets drop by approximately 10 percent despite lacking direct tax exposure.",
+            "The extreme elasticity of the mobile money base generates an aggregate surplus destruction of 47 cents per shilling collected. This mechanism invalidates traditional fiscal assumptions regarding digital financial taxation in developing economies."
+          ]
+        },
+        {
+          "id": "nber:1af943bd78",
+          "headline": "Asymmetric information breaks voluntary carbon offset markets",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36071#fromrss",
+          "motif": "engraved ledger book",
+          "brief": [
+            "Carbon offset markets frequently fail to deliver net emissions reductions due to widespread non-additionality, where credits fund baseline activities that would have occurred anyway. Theoretical modeling reveals that unpriced quality variation interacts with heterogenous buyer demand to alter global welfare, compliance costs, and total atmospheric emissions in non-obvious ways.",
+            "While regulatory compliance and voluntary markets exhibit distinct failure modes, incorporating demand-side heterogeneity exposes precise conditions required for market collapse. Accounting for these mechanics permits structural policy interventions capable of neutralizing perverse incentives and restoring verifiable additionality."
+          ],
+          "expanded": [
+            "Carbon offset markets suffer from a foundational information asymmetry regarding credit quality and additionality. When buyers cannot observe whether an offset represents a genuine net emissions reduction, adverse selection distorts market clearing prices and crowds out high-integrity credits.",
+            "The authors develop a theoretical framework that integrates asymmetric quality information with distinctive demand-side parameters. The model accommodates multiple abatement channels, varying consumer preferences for environmental quality, derived demand schedules based on perceived rather than actual emissions reductions, and the public-goods nature of verified offsets across both regulatory and voluntary regimes.",
+            "Analytical results demonstrate that under specific distributions of buyer willingness to pay and non-additional credit supply, offset markets can paradoxically increase net global emissions while raising aggregate compliance costs. The magnitude of these welfare losses depends directly on the elasticity of demand and the proportion of non-additional credits entering the pool.",
+            "These dynamics prove that treating all credits as fungible units without rigorous enforcement of additionality generates negative second-order externalities. Voluntary corporate climate commitments risk financing hollow accounting maneuvers that actively degrade global environmental quality under the guise of net-zero alignment.",
+            "The analysis establishes policy mechanisms capable of eliminating perverse market outcomes. By integrating explicit demand-side accounting rules and quality-differentiated pricing structures, regulators can filter out non-additional supply and restore functional price discovery to environmental commodity markets."
+          ]
+        }
+      ]
     }
   }
 }
