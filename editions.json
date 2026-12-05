@@ -1310,7 +1310,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "arxiv:2612.04080v1",
+          "headline": "Worst-Case Mechanism Design Under Revealed Preference Data",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Maxwell Rosenthal",
+          "url": "https://arxiv.org/abs/2612.04080v1",
+          "motif": "stark ink engraving",
+          "brief": [
+            "A principal observing agent choices across allocation sets faces a multiplicity of consistent preference distributions. Rather than selecting a single prior, the model evaluates mechanisms using worst-case payoffs bounded by empirical choice data.",
+            "Data-driven screening enables the principal to outperform mechanisms that merely replicate historical choice environments, identifying conditions where vertically differentiated allocations prove optimal without relying on parametric preference assumptions."
+          ],
+          "expanded": [
+            "Multidimensional screening problems routinely founder on the absence of exact structural priors regarding agent preferences. This paper introduces a revealed preference framework where principals evaluate mechanisms purely against the worst-case payoff derived from a set of distributions strictly consistent with observed choices across finite allocation sets.",
+            "The methodology replaces parametric assumptions with an identified polytope of preference distributions compatible with empirical choice data. The principal avoids arbitrary tie-breaking by computing robustness bounds over this entire set, allowing mechanism performance to be rigorously quantified under adversarial preference realizations.",
+            "Quantitative bounds demonstrate that principals can systematically exceed the performance ceiling of mechanisms that replicate historical choice sets. Specifically, when preference domains are unrestricted, mechanisms incorporating allocations vertically differentiated from the empirical baseline capture surplus previously lost to distributional ambiguity.",
+            "These findings alter the valuation of historical data in contract design. Standard approaches treat data as a tool for point-identification, whereas this framework proves that even uninformative or partially aggregated choice observations constrain worst-case risk enough to alter optimal mechanism topology.",
+            "This approach breaks the reliance on structural estimation in screening and enables robust mechanism design in data-sparse regulatory or corporate environments. It establishes that observational data alone suffices to engineer out-of-sample allocations that dominate in-sample replication."
+          ]
+        },
+        {
+          "id": "arxiv:2612.03978v1",
+          "headline": "AI translation tools expand target access while compressing global variance",
+          "domain": "AI",
+          "source": "arXiv cs.CL",
+          "authors": "Kai Zhu, Kai Gu, Lorenzo Lupo",
+          "url": "https://arxiv.org/abs/2612.03978v1",
+          "motif": "engraved printing press",
+          "brief": [
+            "AI-assisted translation increases target language article density by twenty-seven percent relative to unassisted baselines by carrying over source material. However, unique net contributions beyond the English reference drop by fifty percent, resulting in a nine percent net reduction in total pairwise knowledge stock across languages.",
+            "Target language readers gain local access to broader translated data while aggregate global diversity shrinks. Evaluating automated assistance requires balancing local accessibility gains against systemic reductions in cross-lingual information variance."
+          ],
+          "expanded": [
+            "Generative AI tools restructure the economics of multilingual content production by lowering translation barriers. This empirical study measures the trade-offs between local reader access and global knowledge diversity on platforms utilizing automated translation models.",
+            "The authors analyze Wikipedia articles across ten distinct languages using multilingual embeddings and large language models. They evaluate matched pairs of AI-assisted and independently written articles against standard English language reference texts, controlling for baseline article characteristics.",
+            "AI-assisted articles contain twenty-seven percent more information in the target language due to increased carryover from English sources. Simultaneously, these texts add approximately half as much novel information beyond the reference text, leading to a nine percent net contraction in total pairwise knowledge stock.",
+            "While individual target language readers encounter richer content within a single language silo, aggregators and AI systems aggregating dual-language corpora observe diminished marginal information gains. Homogenization accelerates as automated translation pipelines replicate source biases and suppress localized organic synthesis.",
+            "These dynamics challenge standard evaluation metrics that exclusively prioritize local comprehension depth. Infrastructure developers must redesign optimization objectives to protect minority language knowledge generation from being crowded out by high-efficiency automated translation."
+          ]
+        },
+        {
+          "id": "nber:b7fc28f631",
+          "headline": "Removing asset limits increases older household SNAP enrollment",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36070#fromrss",
+          "motif": "pauper ledger engraving",
+          "brief": [
+            "Twenty percent of low-income older households hold assets exceeding federal Supplemental Nutrition Assistance Program caps, locking them out of aid despite qualifying on income. To capture this demographic, states implemented Broad-Based Categorical Eligibility policies to eliminate asset tests and raise gross income thresholds up to two hundred percent of the federal poverty level. Using staggered state adoption timing, empirical evaluation confirms these expansions increase overall SNAP participation among older demographics by twenty-five percent.",
+            "Participation gains concentrate exclusively in newly eligible populations rather than legacy federal pools. Households with incomes between one hundred fifteen and two hundred percent of the poverty line drive the surge, proving that administrative hurdles and rigid wealth ceilings act as primary binding constraints on safety net utilization. Eliminating asset checks directly converts latent statutory eligibility into active nutritional assistance without inducing behavioral hazard among baseline populations."
+          ],
+          "expanded": [
+            "Static federal asset limits routinely exclude impoverished older demographics from nutritional assistance due to legacy savings rules that fail to account for cumulative wealth versus immediate liquidity. Broad-Based Categorical Eligibility bypasses these barriers by nullifying asset tests and elevating gross income caps, a regulatory shift designed to capture vulnerable seniors who remain food insecure despite nominal self-sufficiency.",
+            "Researchers utilized staggered state policy adoption timelines combined with administrative panel data to isolate the causal impact of Broad-Based Categorical Eligibility implementation. The identification strategy compares participation trajectories in treatment states against control jurisdictions over identical observation windows, controlling for local economic shocks and baseline demographic shifts.",
+            "Quantitative models reveal that state expansions nearly double overall eligibility rates for older households while increasing actual program participation by twenty-five percent. Crucially, zero participation response occurs among populations already qualified under baseline federal rules, confirming that policy adjustments did not merely accelerate preexisting application trends among the compliant poor.",
+            "Second-order distributional effects demonstrate that the largest relative participation increases occur among households with gross incomes situated strictly between one hundred fifteen and two hundred percent of the federal poverty line. These households possess no pathway to benefits under legacy federal criteria, establishing that asset caps and strict wealth verification procedures function as prohibitive structural deterrents.",
+            "These findings invalidate assumptions that low-income populations fully utilize available safety nets under standard administrative friction. By demonstrating that asset test removal unlocks substantial unmet need, the data indicates that structural welfare expansion depends more on lowering administrative sorting costs than on altering fundamental benefit schedules."
+          ]
+        },
+        {
+          "id": "nber:d6f625a50a",
+          "headline": "Medicare introduction extended male life expectancy significantly",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36074#fromrss",
+          "motif": "sepia actuarial ledgers",
+          "brief": [
+            "Medicare implementation in 1966 generated measurable mortality declines for early male recipients, yielding life expectancy gains at age 65 ranging from 0.58 to 1.64 years. Analysis of 26 million linked individuals demonstrates that these longevity benefits compounded with duration of program exposure rather than manifesting as an immediate step-change.",
+            "The survival dividend concentrated among less-educated men while maintaining parity across income tiers, whereas female mortality responses lacked robustness. Counterfactual modeling indicates that altering the statutory eligibility age produces proportional shifts in population longevity outcomes."
+          ],
+          "expanded": [
+            "The 1966 rollout of Medicare provided a definitive shock to healthcare access for the elderly, altering the baseline trajectory of late-life mortality in the United States. Evaluating this historical intervention clarifies the precise causal mechanisms through which state-backed health insurance alters cohort survival curves over multi-decade horizons.",
+            "Researchers constructed a novel dataset tracking more than 26 million white individuals from the 1940 census linked to historical death records via the FamilySearch Family Tree. Utilizing interrupted time series and staggered difference-in-differences designs for cohorts born between 1885 and 1915, the methodology isolates Medicare introduction effects from secular mortality trends.",
+            "For white men, program exposure increased life expectancy at age 65 by an average of 0.58 to 1.64 years, with mortality reductions scaling directly with years of program participation. Subgroup analysis reveals that mortality drops were substantially larger for less-educated men, while high- and low-income men experienced comparable relative survival gains.",
+            "The absence of robust mortality reductions for white women across specifications complicates universal interpretations of the policy shock, pointing toward baseline differences in pre-existing healthcare utilization or competing causes of death. The growing magnitude of male survival benefits over time highlights the cumulative preventative value of subsidized medical intervention.",
+            "These findings confirm that statutory eligibility thresholds dictate population-level morbidity and mortality trajectories. Lowering the entry age to Medicare would accelerate life expectancy gains, while raising the threshold would systematically erode survival rates among aging cohorts."
+          ]
+        },
+        {
+          "id": "arxiv:2612.06193v1",
+          "headline": "Proving dynamic equilibria in continuous heterogeneous economies",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Fabian H\u00f6fer, Felix H\u00f6fer",
+          "url": "https://arxiv.org/abs/2612.06193v1",
+          "motif": "copperplate mathematical etching",
+          "brief": [
+            "H\u00f6fer and H\u00f6fer establish mathematical existence of time-dependent equilibria in continuous-time Aiyagari-Bewley-Huggett frameworks without aggregate uncertainty. The proof accommodates arbitrary initial cross-sectional wealth distributions over infinite horizons.",
+            "The mechanism eliminates analytical roadblocks in single-asset macroeconomic modeling. By bridging transitory distribution paths to steady-state limits, the paper enables rigorous simulation of fiscal policy and production shocks."
+          ],
+          "expanded": [
+            "Macroeconomic models featuring heterogeneous agents traditionally struggle with tractability when moving outside steady-state assumptions. Standard discrete-time Bewley-Huggett-Aiyagari frameworks rely on heavy numerical approximations to track wealth distributions, obscuring foundational existence properties during transitional dynamics.",
+            "The authors deploy continuous-time formulations to analyze single-asset economies. By framing the aggregation problem through measure-valued evolution equations, they bypass discrete transition matrix limitations and construct general existence proofs for arbitrary starting wealth distributions.",
+            "Quantitative validation across standard production, fiscal, and fixed-asset supply economies confirms the mathematical framework holds. The models accurately trace the exact path of aggregate capital and interest rates following sudden shocks without numerical divergence.",
+            "This proof removes a persistent theoretical vulnerability in macroeconomic policy evaluation. Economists can now analyze sudden fiscal interventions or capital taxation changes knowing the underlying continuous distribution dynamics are mathematically sound.",
+            "The result enables real-time distributional policy simulation and sharper calibration of heterogeneous-agent models. Central banks and fiscal authorities gain a reliable mathematical foundation for predicting wealth inequality shifts during macroeconomic transitions."
+          ]
+        },
+        {
+          "id": "arxiv:2612.06077v1",
+          "headline": "Optimal contracting demands nonmonotonic milestone sequencing",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Yonggyun Kim, Curtis R. Taylor",
+          "url": "https://arxiv.org/abs/2612.06077v1",
+          "motif": "architectural elevation drawing",
+          "brief": [
+            "Principals managing unobservable agent effort in uncertain projects must balance direct completion against verifiable intermediate milestones. Because milestone demands can reduce project velocity, optimal contract design requires dynamic switching between structural routes rather than static enforcement.",
+            "The optimal mechanism governs effort through at most two route switches over a project lifecycle. Principals initiate unconstrained direct execution, transition to enforced intermediate verification upon early failure, and conclude by removing milestone constraints to establish a final terminal deadline."
+          ],
+          "expanded": [
+            "Agency friction under uncertainty requires dynamic organizational design. When agent effort is unobservable and completion probabilities drift, static monitoring protocols destroy value. The optimal contract maps temporal phases to structural constraints, modulating the trade-off between information revelation and execution velocity.",
+            "The formal model evaluates a continuous-time principal-agent problem featuring stochastic project completion and moral hazard. The principal retains authority over project organization, selecting between a direct route toward final delivery and a staged route requiring verifiable intermediate outputs that generate temporal extensions.",
+            "Analytical solutions demonstrate that the optimal contract switches between direct and staged routes at most twice. The principal initiates execution via the direct route. Upon prolonged absence of completion, the contract imposes intermediate milestone requirements. If these targets remain unmet, the principal drops milestone demands entirely, granting a final unconstrained window prior to an endogenous termination deadline.",
+            "This nonmonotonic trajectory reveals that informational control is not monotonically increasing with project age. Early unconstrained execution exploits agent risk appetite, intermediate staging extracts verifiable evidence of capability to justify time extensions, and late-stage unconstrained windows prevent premature project abandonment when continuation value outweighs agency slack.",
+            "These findings redefine dynamic governance protocols in venture capital, corporate R&D, and regulatory oversight. By proving that optimal milestone demands can rise and subsequently fall, the framework breaks standard linear governance heuristics, enabling more efficient contract renegotiation schedules and endogenous deadline setting."
+          ]
+        },
+        {
+          "id": "arxiv:2612.04968v1",
+          "headline": "Group strategy proof matching mechanisms maximize market failure",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Keita Kuwahara, Tohya Sugano",
+          "url": "https://arxiv.org/abs/2612.04968v1",
+          "motif": "architectural ruin etching",
+          "brief": [
+            "In two sided matching markets, group strategy proofness directly conflicts with stability. Requiring absolute resistance to coalitional manipulation forces structural instability, generating significant numbers of blocking pairs that undermine market clearing.",
+            "The Serial Pair Dictatorship mechanism minimizes worst case blocking pairs under coalitional constraints. However, imposing baseline individual rationality guarantees that nearly all worker firm pairs eventually block market clearance as network scale increases."
+          ],
+          "expanded": [
+            "Economic matching theory consistently exposes a zero sum tradeoff between incentive compatibility and market stability. While mechanisms prioritizing stability prevent agents from destabilizing outcomes through unilateral or coalitional deviations, they inevitably create vulnerabilities to strategic misrepresentation. Conversely, enforcing strict group strategy proofness destroys the core, yielding widespread instability and blocking pairs that invalidate market clearing prices and allocations.",
+            "The authors examine two sided one to one matching frameworks to quantify the limits of stability under coalitional incentive constraints. They introduce Serial Pair Dictatorship, a mechanism where successive pairs of workers sequentially select preferred available firms from the remaining pool. The analysis evaluates performance through the worst case ratio of blocking pairs relative to total possible pairs, scaling across varying market sizes and imposing individual rationality constraints to prevent forced participation.",
+            "Quantitative evaluation proves that Serial Pair Dictatorship satisfies strong group strategy proofness while establishing a lower bound on worst case instability under weak coalitional requirements. However, the introduction of individual rationality radically alters the equilibrium bound. As agent pools on both sides grow large, the minimum worst case share of blocking pairs surges from a ceiling of fifty percent to nearly one hundred percent of all potential worker firm pairings.",
+            "These findings demonstrate that robustness against coalitional manipulation carries an extreme systemic cost in large matching markets. As mechanisms tighten incentive compatibility requirements to eliminate strategic gaming, they simultaneously degrade allocative stability to near total failure. This structural deterioration implies that decentralized or strategy proof matching platforms cannot maintain functional equilibrium at scale without external interventions or relaxation of core constraints.",
+            "This research breaks the implicit assumption that incentive compatible mechanisms can scale efficiently in matching environments like labor markets or residency allocations. It enables clearer theoretical pricing of the trade off between anti corruption mechanism design and macro stability, proving that absolute truthfulness mandates systemic market breakdown as participant density increases."
+          ]
+        },
+        {
+          "id": "arxiv:2612.04712v1",
+          "headline": "Social observation accelerates individual learning speed",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Olga Rospuskova",
+          "url": "https://arxiv.org/abs/2612.04712v1",
+          "motif": "monks copying manuscripts",
+          "brief": [
+            "Observing the past actions of other agents strictly increases the convergence speed of rational learning under symmetric private signals. Mathematical bounds prove that incorporating peer actions reduces uncertainty faster than private signals alone, scaling directly with network connectivity and group size.",
+            "For Gaussian signals, observing a single peer yields a minimum twenty point eight percent speed improvement, asymptotically approaching fifty percent as group size grows. This transmission mechanism functions across arbitrary directed networks, converting peer history into deterministic informational alpha."
+          ],
+          "expanded": [
+            "Rational long-lived agents update beliefs through private signals combined with the observed history of peer actions. When evidence states are symmetrically balanced, incorporating social data eliminates noise faster than isolated deduction, establishing that observation is a strict accelerator of epistemic convergence.",
+            "The analytical framework models agents receiving private signals each period while observing action histories across directed networks. Calculations establish lower bounds on learning acceleration for Gaussian signals and weak binary signals in the limit, mapping exact speed improvements to network degree and group scale.",
+            "Quantitative findings demonstrate that observing a single peer guarantees a twenty point eight percent reduction in learning time for Gaussian signals. As the observed group size approaches infinity, this efficiency gain approaches an upper limit of fifty percent improvement over isolated agents.",
+            "Second-order implications alter models of information cascades and herd behavior by proving that copying others is mathematically optimal for speed, not merely irrational conformity. Networks act as distributed processing arrays where structural topology dictates the velocity of consensus formation.",
+            "These mechanisms break traditional assumptions that social imitation produces informational inefficiency or delays truth discovery. The results enable precise engineering of communication topologies in multi-agent artificial intelligence and organizational design to maximize collective epistemic velocity."
+          ]
+        }
+      ]
     }
   }
 }
