@@ -981,6 +981,171 @@
           ]
         }
       ]
+    },
+    "12 04 26": {
+      "10AM": [],
+      "8PM": [
+        {
+          "id": "nber:ac5374c919",
+          "headline": "Startups Outperform Incumbents Under Remote Work Models",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36067#fromrss",
+          "motif": "surveyor scale etching",
+          "brief": [
+            "Remote work delivers asymmetric productivity and expansion dividends to startups while degrading operational efficiency in established corporations. Early-stage firms leverage decentralized structures to bypass geographic talent constraints and reduce overhead, reversing historical agglomeration disadvantages.",
+            "The operational divergence is driven by labor scaling and incentive alignment. Startups deploy high-beta equity compensation to resolve remote agency problems without bureaucratic surveillance, capturing top-tier technical labor previously monopolized by localized incumbent balance sheets."
+          ],
+          "expanded": [
+            "Remote work dynamics invert standard lifecycle advantages in corporate enterprise, shifting productivity gains from mature firms to early-stage entrants. While legacy firms encounter governance friction and communication decay in decentralized environments, startups capture outsized returns by uncoupling headcount growth from localized physical footprints.",
+            "The authors isolate these effects using an instrumental variables framework based on pre-pandemic occupational remote-work feasibility indices mapped against longitudinal firm performance data. This strategy purges cyclical macroeconomic noise and endogeneity in firm-level telework policies, isolating the structural impact of remote work across distinct lifecycle tiers.",
+            "Empirical findings confirm that remote-capable startups generate significantly higher net hiring rates and labor productivity growth than established peers with identical remote feasibility. Startups successfully substitute cash-heavy physical capital expenditure with equity-based incentive structures, mitigating the monitoring and free-rider deficits that undermine remote productivity in mature corporate hierarchies.",
+            "For established firms, remote models introduce substantial agency costs. Legacy corporations rely on middle-management monitoring and relational capital that erode across distributed workflows, while their lower-beta equity structures fail to align dispersed employee incentives, yielding lower aggregate output and hiring stagnation relative to on-site baselines.",
+            "This shift undermines the strategic moat of geographic labor concentration centered in high-cost metropolitan hubs. Distributed operating models lower the minimum capital threshold required for enterprise formation, accelerating capital deployment into early-stage challengers while forcing incumbents to choose between restructuring organizational hierarchies or enforcing office mandates."
+          ]
+        },
+        {
+          "id": "hf:2612.04123",
+          "headline": "Dynamic Proposition Embeddings Match Models Fifteen Times Larger",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Francesco Ortame, Roberto Navigli",
+          "url": "https://arxiv.org/abs/2612.04123",
+          "motif": "stone carving engraving",
+          "brief": [
+            "Fixed-size sentence embeddings compress distinct factual claims into single vectors, destroying compositional structure and obscuring sub-sentence semantics. Decomposing complex text into variable-size sets of atomic proposition vectors preserves discrete logical assertions without requiring external symbolic parsers at inference.",
+            "Atomic Proposition Embeddings (APE) deploys a vision-inspired slot mechanism over an encoder backbone to emit dynamic bags of propositional vectors trained on decomposed WikiSplit data. Using proposition-level inference scoring without task-specific fine-tuning, the architecture matches or outperforms monolithic dense sentence encoders up to 15 times its parameter scale on semantic entailment and paraphrase benchmarks."
+          ],
+          "expanded": [
+            "Monolithic sentence representations collapse multi-predicate expressions into fixed-dimensional centroids, systematically obscuring fine-grained logical components. This compression bottleneck degrades retrieval precision on compound sentences and prevents attribution of discrete claims. By restructuring representation space into variable-size collections of atomic propositional vectors, models can isolate discrete truth conditions directly from raw text while preserving compositional syntax.",
+            "The APE architecture interfaces a Transformer encoder with an object-detection-style slot mechanism that dynamically binds latent vector slots to distinct propositions within a single forward pass. Training utilizes an automatically decomposed variant of the WikiSplit dataset, supervising the slot allocations on discrete propositional fragments. At inference time, task evaluation bypasses monolithic cosine distance in favor of combinatorial proposition-level scoring rules applied across the predicted vector sets.",
+            "Zero-shot evaluations on PAWS-Wiki and SNLI show that APE matches or exceeds the performance of monolithic dense sentence encoders possessing up to 15 times more parameters. On PropSearch, a dedicated retrieval benchmark requiring source sentence recovery from isolated propositional queries, APE outperforms alternative sub-sentence methods. The performance delta expands monotonically as sentence syntactic complexity and clause density scale.",
+            "Ablation studies demonstrate that performance premiums derive from the slot-based structural prior rather than synthetic dataset artifacts, confirming out-of-distribution generalization beyond training distributions. Moving from unitary sentence vectors to latent proposition sets introduces structural interpretability into dense representations, facilitating targeted semantic alignment, precise contradiction identification, and granular claim indexing without downstream autoregressive parsing overhead.",
+            "This mechanism invalidates the assumption that dense semantic search must choose between coarse single-vector sentence compression and expensive token-level cross-attention. It enables lightweight logical retrieval architectures capable of auditing, modifying, and searching composite legal, technical, and medical texts at individual proposition resolution without scaling encoder parameter count."
+          ]
+        },
+        {
+          "id": "arxiv:2612.06239v1",
+          "headline": "Latent Industry Graph Predicts Regional Economic Diversification",
+          "domain": "Econ",
+          "source": "arXiv cs.LG",
+          "authors": "Philipp Stark, Alexandros Sopasakis, Ola Hall",
+          "url": "https://arxiv.org/abs/2612.06239v1",
+          "motif": "cartographic copper engraving",
+          "brief": [
+            "Multi-view graph representation learning reconciles labor mobility, input-output supply chains, and corporate ownership networks to construct unified latent regional opportunity spaces. The learned metric space standardizes shifting industry classifications over multiple decades, systematically modeling path-dependent industrial branching.",
+            "Opportunity density derived from diffused cross-network embeddings outperforms single-layer economic relatedness metrics in forecasting regional entry, exit, and enterprise formation. A one-standard-deviation increase in opportunity density raises regional entry probability by up to 136 percent and depresses industrial exit risk by over 145 percent."
+          ],
+          "expanded": [
+            "Regional industrial path development depends on latent structural compatibilities between incumbent capabilities and target economic activities. Mapping this capability space via isolated indicators, such as labor mobility or intermediate trade flows alone, creates fragmented and fragile economic topologies. Stark, Sopasakis, and Hall deploy multi-view representation learning across heterogeneous relational datasets, producing a unified continuous metric space that quantifies local economic diversification potential and structural vulnerability.",
+            "The architecture integrates three relational data sources spanning Swedish industry microdata across three decades: inter-industry labor mobility, intermediate production linkages, and common corporate ownership networks. The framework executes graph diffusion across these layers to incorporate both direct and higher-order topological interactions into a shared low-dimensional latent space. This joint embedding projects disjoint industry taxonomies across three distinct historical classification standards into an invariant, historically comparable coordinate system.",
+            "Combining latent vector similarity with regional industry concentration yields an opportunity-density index that statistically dominates traditional single-view relatedness benchmarks. Across the thirty-year observation window, a one-standard-deviation increase in opportunity density produces a 5.3 to 6.2 percentage-point increase in industry entry likelihood (117 to 136 percent of baseline rates), an 8.9 to 13.7 percentage-point drop in industry exit probability (145 to 208 percent of baseline rates), and a 1.1 to 1.7 percentage-point increase in startup emergence (131 to 187 percent of baseline rates). The empirical signal remained statistically significant in 41 of 42 alternative model specifications.",
+            "The integration of diffused multi-graph topology resolves blind spots where industries exhibit high supply-chain dependence without observable labor transfer, or dense ownership links without direct input-output trade. By treating economic relatedness as a diffused latent manifold rather than an unweighted bivariate correlation, regional economies can identify viable adjacent sectors that are invisible to single-channel accounting. Capital allocation and targeted industrial subsidies can consequently prioritize sectors with multi-layer structural reinforcement, minimizing regional exposure to isolated sector shocks.",
+            "This methodology invalidates manual crosswalk harmonization routines between legacy industrial classifications, establishing an unsupervised representation pipeline for longitudinal economic microdata. By replacing single-layer adjacency matrices with diffused multi-view representations, regional planners and spatial analysts gain a deterministic tool to model path-dependent growth, calculate industrial cluster decay thresholds, and de-risk local diversification trajectories."
+          ]
+        },
+        {
+          "id": "nber:263c4c1837",
+          "headline": "Prior Authorization Cuts Medicaid Prescriptions Through Bureaucratic Friction",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36064#fromrss",
+          "motif": "engraved bureaucratic ledger",
+          "brief": [
+            "Prior authorization policies in Medicaid function primarily as non-price rationing tools via bureaucratic friction rather than clinical screening instruments. Using sharp age-based coverage thresholds for pediatric ADHD medications, research reveals that mandating prior administrative approval significantly depresses drug fills and program spending by imposing processing costs on providers and patients rather than filtering out medically inappropriate use.",
+            "The reduction in pharmaceutical access is driven by procedural attrition rather than clinical sorting. Matching claims records against plan-level approval criteria demonstrates that prescription declines occur at equal rates among patients who meet formal medical criteria for coverage, confirming that administrative burden acts as a blunt deterrent rather than an allocative mechanism."
+          ],
+          "expanded": [
+            "Administrative burdens within public safety net programs operate as non-price rationing mechanisms that suppress healthcare utilization through compliance costs rather than targeted clinical screening. An analysis of Medicaid prior authorization policies for pediatric Attention-Deficit/Hyperactivity Disorder (ADHD) treatments reveals that documentation and approval barriers substantially reduce prescription drug utilization and public spending without improving clinical allocative efficiency.",
+            "The empirical identification relies on a regression-discontinuity design that leverages arbitrary, plan-specific age cutoffs within Medicaid managed care programs across states. Children immediately on one side of a specified age boundary require formal prior authorization to fill specific ADHD medications, whereas children on the other side obtain identical medications automatically. The researchers combine these policy cutoffs with detailed, plan-level administrative guidelines to observe both authorization hurdles and clinical criteria compliance.",
+            "The introduction of prior authorization mandates causes immediate, discontinuous drops in both prescription fill rates and gross pharmaceutical expenditure at the age cutoffs. Cross-referencing patient records with plan-specific approval rules reveals that the decline is not concentrated among off-label or marginal clinical indications; patients who unambiguously satisfy all documented medical necessity criteria experience identical drops in treatment initiation and continuity.",
+            "Because Medicaid regulations prohibit direct financial cost-sharing for low-income beneficiaries, managed care organizations substitute monetary prices with administrative time-taxes shifted onto physicians, pharmacies, and patients. Providers face significant uncompensated administrative overhead to process documentation, resulting in prescription abandonment, treatment delays, and compliance fatigue that disproportionately displace clinically indicated therapies.",
+            "The evidence invalidates the standard regulatory premise that utilization management policies selectively eliminate low-value or inappropriate medical care in state-sponsored healthcare. Administrative hurdles function instead as blunt budgetary controls that achieve cost suppression by imposing procedural transaction costs high enough to induce provider and patient exit, systematically compromising access for qualifying low-income populations."
+          ]
+        },
+        {
+          "id": "hf:2612.06318",
+          "headline": "Low Rank Normalization Caching Cuts Diffusion Memory Overhead",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang",
+          "url": "https://arxiv.org/abs/2612.06318",
+          "motif": "marble quarry engraving",
+          "brief": [
+            "Feature caching accelerates Diffusion Transformers by re-using hidden states across timesteps, but historical state buffers cause acute memory bloat. LiteCa resolves this footprint bottleneck without model retraining by exploiting the intrinsic low-rank geometry of Adaptive Layer Normalization modulation parameters rather than caching full module-level activations.",
+            "The framework projects AdaLN parameters into an adjustable low-rank representation and applies a test-time correction operator during extrapolation. This mechanism reduces cache memory consumption by 90 to 99 percent relative to standard module caching, eliminating memory-bound execution stalls while matching or exceeding baseline generation fidelity."
+          ],
+          "expanded": [
+            "Diffusion Transformers rely on feature caching across sequential denoising steps to bypass repetitive matrix multiplications, yet buffering multi-layer intermediate states generates severe memory overhead. LiteCa demonstrates that caching full module-level tensors is structurally redundant, replacing historical state accumulation with low-rank factorizations of parameter modulations to eliminate up to ninety-nine percent of caching memory without parameter fine-tuning.",
+            "The method exploits the empirical finding that Adaptive Layer Normalization (AdaLN) vectors exhibit high singular-value decay throughout the denoising trajectory. LiteCa stores these modulation features within an adjustable, rank-constrained subspace tailored to user-defined memory budgets, and implements a plug-and-play Test-Time Correction mechanism to arrest error accumulation during temporal extrapolation steps.",
+            "Empirical benchmarks across modern Diffusion Transformer baselines show LiteCa reduces active cache memory footprint by 90% to 99% compared to conventional module-level caching pipelines. The reduction in memory bandwidth pressure yields concurrent improvements in wall-clock inference latency and output fidelity, outpacing prior forecasting heuristics on generation benchmark scores.",
+            "The finding implies that the operational state of diffusion processes is heavily concentrated within low-dimensional conditioning trajectories rather than spatial token states. Shifting the storage burden from multi-head attention activations to compact normalization parameters moves generative transformer inference from memory-bandwidth-bound regimes toward compute-bound efficiency.",
+            "LiteCa breaks the prohibitive memory scaling curve that restricts long-sequence, multi-step diffusion models on edge accelerators and consumer graphics hardware. The formulation enables large-batch parallel inference and high-resolution continuous video generation on restricted VRAM budgets that previously suffered from out-of-memory aborts during state caching."
+          ]
+        },
+        {
+          "id": "nber:a49018c1d9",
+          "headline": "Genetic Models of Intergenerational Mobility Fail Empirical Tests",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36069#fromrss",
+          "motif": "genealogical chart engraving",
+          "brief": [
+            "The hypothesis that social mobility is governed primarily by additive genetic inheritance rather than environmental factors fails across thirteen empirical specifications. Using linked historical records for over 50 million individuals, tests of Gregory Clark's latent trait model demonstrate that treating status transmission as biological inheritance generates severe internal contradictions, requiring impossible heritability values to reconcile observed lineage correlations.",
+            "The model fails mechanically because parameters estimated from biological lineages cannot predict status correlations among affinal in-laws, generating negative out-of-sample explanatory power in the United States, Sweden, and Denmark. Observed status persistence is driven by environmental mechanisms: sibling correlations consistently exceed father-son correlations, age gaps between siblings moderate status similarity, and adoptive or stepfathers predict adult child outcomes at rates comparable to biological fathers."
+          ],
+          "expanded": [
+            "The hypothesis that social mobility reflects rigid additive genetic inheritance rather than environmental transmission fails under empirical testing. Gregory Clark's additive genetic model asserts that socioeconomic status acts as an underlying biological latent trait governed strictly by heritability, assortative mating, and measurement noise. Across historical and contemporary datasets, the model's structural parameters contradict observed kinship correlations, requiring mathematically impossible heritability coefficients to reconcile empirical status distribution among extended relatives.",
+            "Testing relied on linked United States federal census microdata spanning 1850 to 1940, encompassing more than 50 million white individuals across extended lineage networks. The dataset expands genealogical links across multiple marriages, sibling branches, and generational transitions to compute 113 unique educational correlations among extended biological kin and affines. Ward evaluated thirteen specific structural restrictions derived from Clark's model against observed correlation matrices in the US, alongside comparative validations using Scandinavian register data.",
+            "The additive genetic model proves internally inconsistent when exposed to empirical kin networks. Reconciling parameter estimates between biological relatives and in-laws across birth cohorts and states demands impossible heritability values exceeding unity or implausible shifts in mating correlation. Parameters fitted to biological kin yield a negative out-of-sample R-squared when predicting in-law correlations. Sibling correlations in socioeconomic outcomes systematically outstrip father-son correlations, directly violating the model's additive bound, while non-biological rearing fathers predict adult educational outcomes with an effect size comparable to biological fathers.",
+            "The breakdown of the model establishes that environmental transmission mechanisms operate across distinct familial margins. Status correlation operates through temporal proximity, with sibling correlations weakening as age gaps widen, ruling out pure latent genetic endowments. Furthermore, the absence of negative cross-sibling coefficients indicates that intra-household resource allocation lacks severe zero-sum rivalry, while status spillovers propagate beyond the nuclear core to first cousins and affinal networks through localized socioeconomic exposure.",
+            "These findings invalidate deterministic genetic interpretations of historical wealth and status dynasties, demonstrating that mobility is policy- and environment-dependent rather than biologically preordained. Economists and demographers cannot treat the rate of social mobility as an invariant biological constant across centuries. Instead, the persistence of status can be modeled and altered through public investments, institutional rearing structures, and interventions targeting the environmental determinants of human capital formation."
+          ]
+        },
+        {
+          "id": "nber:ef0a73ba1f",
+          "headline": "Minimum Wage Increases Yield Lower Welfare For Women",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36076#fromrss",
+          "motif": "brass balance engraving",
+          "brief": [
+            "Gender-neutral statutory minimum wage hikes generate asymmetric net welfare gains across gender lines despite identical nominal wage parity. Administrative records from a major retail firm demonstrate that while male and female base wages increase symmetrically, female net utility expands at a significantly lower rate.",
+            "The welfare disparity is driven by labor retention incentives rather than employer discrimination. Because women face weaker outside labor market options and higher external search costs, they disproportionately increase on-the-job effort to secure their higher-rent positions against termination, neutralizing a material share of the financial windfall."
+          ],
+          "expanded": [
+            "Minimum wage mandates produce structurally uneven welfare distribution between male and female workers performing identical roles. While standard evaluations assume uniform gains when pay increases are nominally identical across demographic groups within a single employer, unobserved worker effort adjustments substantially diminish the realized welfare benefits captured by women.",
+            "The analysis uses granular administrative and scanner-level personnel data from a nationwide United States retailer across multiple statutory wage interventions. By tracking high-frequency labor inputs, worker speed, disciplinary actions, and turnover rates before and after jurisdictional wage floor adjustments, the research isolates intra-store, within-job productivity shifts by gender.",
+            "Following an increase in the statutory wage, nominal earnings and scheduled hours move in parallel between male and female floor staff, yet female productivity and physical pace increase significantly more than male metrics. Translating these effort increments into standard utility functions reveals that the psychic and physical exertion costs absorbed by female employees substantially discount their realized surplus relative to male counterparts.",
+            "The underlying transmission channel operates through asymmetric outside options. Because female workers confront lower outside wage distributions and fewer alternative local employment opportunities, the post-hike value of retaining their current position rises higher for them than for men. Female employees rationally adopt a defensive effort strategy to minimize the probability of dismissal, effectively competing harder to protect the firm-specific surplus.",
+            "These findings break the foundational assumption that statutory pay floors serve as purely equalizing instruments within the internal labor market. Gender-neutral compensation policies unintentionally intensify effort extraction among demographics with structurally impaired outside mobility, demonstrating that internal welfare equity cannot be achieved without addressing external labor market friction and asymmetric exit options."
+          ]
+        },
+        {
+          "id": "nber:7791ec34dd",
+          "headline": "Intermediary buyer power depresses agricultural quality upgrading",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36077#fromrss",
+          "motif": "wooden merchant ledger",
+          "brief": [
+            "Global markets offer large premiums for high-quality commodities, yet farmers in low-income nations remain trapped in low-tier production. Transaction-level data from the Ugandan coffee sector reveals that the market quality premium collapses by fifty percent between the export gate and the farm gate, discouraging producers from investing in better processing.",
+            "A structural model combined with randomized field experiments isolates two competing forces: intermediary buyer power and supply chain upgrading. Monopsonistic markdowns account for the majority of the price compression and profit extraction, whereas downstream trader investments actually expand total aggregate demand for lower-grade raw outputs."
+          ],
+          "expanded": [
+            "Developing economies exhibit persistent underinvestment in quality upgrading despite massive international price differentials. This paper investigates how domestic supply chain intermediaries shape producer incentives, testing whether pricing distortions stem from structural buyer power or the literal value-add constraints of local traders.",
+            "The empirical approach utilizes granular transaction-level prices matched with objective lab-based quality measures across the Ugandan coffee supply chain. Researchers deploy a field experiment featuring randomized, quality-contingent contracts distributed to both smallholder farmers and middleman traders to independently quantify friction costs and monopsonistic markdowns.",
+            "Quantitative results prove that intermediary buyer power is the primary driver behind the fifty percent reduction in the quality premium observed between farm and export gates. While intermediaries do exert market power that suppresses farmer margins, their own capital investments in processing facilities simultaneously increase aggregate demand for baseline crops.",
+            "Counterfactual simulations demonstrate that simple populist interventions like eliminating middlemen involve a severe structural trade-off. Bypassing intermediaries immediately increases individual producer profit capture but triggers a catastrophic collapse in total high-quality export volumes.",
+            "Optimizing supply chain performance requires lowering institutional barriers to intermediary entry into high-grade trade rather than punitive disintermediation. Easing market access simultaneously maximizes farmer profit distribution and scales aggregate elite-tier export output, solving a dual economic objective."
+          ]
+        }
+      ]
     }
   }
 }
