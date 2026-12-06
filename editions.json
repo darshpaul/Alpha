@@ -1472,6 +1472,111 @@
           ]
         }
       ]
+    },
+    "12 06 26": {
+      "10AM": [
+        {
+          "id": "arxiv:2612.02277v1",
+          "headline": "Rough Heston volatility model lacks pathwise uniqueness",
+          "domain": "Finance",
+          "source": "arXiv math.PR",
+          "authors": "Eyal Neuman",
+          "url": "https://arxiv.org/abs/2612.02277v1",
+          "motif": "fractal ink wash",
+          "brief": [
+            "Stochastic volatility modeling using rough fractional Brownian motion encounters a fundamental mathematical breakdown under the square-root Volterra equation. Specifically, the rough Heston model permits multiple distinct nonnegative continuous variance trajectories to emerge from identical initial states when driven by the exact same underlying Brownian motion path.",
+            "The proof constructs competing immigrant processes via measure-theoretic transformations that amplify growth in one trajectory while boundary estimates, derived from singular limits of fractional Riccati equations, regulate the behavior at zero variance. This indeterminacy undermines the assumption that volatility paths are uniquely determined by historical price noise."
+          ],
+          "expanded": [
+            "The standard assumption in quantitative finance posits that stochastic volatility models establish a bijective mapping between driving Brownian noise and asset variance paths. This paper dismantles that premise for the rough Heston framework, demonstrating that pathwise nonuniqueness infects the canonical square-root Volterra equation governing asset variance.",
+            "The methodology relies on decomposing the volatility process into underlying immigrant populations governed by singular fractional differential equations. By applying a targeted change of measure, the author skews the probability space to favor the exponential growth of one immigrant branch while simultaneously suppressing or controlling its competing counterpart.",
+            "Quantitatively, the analysis proves that two distinct continuous solutions can originate from the identical starting variance and persist along the same Brownian trajectory while differing with strictly positive probability. The tightness of these competing paths is controlled via rigorous conditional estimates deployed at the zero boundary, utilizing the singular limits of fractional Riccati equations.",
+            "These findings invalidate the core mathematical determinism required for exact pricing and calibration in rough volatility paradigms. If identical market shocks can yield divergent variance paths under identical parameters, risk management systems face an unresolvable structural ambiguity that standard filtering techniques cannot filter out.",
+            "The paper forces a systemic reevaluation of rough volatility pricing engines, requiring practitioners to either abandon fractional Hurst parameters below one-half or reformulate boundary conditions. It exposes a hidden degree of freedom in rough path models that invalidates numerical simulations relying on standard Euler-Maruyama uniqueness assumptions."
+          ]
+        },
+        {
+          "id": "arxiv:2612.01310v1",
+          "headline": "Rough Heston model lacks pathwise uniqueness",
+          "domain": "Finance",
+          "source": "arXiv math.PR",
+          "authors": "Florian Huber",
+          "url": "https://arxiv.org/abs/2612.01310v1",
+          "motif": "engraved ink lines",
+          "brief": [
+            "Mathematical finance relies on stochastic volatility models to price options accurately across varying market conditions. Recent developments introduce rough volatility frameworks using fractional Brownian motion with Hurst parameters below one half to better capture empirical asset price behavior.",
+            "However, theoretical robustness requires proving that these equations possess unique solutions for any given path of the driving noise. This paper proves that the rough Cox-Ingersoll-Ross and rough Heston models fail pathwise uniqueness, demonstrating that identical Brownian paths can yield distinct volatility trajectories."
+          ],
+          "expanded": [
+            "Stochastic volatility models increasingly incorporate rough fractional kernels to match the high frequency power law behavior of implied volatility surfaces. The mathematical validity of these models depends on whether pathwise uniqueness holds, meaning a single realization of the driving Brownian motion dictates a unique path for the volatility process without ambiguity.",
+            "The author analyzes the rough Cox-Ingersoll-Ross equation with Hurst parameter alpha between zero and one half. The analytical approach approximates the singular fractional kernel using finite sums of exponentials, substitutes the drift term with an immigration process driven by independent Poisson points, and deploys a marked Paley-Zygmund argument to demonstrate the divergence of survival counting functionals.",
+            "The quantitative results establish that for zero initial state and zero mean reversion parameters, the rough Cox-Ingersoll-Ross equation admits multiple nonnegative continuous solutions that diverge with positive probability. By applying perturbation arguments and leveraging distributional atom properties at zero, the author proves pathwise uniqueness fails universally unless both initial state and baseline drift are strictly zero.",
+            "These findings separate pathwise uniqueness from uniqueness in law for rough volatility models. While macroscopic option pricing distributions remain consistent, microscopic volatility paths are fundamentally indeterminate under the same market shock realizations, introducing unseen model risk for path-dependent execution and hedging strategies.",
+            "This breaks the assumption that calibrated rough volatility parameters map deterministically to underlying variance paths given market noise. Consequently, quantitative desks utilizing rough Heston frameworks must account for non-unique structural trajectories when pricing exotic derivatives or executing optimal liquidation algorithms."
+          ]
+        },
+        {
+          "id": "bis:b3cdcf65b4",
+          "headline": "Immigrant labor inflows drive domestic capital deepening",
+          "domain": "Econ",
+          "source": "BIS",
+          "authors": "Carlos Madeira",
+          "url": "https://www.bis.org/publications/working-paper-1397-immigrants-skills-and-capital-deepening-evidence-chile",
+          "motif": "iron foundry engraving",
+          "brief": [
+            "Chilean firm-level data from 2015 to 2019 reveals that sudden Venezuelan and Haitian immigration inflows directly accelerated domestic capital deepening and fixed asset investment. Rather than depressing local wages or substituting native labor, cheap skilled and unskilled migrant cohorts induced firms to upgrade machinery, expand productive capacity, and increase overall capital-labor ratios across multiple sectors.",
+            "The core mechanism relies on labor-capital complementarity and relaxed credit constraints. As immigrant labor supply shocks lowered marginal production costs and stabilized high turnover rates, firms generated higher retained earnings to finance automation and heavy equipment purchases. This challenges traditional static displacement models by proving dynamic capital adjustments offset labor supply expansions."
+          ],
+          "expanded": [
+            "Standard labor economics models assume immigration primarily impacts wages and employment through direct labor substitution. However, this framework ignores endogenous corporate responses regarding capital accumulation. When faced with large, elastic labor supply shocks, firms alter their long-term investment strategies to exploit newly available skill combinations, transforming the macro-level demographic shift into an enterprise-level productivity catalyst.",
+            "The empirical evaluation utilizes administrative matched employer-employee data combined with firm balance sheets in Chile spanning 2015 through 2019. This period captures the unprecedented migratory wave from Venezuela and Haiti, characterized by varying baseline educational attainments. The econometric strategy instruments regional migrant allocation using historical settlement patterns to isolate exogenous supply variations from local economic shocks.",
+            "Quantitative findings confirm a statistically significant positive elasticity between immigrant worker ratios and firm-level capital deepening. Sectors with high exposure to Venezuelan and Haitian inflows exhibited accelerated purchases of machinery, transport equipment, and industrial infrastructure relative to control regions. The capital-labor ratio increased significantly without reducing the absolute employment levels of native workers within the same firms.",
+            "Second-order implications indicate that labor inflows act as a structural remedy for declining domestic productivity and stagnant capital investment. By providing a stable, highly motivated workforce, immigration reduced frictional hiring costs and operational uncertainty. This operational stability encouraged management to commit capital to multi-year technological upgrades that would otherwise remain unviable under tight labor constraints.",
+            "These dynamics break conventional models predicting that migration lowers capital intensity by flooding markets with cheap labor. Instead, migration enables capital deepening by enhancing the marginal returns on physical investment. The policy takeaway is clear: immigration management should be integrated directly into industrial policy and capital investment frameworks rather than treated solely as a demographic or humanitarian concern."
+          ]
+        },
+        {
+          "id": "arxiv:2612.05905v1",
+          "headline": "Martingale diffusions propagate strong convexity through stages",
+          "domain": "Finance",
+          "source": "arXiv math.PR",
+          "authors": "Julio Backhoff, Armand Ley, Clara Unterberger",
+          "url": "https://arxiv.org/abs/2612.05905v1",
+          "motif": "engraved geometric plate",
+          "brief": [
+            "Martingale diffusions on the real line preserve and propagate convexity from terminal payoffs to initial states, generating standard comparison results utilized in option pricing and risk management frameworks.",
+            "By deploying Erlang's method of stages as an elementary probabilistic approximation tool, researchers compute precise second derivatives with respect to initial conditions, establishing novel propagation bounds for strongly convex functions."
+          ],
+          "expanded": [
+            "Convexity propagation states that the expected value of a convex function applied to a martingale diffusion at a future horizon remains a convex function of its initial starting point. This foundational property underpins no-arbitrage bounds and pricing comparisons across financial derivatives markets.",
+            "The authors bypass complex partial differential equation machinery by constructing an explicit approximation scheme using Erlang's method of stages, discretizing continuous-time diffusions into chains of exponentially distributed phases that are mathematically tractable via elementary probability.",
+            "Applying this stage-based approximation to regular functions yields exact analytical control over the second derivative of the expected terminal payoff with respect to the initial state, confirming not only standard convexity preservation but also proving novel propagation results for strong convexity.",
+            "These sharper mathematical guarantees allow for tighter quantitative bounds on hedging strategies and risk sensitivities, reducing model error in incomplete markets where underlying asset dynamics deviate from standard geometric Brownian assumptions.",
+            "This mechanism replaces heavy analytical PDE arguments with transparent probabilistic proofs, enabling tighter spread bounds in exotic derivatives pricing and establishing new analytical primitives for optimal transport and robust financial calibration."
+          ]
+        },
+        {
+          "id": "arxiv:2612.01403v1",
+          "headline": "Convex decay kernels dictate optimal trade sign stability",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Akash Deep, Svetlozar T. Rachev",
+          "url": "https://arxiv.org/abs/2612.01403v1",
+          "motif": "engraved calculation table",
+          "brief": [
+            "Market impact games with transient price effects exhibit critical transaction cost thresholds governing the emergence of counter-trend orders. Below specific universal cost levels, equilibrium strategies incorporate negative trade components that generate short-term reversals on dense trading grids.",
+            "For nonnegative, convex, nonincreasing, and nonconstant decay kernels, both common and difference inventory basis vectors remain strictly nonnegative at or above exact cost thresholds. Mathematical proofs rely on grid second-difference operators and verified Lean formalisations, disproving the sufficiency of positive definiteness alone."
+          ],
+          "expanded": [
+            "Discrete-time market impact games involving multiple strategic traders and transient price effects depend critically on transaction cost parameters to determine execution directionality. When trading costs drop below specific universal levels, optimal execution strategies fracture into linear combinations that incorporate trades of opposite signs, forcing agents to temporarily reverse positions.",
+            "The analytical framework models transient price impact via decay kernels across arbitrary trading grids. Using exact-arithmetic checks and a documented Lean formalisation, the study investigates the behavior of basis vectors governing common inventory components and agent inventory differences under varying cost constraints.",
+            "Mathematical proofs establish that nonnegative, convex, nonincreasing, and nonconstant decay kernels guarantee strictly nonnegative basis vectors at and above universal cost thresholds. Conversely, if the decay kernel is continuous at the origin, falling beneath these exact levels triggers negative components whenever the initial or final trading steps are sufficiently shortened.",
+            "These mechanics demonstrate that positive definiteness and standard monotonicity conditions are insufficient on their own to prevent negative trading components. The persistence of buy-backs above universal cost levels depends strictly on the structural properties of the second-difference operator applied to the specific execution grid.",
+            "This resolution settles prior conjectures by Schied, Zhang, and Luo regarding transaction cost boundaries in multi-agent optimal execution. The findings constrain algorithmic trading models, proving that continuous decay kernels near the origin mandate precise step-size management to avoid unintended reverse-trade execution anomalies."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
