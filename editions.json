@@ -1576,7 +1576,128 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "arxiv:2612.03973v1",
+          "headline": "New circular Gini index handles negative incomes",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Lidia Ceriani",
+          "url": "https://arxiv.org/abs/2612.03973v1",
+          "motif": "geometric compass etching",
+          "brief": [
+            "Standard inequality indices fail when net worth turns negative or rely on arbitrary mean-scaling parameters. A new circular Gini coefficient maps incomes onto a geometric circle via stereographic projection, using fixed arc distances to measure dispersion without requiring finite moment conditions.",
+            "By tying the normalization constant to circle geometry rather than distribution means, the index remains bounded for all real numbers. It satisfies the Pigou-Dalton principle across welfare positions and joint scale-invariance with institutional thresholds, enabling robust empirical comparisons across LIS, LWS, and CPS datasets."
+          ],
+          "expanded": [
+            "Measuring economic inequality has long been hobbled by the mathematical limitations of existing metrics. The standard Gini coefficient and welfare-based indices break down entirely when confronted with negative incomes or net worth, while other measures depend heavily on volatile means and subjective inequality aversion parameters.",
+            "To resolve this, the paper maps income values onto a circle using a stereographic projection scaled by an institutional threshold. Inequality is then calculated as the average arc distance between all population positions, divided by the absolute maximum arc distance achievable within that geometric space.",
+            "Because the normalising constant is strictly fixed by circle geometry rather than population moments, the resulting circular Gini remains bounded for every possible income distribution, positive or negative. Empirical applications using Luxembourg Income Study, Luxembourg Wealth Study, and Current Population Survey data confirm stable performance and clear inferential properties.",
+            "This geometric framing fundamentally alters how welfare positions are aggregated, detaching inequality measurement from the assumption of strictly positive economic states. Analysts can now compute comparable dispersion metrics across populations burdened by widespread household debt or severe deficit conditions.",
+            "The methodology eliminates the need for arbitrary moment conditions in statistical inference, removing a major source of estimation error in empirical welfare economics. It enables immediate cross-sectional and longitudinal tracking of distressed economic systems where traditional inequality metrics previously returned undefined values."
+          ]
+        },
+        {
+          "id": "arxiv:2612.05955v1",
+          "headline": "Strong substitutability forces firm lattice structures",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Agustin G. Bonifacio, Noelia Juarez, Paola B. Manasero",
+          "url": "https://arxiv.org/abs/2612.05955v1",
+          "motif": "mathematical grid engraving",
+          "brief": [
+            "Market design theory assumes firm preferences are substitutable to guarantee stable outcomes. Recent analysis proves that applying strong substitutability to firms transforms the set of worker-quasi-stable matchings into a robust lattice governed by the unanimous order.",
+            "The join operation simplifies allocation by assigning each firm its preferred match directly. Furthermore, a specific Tarski operator operates monotonically under this unanimous order, identifying stable matchings precisely at its fixed points."
+          ],
+          "expanded": [
+            "Standard many-to-many matching markets rely on weak substitutability assumptions to yield stable outcomes. When firms exhibit strong substitutability while workers maintain standard substitutable preferences, the underlying structural properties of the market shift significantly.",
+            "The study evaluates the mathematical topology of worker-quasi-stable matchings through the lens of lattice theory. By imposing strict conditions on firm preference profiles, the researchers map the relational ordering across multi-agent sets.",
+            "Quantitative evaluation of the join operation demonstrates that firm allocations resolve to their optimal preferred assignment between competing matchings. Additionally, the designated Tarski operator proves isotone across the unanimous order domain.",
+            "These structural guarantees ensure predictable convergence in complex allocation mechanisms without requiring exhaustive preference iteration. The mathematics eliminate combinatorial deadlocks common in loose preference configurations.",
+            "This proof enables deterministic clearing algorithms for decentralized markets, breaking historical computational limits in multi-lateral assignment mechanisms and institutional placement systems."
+          ]
+        },
+        {
+          "id": "arxiv:2612.04276v1",
+          "headline": "Axiomatic Proofs Validate Sequential Rank Aggregation Rules",
+          "domain": "Econ",
+          "source": "arXiv cs.GT",
+          "authors": "Patrick Lederer",
+          "url": "https://arxiv.org/abs/2612.04276v1",
+          "motif": "ink stamp ledger",
+          "brief": [
+            "Social preference functions aggregate multiple input rankings into definitive output lists, though classical methods like the Kemeny rule suffer from acute stability and proportionality failures. This research paper establishes rigorous axiomatic characterizations for four sequential scoring rules: Instant Runoff, Sequential Plurality, and two Veto-based variants.",
+            "By combining relaxed versions of Young's Kemeny axioms with novel proportionality and stability constraints, the analysis proves these sequential mechanisms share a legitimate normative foundation with Kemeny aggregation while successfully bypassing its operational vulnerabilities in social choice and computational ranking systems."
+          ],
+          "expanded": [
+            "Rank aggregation maps profiles of strict, complete input orderings to non-empty sets of output rankings, a fundamental problem in computational social choice. Classical aggregation frameworks, particularly the Kemeny rule, provide robust axiomatic grounding but exhibit severe stability defects and proportionality failures when applied to complex preference profiles.",
+            "The author formulates mathematical characterizations for four sequential social preference functions: Instant Runoff Voting, Sequential Plurality, and their respective Veto-based analogues. The methodology constructs novel axioms capturing proportionality and stability, integrating them with relaxed iterations of the conditions utilized in Young's foundational 1988 characterization of the Kemeny rule.",
+            "The quantitative and formal findings demonstrate that these sequential scoring rules satisfy exact structural properties previously isolated to non-sequential mechanisms. By mapping how preferences transfer across elimination rounds, the proofs confirm that sequential mechanisms maintain consistency without collapsing under the edge-case instabilities inherent to traditional scoring methods.",
+            "Second-order implications indicate that algorithmic rank aggregation in democratic voting, search engine result merging, and preference learning can adopt sequential scoring without sacrificing theoretical soundness. The shared normative basis with the Kemeny rule bridges a long-standing divide between computational efficiency and axiomatic desirability.",
+            "This work formally breaks the monopoly of the Kemeny rule as the default standard for axiomatic rank aggregation. It enables engineers and social choice theorists to deploy Instant Runoff and Veto variants with mathematical guarantees, solving real-world ballot manipulation and ranking volatility issues through proven structural stability."
+          ]
+        },
+        {
+          "id": "nber:6586a38c4d",
+          "headline": "Small firms adopt nonwage benefits incrementally",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36079#fromrss",
+          "motif": "ledger and quill",
+          "brief": [
+            "Administrative payroll data from nearly 600,000 firms spanning 2018 through 2025 reveal that exactly 40 percent of small businesses provide at least one major nonwage benefit. Rather than deploying comprehensive compensation packages, 84.2 percent of firms introducing benefits for the first time adopt precisely one category, proving that small enterprises scale their compensation structures sequentially.",
+            "Health and retirement offerings exhibit high quarterly persistence with stop rates of 3.03 and 2.59 percent against start rates of approximately 2.1 percent, heavily concentrated in the first quarter. Paid leave displays significantly higher volatility due to its sensitivity to employee utilization and recording fluctuations rather than structural policy termination."
+          ],
+          "expanded": [
+            "Small business compensation historically eluded granular empirical tracking due to reliance on fragmented surveys. This study leverages comprehensive administrative payroll records from 598,549 firms operating between 2018 and the third quarter of 2025 to map the exact evolution of nonwage benefits. By constructing quarterly firm-level indicators for health-related benefits, retirement plans, and paid leave, the authors establish a definitive baseline for how non-salary remuneration functions in the sub-corporate tier.",
+            "The empirical approach utilizes high-frequency administrative data to bypass self-reporting biases inherent in traditional surveys. The dataset tracks longitudinal benefit dynamics across diverse industries and payroll scales. Direct validation protocols confirm that payroll-derived indicators for health and retirement reliably track structural availability, registering a minimal 0.72 percent apparent stop rate among firms continuously verified to offer health insurance.",
+            "Quantitatively, benefit provision scales non-linearly with firm size and payroll volume, clustering heavily within specific sectors. When firms expand their compensation mix past the initial zero-benefit threshold, the vast majority adopt a single benefit category in isolation. Health and retirement plans demonstrate robust persistence over time, though punctuated by seasonal starts heavily clustered in the first quarter of each calendar year.",
+            "These behavioral patterns indicate that small firms treat nonwage benefits as discrete, high-friction capital expenditures rather than flexible operational dials. The sequential adoption model highlights capital rationing and administrative overhead as primary constraints on total compensation design. Conversely, paid leave measures act as noisy signals, reflecting short-term utilization spikes rather than permanent shifts in corporate policy.",
+            "The findings establish administrative payroll platforms as viable instruments for tracking real-time labor market distortions and fringe benefit trends. For labor economists and policymakers, the data invalidates assumptions of holistic firm-level compensation adjustments, demonstrating that small employers manage retention through rigid, stepwise benefit integration rather than fluid market clearing."
+          ]
+        },
+        {
+          "id": "nber:e87609fd56",
+          "headline": "Union displacement wage penalties and premiums quantified",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36072#fromrss",
+          "motif": "engraved industrial ledger",
+          "brief": [
+            "Analysis of thirty years of dislocated worker data demonstrates that union status changes generate substantial, highly asymmetric wage adjustments. Adjusting for severe measurement error in longitudinal survey responses reveals that transitioning out of a union contract destroys nearly a third of a worker's earnings relative to continuous union stayers.",
+            "Despite contemporary low U.S. density, displaced union workers exhibit a sixty percent re-sorting probability into new union positions. Workers who manage to secure a union job from nonunion origins capture a nineteen percent wage gain compared to persistent nonunion workers, confirming persistent structural rent extraction."
+          ],
+          "expanded": [
+            "Union wage differentials remain a central fixture of labor market dynamics, yet standard estimates are heavily contaminated by survey classification error and unobserved worker heterogeneity. This paper re-evaluates the true causal magnitude of union-nonunion earnings gaps by isolating full-time private sector job losers, thereby establishing clean transition margins that bypass standard endogeneity traps inherent in cross-sectional wage comparisons.",
+            "The empirical framework utilizes thirty iterations of the Displaced Workers Survey spanning 1994 to 2024. The authors restrict the sample to full-time private sector workers who lost a job and secured subsequent full-time private sector employment. A formal correction mechanism is implemented to account for pervasive reporting errors in union status, which otherwise severely attenuate longitudinal difference-in-difference estimates.",
+            "Quantitatively, the corrected models reveal stark asymmetry in wage adjustments across transition types. Workers leaving union jobs suffer a twenty-eight percent earnings contraction relative to continuous union stayers. Conversely, workers entering union jobs from nonunion states experience a nineteen percent wage premium relative to persistent nonunion controls. Furthermore, displaced union members demonstrate a sixty percent probability of re-sorting into another union job.",
+            "These findings indicate that union wage premiums are not merely artifacts of selection bias or sorting on unobserved ability. The asymmetry between the large penalty for exit and the more modest premium for entry highlights structural wage stickiness and institutional rent sharing that decay rapidly upon separation, forcing displaced members onto a lower earnings trajectory unless they successfully clear the high barrier to re-entry.",
+            "This research breaks the complacent assumption that low aggregate union density renders collective bargaining economically irrelevant at the micro level. It enables a more precise accounting of labor market friction, proving that institutional affiliation remains a primary determinant of wage resilience and that measurement error correction is mandatory for accurate labor policy evaluation."
+          ]
+        },
+        {
+          "id": "arxiv:2612.04867v1",
+          "headline": "Landlocked economies face structural integration limits",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Tumendelger Lkhagvasuren, Khorloo Yundendorj",
+          "url": "https://arxiv.org/abs/2612.04867v1",
+          "motif": "arid mountain etching",
+          "brief": [
+            "Small landlocked economies like Mongolia and the Caucasus and Central Asia group show moderate business cycle alignment, but roughly half of this synchronization stems entirely from shared exposure to global commodity shocks rather than genuine regional economic integration.",
+            "Bilateral trade remains severely suppressed due to heavy resource dependence and mismatched import demand, proving that tariff preferences and customs unions alone cannot overcome structural export gaps without targeted logistics and transport corridors."
+          ],
+          "expanded": [
+            "Small landlocked economies perpetually face strategic decisions regarding regional bloc integration. However, standard readiness assessments consistently fail to distinguish genuine economic alignment from superficial co-movement driven by shared exposure to external global shocks.",
+            "The empirical methodology analyzes IMF, World Bank, and UN Comtrade data spanning 1990 to 2025 across Mongolia and eight Caucasus and Central Asian economies. It deploys block bootstrap coherence tests across six business cycle measures while controlling for global shocks, Poisson pseudo-maximum-likelihood gravity estimations, product-level trade complementarity indices, permutation tests across 36 country pairs, and an ex ante simulation of Mongolia's upcoming 2026 interim agreement with the Eurasian Economic Union.",
+            "Quantitative findings indicate that Mongolia matches the internal business cycle alignment levels seen among Caucasus and Central Asian members, yet fifty percent of this correlation is merely common exposure to commodity prices and major external trading partners. Mongolia's actual regional exports reach a mere one-sixth of gravity-model predictions because mineral fuels, ores, and gold comprise 91 percent of its total exports with virtually zero overlap against regional import demand. Across all 36 studied country pairs, business cycle co-movement demonstrates zero statistical relationship with bilateral trade volumes, and trade complementarity degrades as commodity dependence deepens. Furthermore, tariff preferences matching Eurasian Economic Union membership close only eighteen percent of Mongolia's structural export deficit.",
+            "Second-order implications reveal that geopolitical regional trade pacts pursued by commodity-dependent states offer negligible macroeconomic stabilization benefits. Because bilateral trade flows are constrained by product incompatibility rather than border tariffs, nominal trade agreements act as political theater that fails to alter fundamental economic geography or mitigate external shocks.",
+            "These realities dismantle the utility of customs and monetary unions for resource-dependent landlocked states, redirecting policy utility entirely toward physical transport corridors, explicit product standards harmonization, and deep domestic trade facilitation. Infrastructure and diversification unlock value where traditional regional integration frameworks structurally fail."
+          ]
+        }
+      ]
     }
   }
 }
