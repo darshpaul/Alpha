@@ -1843,6 +1843,171 @@
           ]
         }
       ]
+    },
+    "12 08 26": {
+      "10AM": [
+        {
+          "id": "arxiv:2612.05866v2",
+          "headline": "Large language models trigger digital asset flash crashes",
+          "domain": "AI",
+          "source": "arXiv stat.AP",
+          "authors": "Yiyao Yang",
+          "url": "https://arxiv.org/abs/2612.05866v2",
+          "motif": "engraved skeleton crowd",
+          "brief": [
+            "Institutional deployment of foundation large language models for real-time news parsing compresses bid-ask spreads and accelerates intraday price discovery during acute information arrivals. However, shared model architectures synchronize institutional order flows, creating a structural trade-off between microstructural efficiency and systemic fragility in 24/7 digital asset markets.",
+            "Using the GPT-4 public launch as an exogenous shock across twenty digital assets in a triple-difference design, the research demonstrates a 48.30% surge in intraday flash crash tail risk. Non-linear cross-asset algorithmic crowding mediates 47.22% of this amplification, while contagion-regime occupancy and multi-asset co-crash breadth expand by 54.57% due to AI-driven synchronization."
+          ],
+          "expanded": [
+            "The institutional adoption of foundation large language models to ingest real-time news and execute low-latency algorithmic trading strategies introduces a novel vector of systemic fragility. While these models enhance short-term liquidity and price discovery by rapidly processing textual information, their architectural homogeneity synchronizes decision-making processes across independent trading desks, generating endogenous market instability.",
+            "The study leverages the public launch of GPT-4 as an exogenous shock within 24/7 digital asset markets devoid of trading halts. Employing a triple-difference empirical design across twenty major digital assets, the methodology isolates news-intensive assets from news-sparse assets during acute information arrivals, controlling for macroeconomic confounders, placebo falsifications, and alternative market microstructure specifications.",
+            "Quantitative evaluation reveals a 48.30% surge in intraday flash crash tail risk following foundation model adoption. Explainable machine learning via Extreme Gradient Boosting and Shapley Additive Explanations establishes that non-linear cross-asset algorithmic crowding mediates 47.22% of this tail-risk amplification, whereas granular order splitting independently functions as a benign liquidity-provision mechanism.",
+            "At the systemic level, unsupervised regime-switching models and network structure analyses indicate that AI-driven synchronization increases latent contagion-regime occupancy. This synchronization intensifies cross-group return co-movement and expands multi-asset co-crash breadth by 54.57%, proving that micro-level model convergence scales into macro-level network vulnerability.",
+            "These findings break the assumption that automated textual processing purely enhances market efficiency. They enable a structural fix demonstrated through a friction-adjusted out-of-sample backtest, showing that conditioning market-making exposure on real-time crowding signals effectively mitigates flash-crash drawdowns and necessitates crowding-aware risk management protocols."
+          ]
+        },
+        {
+          "id": "arxiv:2612.09851v1",
+          "headline": "Group Relative Policy Optimization silently misprices execution desks",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Nilay Tiwari",
+          "url": "https://arxiv.org/abs/2612.09851v1",
+          "motif": "engraved ledger book",
+          "brief": [
+            "Reinforcement learning algorithms like Group Relative Policy Optimization normalize rewards within training instances before updates, inadvertently altering trading desk optimization targets. While execution desks measure success by total dollar-weighted cost where large orders dominate, GRPO treats every order with equal weight regardless of financial scale.",
+            "Using the Almgren-Chriss optimal execution model, this normalization imposes a naive risk-parity weighting scheme. In empirical tests, GRPO increases total risk-adjusted execution costs by 12.7 percent compared to unbiased estimators, shifting severe penalties directly onto the most urgent high-value orders."
+          ],
+          "expanded": [
+            "Reinforcement learning underpins modern quantitative finance applications spanning market making, hedging, and algorithmic execution. Default algorithmic choices within these systems frequently encode hidden economic assumptions that conflict directly with institutional trading objectives, risking severe capital misallocation if left unexamined.",
+            "The study formalizes this dynamic through the Almgren-Chriss model of optimal execution, deriving closed-form solutions for expected cost, gradient, variance, and optimal schedules. In noise-free benchmarks, a single schedule model services all orders under an exact GRPO limit that strips out total dollar-weighted cost scales.",
+            "Quantitative evaluation reveals that the exact GRPO limit increases execution costs by 5.0 percent over the true optimum, while trained GRPO raises total risk-adjusted costs by 12.7 percent with a 95 percent confidence interval spanning 4.6 to 19.6 percent. Losses concentrate heavily within the three most urgent orders carrying half the desk total cost.",
+            "This distortion stems from GRPO rendering updates scale-invariant, effectively granting every order an equal vote akin to inverse-volatility weighting. The theoretical framework predicts these cost burdens with a 0.998 correlation, though empirical training causes models to overshoot predicted penalties on hyper-urgent orders.",
+            "Introducing market price noise attenuates the cost penalty to a statistically insignificant 2.1 percent, matching theoretical projections of 2.6 percent. Desk operators can neutralize this silent architectural tax by normalizing across the entire order book or adopting pass-fail execution benchmarks, ensuring optimization targets align with business realities."
+          ]
+        },
+        {
+          "id": "hf:2612.10884",
+          "headline": "Memory systems fail across long horizon agent tasks",
+          "domain": "AI",
+          "source": "arXiv / HF (13\u2191)",
+          "authors": "Dongyang Fan, Alex Gronskiy, JP Vasseur",
+          "url": "https://arxiv.org/abs/2612.10884",
+          "motif": "engraved skeleton hourglass",
+          "brief": [
+            "DejaVuBench evaluates nine frontier and open weight models across six ultra long horizon task suites processing six to thirty five million tokens per run. The evaluation tests continual learning across streamed tasks and self improvement through repeated attempts, comparing in context learning against external memory architectures.",
+            "Current memory mechanisms are fundamentally unreliable. Success rates exhibit high variance across random seeds due to persistent retention gaps, external memory only reduces exploration costs without raising task success, and memory based self improvement fails to consistently outperform independent sampling."
+          ],
+          "expanded": [
+            "Agentic memory mechanisms degrade significantly over ultra long horizons, failing to reliably retain and apply historical experience across extended operational streams. Despite scaling parameters and context windows, current architectures lack robust state management for long duration reasoning.",
+            "The authors introduce DejaVuBench, spanning data science, financial workflows, API integrations, operational ticketing, algorithmic optimization, and software engineering. The benchmark processes six to thirty five million new tokens per run, incorporating mid stream policy alterations and distractor interruptions to stress test persistence.",
+            "Evaluations across nine frontier and open weight models reveal severe reliability bottlenecks. Success rates fluctuate wildly across seeds because retained lessons diverge between runs. External vector stores and retrieval systems lower initial exploration costs but fail to reliably increase terminal task completion rates.",
+            "Self improvement loops driven by accumulated memory do not guarantee performance gains. Retaining historical traces frequently yields results equivalent to or worse than independent sampling, indicating current agents cannot effectively curate or generalize past trajectories without heavy supervision.",
+            "These findings invalidate standard assumptions about autonomous agent scaling via passive experience accumulation. Reliable long horizon execution requires entirely new paradigms for memory curation, noise filtering, and verification rather than naive expansion of context or external retrieval."
+          ]
+        },
+        {
+          "id": "arxiv:2612.11615v1",
+          "headline": "Electricity price cross-correlations stem from delayed common shocks",
+          "domain": "Econ",
+          "source": "arXiv math.ST",
+          "authors": "Thomas Deschatre, Pierre Gruet, Marc Hoffmann",
+          "url": "https://arxiv.org/abs/2612.11615v1",
+          "motif": "lightning strike etching",
+          "brief": [
+            "Multivariate point processes combining exogenous common shocks with random delays and endogenous Hawkes excitation model complex high-frequency financial dependencies without relying on standard diffusion assumptions.",
+            "Method-of-moments estimation on German intraday electricity markets isolates the primary driver of cross-asset dependence, proving delayed exogenous events dominate local cross-excitation across multiple time scales."
+          ],
+          "expanded": [
+            "High-frequency financial systems exhibit simultaneous dependence structures that defy simple linear correlation models, requiring point process frameworks capable of capturing both self-excitation and external systemic impulses.",
+            "The authors introduce a multivariate point process incorporating random jump sizes driven by Poisson-like common shocks with random transmission delays alongside standard endogenous Hawkes self-excitation.",
+            "Operating under a locally stationary regime with a time-varying baseline, the model derives an explicit law of large numbers and empirical covariation limits that successfully separate individual jump contributions from delayed shock effects.",
+            "Applying this methodology to German intraday electricity prices across consecutive delivery hours yields calibrated signature plots and Epps effect parameters without parameter instability.",
+            "Empirical validation confirms that intraday power market dependence relies overwhelmingly on delayed common shocks rather than direct cross-excitation, breaking standard assumptions used in high-frequency order book modeling."
+          ]
+        },
+        {
+          "id": "hf:2612.07500",
+          "headline": "Classifying Three Economic Types of LLM Routing",
+          "domain": "AI",
+          "source": "arXiv / HF (10\u2191)",
+          "authors": "Guannan Lai, Gelin Bian, Jun-Peng Jiang",
+          "url": "https://arxiv.org/abs/2612.07500",
+          "motif": "engraved ledger book",
+          "brief": [
+            "Cost-aware LLM routing currently suffers from ambiguous terminology and fragmented evaluation despite pursuing the single objective of resource optimization without parameter updates. This paper establishes an economic taxonomy classifying routing schemes into three distinct categories based on how inference resources are valued, constrained, and allocated.",
+            "Using eight routing methods evaluated against financial costs and energy consumption metrics, the authors demonstrate that algorithms occupying identical quality-cost frontiers diverge significantly in meeting specific operational objectives. Mathematical proofs clarify the conditions of equivalence and the propagation of prediction errors across all three routing types."
+          ],
+          "expanded": [
+            "Achieving high intelligence with minimal compute requires dynamic model selection that exploits capability and cost heterogeneity without altering underlying model parameters. However, the existing literature conflates fundamentally different economic optimization problems under the shared label of cost-aware routing, preventing fair methodological comparisons and obscuring optimal deployment strategies.",
+            "The authors resolve this ambiguity by formalizing three distinct economic paradigms: marginal-cost routing weighing quality gains against incremental expense, individual-cost routing maximizing response quality within per-query budget caps, and aggregate-cost routing distributing a shared pool of resources across heterogeneous query streams. A unified evaluation framework is then constructed to assess prediction accuracy and specific objective alignment.",
+            "Systematic evaluation of eight distinct routing methods across financial expenditure and estimated energy consumption reveals that superficial proximity on a Pareto frontier masks deep divergence in constraint satisfaction. Algorithms yielding identical aggregate scores perform radically differently when subjected to strict individual budget caps or macro-level resource pooling constraints.",
+            "Mathematical characterization of the three routing types yields formal proofs of their underlying properties, boundary conditions of equivalence, and the sensitivity of routing decisions to upstream prediction errors. Misclassifying the routing objective induces systematic degradation, as an algorithm optimized for aggregate resource pools fails catastrophically under strict individual cost constraints.",
+            "This taxonomy restructures the cost-aware routing subfield, replacing ad-hoc evaluations with rigorous economic categorization. System architects can now match deployment constraints directly to mathematical primitives, ensuring routing algorithms satisfy real-world financial and energy targets rather than relying on misleading aggregate performance metrics."
+          ]
+        },
+        {
+          "id": "hf:2612.06732",
+          "headline": "Continuous diffusion unifies multimodal text and image generation",
+          "domain": "AI",
+          "source": "arXiv / HF (29\u2191)",
+          "authors": "Jiho Park, Sanghyun Lee, Junwan Kim",
+          "url": "https://arxiv.org/abs/2612.06732",
+          "motif": "engraved printing press",
+          "brief": [
+            "Unified continuous diffusion aligns language and vision gradients, eliminating objective competition between autoregressive text and diffusion image generation.",
+            "The architecture achieves 74.0 on DPG-Bench versus 65.2 for autoregressive baselines while eliminating repetition in long-form generation tasks."
+          ],
+          "expanded": [
+            "Standard multimodal models couple autoregressive next-token text prediction with continuous diffusion for vision, creating gradient competition during joint training. A unified continuous diffusion framework models both modalities via simultaneous latent denoising, resolving training friction and improving cross-modal alignment.",
+            "The study evaluates unified continuous diffusion against autoregressive and discrete diffusion baselines under controlled pretraining conditions from scratch, tracking visual generation fidelity, multimodal reasoning, and text generation metrics across benchmark suites including DPG-Bench and CAPTURE.",
+            "Unified continuous diffusion scores 74.0 on DPG-Bench compared to 65.2 for autoregressive models and leads vision-centric visual question answering by 13.2 points. In long-form generation, 4-gram repetition remains at 0.4 percent at 256 tokens, whereas autoregressive models reach 47.0 percent repetition.",
+            "While continuous diffusion excels at dense visual reasoning and detailed long-form descriptions, autoregressive architectures retain structural advantages in pure language generation, short captioning, and optical character recognition tasks.",
+            "This approach breaks the assumption that language generation requires discrete autoregressive steps, enabling parallelized text generation that scales visual detail in long captions without repetitive plateauing."
+          ]
+        },
+        {
+          "id": "hf:2612.11533",
+          "headline": "LoopMax accelerates looped transformer decoding ninefold",
+          "domain": "AI",
+          "source": "arXiv / HF (49\u2191)",
+          "authors": "Haiquan Lu, Zigeng Chen, Xinchao Wang",
+          "url": "https://arxiv.org/abs/2612.11533",
+          "motif": "engraved brass gears",
+          "brief": [
+            "Looped transformers achieve high parameter efficiency through weight sharing across recurrent depths, but this recurrence introduces severe decoding latency bottlenecks compared to standard architectures.",
+            "LoopMax resolves this by reusing pretrained target weights and final-loop prefix KV caches to draft multiple tokens at shallow depths, executing speculative verification across recurrent depths to increase mean acceptance length."
+          ],
+          "expanded": [
+            "Looped transformers maintain compact parameter footprints by repeatedly applying a single shared stack of transformer blocks, yet sequential recurrence fundamentally restricts generation speed during inference.",
+            "The framework bypasses external draft models by leveraging the target model itself, deploying shallow-depth weight reuse and existing prefix KV caches to generate parallel token proposals.",
+            "Across three looped models and seven benchmarks, LoopMax delivers a mean auto-regressive speedup of 9.9x, outperforming DFlash by 1.9x and LoopSpec by 2.8x while achieving a mean acceptance length exceeding 16 tokens.",
+            "By aligning the draft generation mechanism directly with the recurrent weight structure of the target model, the approach eliminates the architectural divergence that typically causes speculative verification collapse in recursive systems.",
+            "This breakthrough enables the practical deployment of heavily compressed, recurrent language models in latency-critical environments by neutralizing their primary operational drawback without sacrificing parameter efficiency."
+          ]
+        },
+        {
+          "id": "hf:2612.09775",
+          "headline": "Circuit constraints enable robust model knowledge editing",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Yunzhi Yao, Ningyu Zhang, Buqiang Xu",
+          "url": "https://arxiv.org/abs/2612.09775",
+          "motif": "engraved brass mechanism",
+          "brief": [
+            "Standard language model knowledge editing updates localized feed-forward network weights but fails to propagate updates into complex reasoning pathways. Edited facts remain isolated locally and cannot be accessed during multi-hop logical composition.",
+            "CaKE plus enforces circuit level constraints during parameter updates by aligning training data with multi-hop reasoning circuits and targeting critical components. This ensures updated facts integrate into active computation pathways without degrading general model capabilities."
+          ],
+          "expanded": [
+            "Factual knowledge in large language models does not reside solely in isolated feed-forward memory slots. Effective factual integration requires distributed computational circuits responsible for information extraction, routing, and downstream integration.",
+            "The authors analyze internal model activations and attention flows to map knowledge circuits across multiple transformer layers. Using these circuits, they construct training data aligned directly with multi-hop execution pathways.",
+            "Experimental results on continual editing benchmarks demonstrate that conventional methods achieve high single-hop accuracy while collapsing on multi-hop reasoning. CaKE plus maintains editing precision while significantly improving multi-hop retrieval and downstream compositional accuracy.",
+            "Second order implications indicate that treating parameters as isolated static memories is structurally insufficient for model updates. Interventions must respect the topological constraints of internal circuits to alter model behavior reliably.",
+            "This mechanism enables production ready knowledge patching for enterprise models requiring frequent updates. It breaks the traditional trade-off between localized fact correction and systemic reasoning degradation."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
