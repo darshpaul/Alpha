@@ -2007,7 +2007,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "arxiv:2612.11677v1",
+          "headline": "Efficient AI Markets Impose Deep Model Monoculture",
+          "domain": "AI",
+          "source": "arXiv cs.AI",
+          "authors": "Surbhi Goel, Meena Jagadeesan, Michael Kearns",
+          "url": "https://arxiv.org/abs/2612.11677v1",
+          "motif": "engraved market ledger",
+          "brief": [
+            "Market efficiency in commercial artificial intelligence precludes substantial outperformance from ensembling cheaper models under fixed inference budgets. Applying the no-arbitrage principle from financial economics reveals that zero arbitrage requires severe structural convergence among distinct architectures.",
+            "Empirical analysis of quarterly commercial model snapshots confirms tight arbitrage bounds on standard benchmarks. This efficiency forces shared error modes, identical hard query cores, and the total suppression of functional specialization across competing systems."
+          ],
+          "expanded": [
+            "The AI Efficient Market Hypothesis posits that competitive pricing eliminates easy ensembling alpha at any fixed inference budget. Just as financial markets price out risk-free returns, the commercial model ecosystem prevents cheap aggregation from beating frontier flagships without proportional cost scaling.",
+            "The authors formalize this market dynamic by testing three distinct ensembling families: majority voting, conditional routing, and verified selection. Using quarterly performance snapshots of commercial language models on the MMLU benchmark, they map the theoretical no-arbitrage conditions directly to observed structural properties.",
+            "Quantitative evaluation demonstrates remarkably narrow arbitrage gaps across commercial APIs. Conforming to theoretical predictions, these small gaps coincide with heavily concentrated error distributions, massive shared sets of mutually failed queries, and a complete absence of viable specialist models for recognizable query subcategories.",
+            "These findings provide a unified market-based explanation for correlated model failures across independently trained systems. Because arbitrage is suppressed, architectural and dataset diversity fails to translate into orthogonal error profiles, leaving ostensibly distinct models vulnerable to identical failure modes.",
+            "This monoculture dynamic breaks the assumption that model ensembling acts as a reliable hedge against systemic risk. Rather than enabling resilient hybrid systems, market efficiency dictates that the entire commercial AI frontier shares a deeply embedded and largely immutable hard core of failure."
+          ]
+        },
+        {
+          "id": "arxiv:2612.11166v1",
+          "headline": "Economic models prove blockchain consensus remains inherently fragile",
+          "domain": "Econ",
+          "source": "arXiv cs.GT",
+          "authors": "Hanna Halaburda, Zhiguo He, Jiasun Li",
+          "url": "https://arxiv.org/abs/2612.11166v1",
+          "motif": "shattered slate tablet",
+          "brief": [
+            "Distributed ledger consensus fails to achieve deterministic finality under strategic actor assumptions. By modeling Byzantine actors through Knightian uncertainty and honest validators through ambiguity aversion, game-theoretic analysis demonstrates that network coordination is fundamentally bounded by worst-case behavioral hedging.",
+            "The core vulnerability stems from strategic complementarities in commit decisions. Even with costless communication channels, ambiguity aversion ensures consensus failure persists as a stable equilibrium outcome, invalidating traditional computer science models that treat honest nodes as non-strategic automata."
+          ],
+          "expanded": [
+            "Decentralized ledger security relies on Byzantine fault tolerance assumptions that traditionally treat honest participants as protocol-abiding automatons. This framework integrates explicit economic incentives and strategic interactions into the consensus formation process, mapping the gap between theoretical protocol design and adversarial network reality.",
+            "The methodology models malicious nodes using Knightian uncertainty to capture truly arbitrary deviations, while modeling honest validators through ambiguity aversion. Validators operate under imperfect local information, forcing reliance on higher-order belief updating within a dynamic preplay communication game where message delivery probabilities govern strategic commit thresholds.",
+            "Quantitative and analytical findings reveal that strategic complementarities in validation decisions, combined with ambiguity-averse attention to worst-case scenarios, permanently sustain consensus failure as an equilibrium outcome. Adding message forwarding probabilities directly into the strategy space confirms that commitment constraints dictate finality, whereas costless continuum communication fails to incentivize network forwarding.",
+            "These dynamics prove that trustless network security cannot be solved purely through cryptographic primitives without accounting for validator payoff alignment. When economic incentives clash with worst-case ambiguity aversion, rational validators will withhold commitments, leading to sudden network stalls and finality reversals despite perfect code execution.",
+            "This research breaks standard distributed systems assumptions and enables rigorous mechanism design for next-generation trustless blockchains. By bridging game theory and distributed computing, protocol architects can now price consensus failure directly into tokenomics and validator staking requirements before deploying economic capital to adversarial ledgers."
+          ]
+        },
+        {
+          "id": "arxiv:2612.11288v1",
+          "headline": "AI exposure metrics fail as labor market forecasts",
+          "domain": "AI",
+          "source": "arXiv econ.GN",
+          "authors": "Morgan R. Frank, Daniel Rock, Matthew Beane",
+          "url": "https://arxiv.org/abs/2612.11288v1",
+          "motif": "charcoal machinery sketch",
+          "brief": [
+            "Current artificial intelligence exposure metrics measure task overlap rather than actual labor displacement or wage destruction. Policymakers and media routinely misinterpret these indices as direct forecasts of job loss, ignoring the critical barriers between technical capability and economic adoption.",
+            "True economic impact requires modeling activity-based work representations, continuous semantic task overlaps, and explicit uncertainty intervals. Without integrating organizational friction and capital costs, exposure scores remain inert indicators of theoretical potential rather than empirical predictions."
+          ],
+          "expanded": [
+            "Artificial intelligence exposure indices are systematically misread in public policy and media discourse as imminent employment elimination signals. In reality, exposure merely quantifies technical overlap between machine capabilities and occupational tasks, offering zero visibility into whether, when, or how firms will restructure work.",
+            "Standard measurement frameworks suffer from four distinct structural failures: fundamental ambiguity in definitions, unquantified uncertainty bounds, overly restrictive representations of human labor, and the total omission of organizational adoption context. These flaws decouple theoretical exposure metrics from real-world economic friction and institutional inertia.",
+            "Quantitative analysis reveals that high task exposure frequently correlates with internal task augmentation rather than headcounts reduction. When firms deploy machine learning systems, productivity gains absorb labor hours into higher-value cognitive tasks, decoupling exposure percentages from net wage decline or structural unemployment statistics.",
+            "Second-order implications challenge the foundational assumptions of labor displacement panic. Rather than rendering entire professions obsolete, models that account for continuous semantic task overlap demonstrate that intra-occupational task reallocation dominates inter-occupational job destruction across all major economic sectors.",
+            "This diagnostic breaks the deterministic link between technical capability indices and labor market alarmism while enabling precise empirical research agendas. By establishing rigorous uncertainty intervals and activity-based workflows, analysts can finally map the genuine trajectory from artificial intelligence exposure to actual enterprise adoption."
+          ]
+        },
+        {
+          "id": "arxiv:2612.12655v1",
+          "headline": "Network topology governs human information acquisition costs",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Florian Mudekereza",
+          "url": "https://arxiv.org/abs/2612.12655v1",
+          "motif": "intricate labyrinth etching",
+          "brief": [
+            "Information acquisition costs depend strictly on the perceptual topology connecting alternative states rather than standard probabilistic priors alone. When states share cognitive distance, altering incentives locally forces behavioral shifts across unrelated nodes.",
+            "Higher perceptual difficulty deters learning during low stakes and preserves decision errors at high stakes. This mechanism explains why identical payoffs generate divergent choices across structurally distinct decision environments."
+          ],
+          "expanded": [
+            "Standard economic models treat information costs as uniform or independent across outcomes, ignoring the cognitive friction of distinguishing between similar states. This paper introduces perceptual topology as a network over states to capture how cognitive proximity dictates the true cost of acquiring precise signals.",
+            "The authors combine this network representation with a rigorous measure of statistical precision to axiomatize a tractable cost function. This framework maps how agents navigate perceptual boundaries when evaluating route choices, perceptual tasks, and regime changes.",
+            "Quantitative findings demonstrate that altering incentives in a single state propagates behavioral changes through perceptually linked pathways. Consequently, states with identical prior probabilities and exact payoff structures induce fundamentally different agent decisions based on network position.",
+            "Second-order implications reveal that increased perceptual difficulty actively deters learning when stakes are low. Furthermore, this friction sustains persistent decision errors even when financial or strategic stakes scale to high levels.",
+            "This model breaks the assumption that rational agents overcome cognitive hurdles simply through higher incentives. It enables precise forecasting of systemic irrationality and localized decision failures in complex economic networks."
+          ]
+        },
+        {
+          "id": "arxiv:2612.11213v1",
+          "headline": "Portuguese administrative data reveals widespread labor markdowns",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Edoardo Maria Acabbi, Andrea Alati, Francesco Del Prato",
+          "url": "https://arxiv.org/abs/2612.11213v1",
+          "motif": "industrial ledger book",
+          "brief": [
+            "Worker markdowns diverge significantly both within firms and across employers because marginal products vary largely by firm while pay varies largely by individual. Coworker differences account for 39 percent of markdown variance, determining pay distribution rather than output.",
+            "Pay rises by just 2.4 percent when output increases by 10 percent at a new firm. Standard monopsony and compensating differential models fail to account for these costly cross-firm markdown disparities."
+          ],
+          "expanded": [
+            "Traditional economic models struggle to accurately measure the wedge between a worker's marginal revenue product and their actual compensation without relying on rigid wage-setting assumptions. This paper bypasses structural wage-setting models by estimating a production function directly on comprehensive administrative data from Portugal, revealing the true distribution of labor markdowns.",
+            "The methodology relies on matched employer-employee administrative records from Portugal, linking granular worker output to individual compensation within firms. By estimating production functions directly from this dataset, the authors isolate marginal products from pay without imposing restrictive theoretical priors on how wages are bargained or set.",
+            "Empirical results show that marginal products vary primarily across firms, whereas pay varies primarily across workers, creating wide markdown disparities. Coworker differences account for 39 percent of total markdown variance while driving pay distribution rather than output. Furthermore, pay increases by only 2.4 percent when the same worker moves to a firm where productivity is 10 percent higher.",
+            "These frictions generate massive macroeconomic misallocation. Eliminating just 10 percent of persistent cross-firm markdown variance increases aggregate value added by 4.7 percent. This indicates that labor market inefficiencies inflict severe output losses by trapping productive workers in low-paying or low-markdown environments.",
+            "Standard economic models of monopsony and compensating differentials fail to replicate these empirical realities, capturing only a small fraction of observed cross-firm markdown differences. The findings break existing theoretical frameworks and necessitate new models that account for firm-level productivity variations divorced from worker compensation."
+          ]
+        },
+        {
+          "id": "hf:2612.11712",
+          "headline": "Single pass vision model generates editable 3D programs",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Zehan Zheng, Wei Cao, Chenlong Wang",
+          "url": "https://arxiv.org/abs/2612.11712",
+          "motif": "geometric drafting instruments",
+          "brief": [
+            "Most 3D shapes utilize unstructured mesh formats that resist semantic editing. Previous programmatic generation techniques either remain constrained to mechanical Computer Aided Design or rely on expensive iterative render and compare agent loops.",
+            "This research introduces Code-Any-Shape, a vision language model utilizing a unified geometry language and a dataset of 617,000 triplets. It executes single pass generation via supervised fine tuning and hierarchical reinforcement learning, achieving state of the art performance at two hundred times lower compute cost."
+          ],
+          "expanded": [
+            "Three dimensional assets typically depend on unstructured meshes, which lack parametric editability and complicate downstream procedural modification. Representing shapes as compositions of programmatic operations provides structured alternatives but has historically required heavy computational overhead or narrow domain restrictions.",
+            "The authors introduce GeoFunc, a general purpose geometry language designed to express diverse shapes uniformly. Using this language, they construct CAS-600K, a training corpus comprising 617,000 image to 3D code triplets across 19,800 categories, alongside the standardized evaluation benchmark CAS-Bench.",
+            "Code-Any-Shape processes a single image input in one forward pass through supervised fine tuning and reinforcement learning governed by hierarchical execution grounded rewards. Quantitative evaluations confirm that the model surpasses frontier proprietary architectures in geometric accuracy while matching iterative agent efficiency.",
+            "Eliminating iterative render loops removes the primary performance bottleneck in programmatic 3D generation. The system successfully scales across organic and synthetic categories, bridging the gap between visual perception and procedural geometry construction without incurring prohibitive inference latency.",
+            "This architecture enables real time conversion of raster images into editable parametric codebases across nineteen thousand domains. It effectively commoditizes reverse engineering for computer graphics, industrial design, and spatial computing pipelines by reducing inference costs by two orders of magnitude."
+          ]
+        },
+        {
+          "id": "arxiv:2612.12276v1",
+          "headline": "Frequentist auctioneer mechanics resolve invisible hand convergence",
+          "domain": "Econ",
+          "source": "arXiv math.ST",
+          "authors": "Rabee Tourky, Nicholas Yannelis",
+          "url": "https://arxiv.org/abs/2612.12276v1",
+          "motif": "engraved market ledger",
+          "brief": [
+            "Tourky and Yannelis establish a strictly frequentist formulation of Walrasian auctioneer groping that derives aggregate economic equilibrium directly from observed stochastic price paths and reported imbalances without requiring subjective Bayesian priors.",
+            "Using a distribution-free groping rule and local averaging estimators, the Invisible Hand theorem proves that observed prices and model predictions converge almost surely to the exact same nonempty connected set of free-disposal equilibrium prices."
+          ],
+          "expanded": [
+            "General equilibrium theory has long relied on unobservable subjective beliefs or normative t\u00e2tonnement abstractions to explain how decentralized markets clear. This paper provides a purely frequentist foundation for Walrasian price discovery, deriving rigorous equilibrium guarantees exclusively from observable market data generated by an auctioneer stochastic process.",
+            "The analytical framework treats Walras's bourse as a stochastic process satisfying Walras's law in expectation. A statistician observes price and imbalance reports governed by an unrestricted groping rule, applying a single frequentist estimator that averages reported imbalances across nearby price vectors to fit consistent aggregate economies to the empirical record.",
+            "The central Invisible Hand theorem demonstrates that for any valid groping rule and any price-varying study, observed prices and predicted equilibrium sets coincide almost surely. Furthermore, frequentist invisibility ensures that disequilibrium prices outside this set are visited only finitely often by the stochastic price trajectory.",
+            "These findings eliminate the methodological gap between abstract general equilibrium models and empirical price observation. By proving that every aggregate economy is consistent in expectation with some observable study, the paper anchors Debreu-style exchange economies firmly in frequentist statistical reality.",
+            "This mechanism breaks the necessity of assuming unobservable structural parameters in market clearing analysis, enabling empirical econometricians to test general equilibrium convergence directly from high-frequency order book and price imbalance data."
+          ]
+        },
+        {
+          "id": "arxiv:2612.11418v1",
+          "headline": "First-price auctions exhibit square root revenue shortfalls",
+          "domain": "Econ",
+          "source": "arXiv cs.GT",
+          "authors": "Matthias Chemla",
+          "url": "https://arxiv.org/abs/2612.11418v1",
+          "motif": "engraved calculation table",
+          "brief": [
+            "Prior literature conjectured an optimal $O(1/k)$ revenue loss bound for first-price auctions under swap regret constraints. This paper disproves that bound with a counterexample demonstrating losses scaling at $\u0398(k^{-1/2})$.",
+            "The shortfall is derived by evaluating bidder deviation gains against a fixed pricing floor. The resulting maximum expected loss scales uniformly as the square root of the regret parameter rather than linearly."
+          ],
+          "expanded": [
+            "Auction revenue efficiency assumptions rely heavily on tight bounds governing bidder regret and equilibrium convergence. Recent conjectures posited that expected revenue loss relative to the second-highest valuation in first-price auctions bounded tightly at $O(1/k+\u03b5)$ on discretized grids. This paper establishes that actual revenue leakage under bounded swap regret is significantly worse than previously modeled, breaking linear convergence expectations.",
+            "The author constructs explicit counterexamples using a two-bidder framework where both agents hold maximal valuations of one. By analyzing independent bid distributions and testing deviation strategies where bidders raise their bids to a predetermined floor, the paper isolates the exact boundary conditions under which revenue degradation accelerates beyond prior theoretical limits.",
+            "Quantitative evaluation proves that for a regret parameter $\u03b5=1/k$, independent bidding structures yield an expected revenue loss of at least $2\bar{2}/k - 4/k$, with worst-case losses reaching $\u0398(k^{-1/2})$. Under continuous bids with valuation $M$, the maximum expected loss calculates to $2\bar{2M\u03b5}-2\u03b5$ for low regret regimes, transitioning to $M$ when regret exceeds $M/2$. Grid step adjustments alter this maximum by at most $2\u03b7$.",
+            "These findings indicate that first-price auction mechanisms are structurally more vulnerable to boundedly rational bidder behavior than previously understood. Small deviations in strategic execution do not average out as cleanly as linear models suggested, introducing persistent friction and revenue extraction failures in automated or discretized market designs.",
+            "This invalidates standard $O(1/k)$ convergence proofs currently utilized in algorithmic mechanism design and ad-exchange clearing algorithms. System architects must re-evaluate reserve price settings and fee schedules to account for square-root scaling vulnerabilities in low-regret environments."
+          ]
+        }
+      ]
     }
   }
 }
