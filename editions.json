@@ -2334,6 +2334,171 @@
           ]
         }
       ]
+    },
+    "12 10 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.14607",
+          "headline": "Pure CUDA rendering engine accelerates embodied AI simulation",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Xukun Qin, Pingrui Zhang, Haotian Wang",
+          "url": "https://arxiv.org/abs/2612.14607",
+          "motif": "engraved brass compass",
+          "brief": [
+            "Existing embodied AI simulators couple physics to heavy graphics pipelines, creating a concurrency bottleneck that limits single-GPU rendering to approximately one thousand parallel worlds. SpatialRT introduces a pure-CUDA rendering engine that decouples physics from visual rendering, utilizing a shared O(1) GPU scene cache compiled in seconds.",
+            "By fusing static geometry and global illumination in CUDA registers with dynamic agents, the system achieves up to 65,535 concurrent worlds at 1.01 million frames per second. This delivers a 208x to 2,466x speedup over conventional simulators, accelerating online reinforcement learning and imitation learning by over fortyfold on standard hardware."
+          ],
+          "expanded": [
+            "Training generalist embodied agents demands massive closed-loop interaction across manipulation, locomotion, and navigation within unified physical environments. Traditional simulators bind visual pipelines directly to simulation engines, which collapses concurrency when photorealistic cameras are activated and stalls headless compute cluster training workflows.",
+            "SpatialRT implements a standalone pure-CUDA rendering architecture paired with SpatialWorld, a city-scale interactive dataset connecting 17,288 indoor venues, 50,202 automatic doors, and over 2.07 million graspable objects. The engine compiles static geometry and global illumination in seconds into a unified O(1) GPU scene cache, fusing metric depth via CUDA registers with dynamic entities stepped by arbitrary physics backends.",
+            "Quantitative benchmarks demonstrate 65,535 concurrent worlds, representing a 64x increase over workstation peaks, executed at 1.01 million frames per second. Across multi-GPU setups, the system yields 342x to 1,427x photorealistic simulation acceleration, including 378x speedups across 48 GPUs and 397.7x on billion-scale vision-language-action model rollouts, alongside a 41.3x to 140.9x reduction in online reinforcement learning training time.",
+            "These performance gains resolve the visual concurrency wall that historically forced researchers to trade photorealism for simulation scale. By enabling co-resident six-billion-parameter world-action model post-training on headless eighty-gigabyte GPUs with zero-shot transfer to live engines like Unreal Engine, the system alters the economics of embodied data generation.",
+            "The removal of rendering bottlenecks enables direct training of multimodal agents on petabyte-scale synthetic environments without relying on pre-rendered datasets or distributed graphics node clusters. This shifts the primary constraint in embodied AI development from compute infrastructure availability to algorithm sample efficiency."
+          ]
+        },
+        {
+          "id": "hf:2612.05870",
+          "headline": "Machine unlearning merely hides facts rather than erasing them",
+          "domain": "AI",
+          "source": "arXiv / HF (22\u2191)",
+          "authors": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko",
+          "url": "https://arxiv.org/abs/2612.05870",
+          "motif": "palimpsest manuscript fragment",
+          "brief": [
+            "Current benchmarks cannot distinguish between removed and hidden knowledge in unlearned language models. We introduce the Erasure Index, demonstrating that supposedly forgotten facts remain dormant and can be rapidly reactivated.",
+            "Auditing three model families across six unlearning methods reveals that clean forgetting checkpoints relearn target facts in a fraction of normal training steps, while other configurations fail due to optimization instability rather than true data removal."
+          ],
+          "expanded": [
+            "Standard machine unlearning evaluation relies exclusively on surface-level output suppression, failing to verify whether target representations are genuinely excised from model weights or merely suppressed beneath a retrieval threshold. This vulnerability creates a false sense of compliance for privacy and copyright mandates.",
+            "We evaluate models ranging from 4B to 8B parameters across the TOFU and RWKU benchmarks using the Erasure Index. This metric quantifies unlearning depth by dividing the gradient steps required to relearn forgotten facts by the baseline steps needed to acquire invented control facts.",
+            "Empirical results show that checkpoints exhibiting complete zero-shot forgetting on TOFU relearn those exact facts in only 16 to 31 percent of standard baseline steps. Furthermore, exposing models to half of the forgotten subset restores the remainder, and simple query repetition raises forget recall from 0.08 to 0.78.",
+            "Across 24 configurations demonstrating clean nominal forgetting, 15 display accelerated relearning universally across all random seeds. The remaining configurations exhibit slower relearning driven by optimizer divergence and training instability rather than structural absence of the underlying weights.",
+            "These findings invalidate current regulatory compliance assumptions regarding data deletion in generative models. Complete neural erasure remains unproven, meaning deployed models continue to harbor latent vulnerabilities to targeted prompt extraction and prompt-based recovery attacks."
+          ]
+        },
+        {
+          "id": "arxiv:2612.12578v1",
+          "headline": "Governing dual-space weights fixes end-to-end portfolio optimization",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Huijia Wang, Angelos Stefanidis, Zhengyong Jiang",
+          "url": "https://arxiv.org/abs/2612.12578v1",
+          "motif": "chipped marble relief",
+          "brief": [
+            "End-to-end portfolio optimization fails to control tilt intensity and direction when reliant on fixed-scale allocation layers, producing nearly constant intensity and rigid directions. GovE2E introduces dual-space governance to free both parameters while managing signal scale drift and style chasing.",
+            "By employing a direction gate, allocation residual, error budget, and active risk penalties, the framework aligns predicted signals with realized returns. Out-of-sample tests on the CSI 300 and S&P 500 demonstrate significantly higher Sharpe ratios over benchmarks and traditional two-stage models."
+          ],
+          "expanded": [
+            "End-to-end portfolio optimization trains directly on decision loss, which theoretically allows the training process to determine both portfolio tilt intensity and direction. Tilt intensity defines the magnitude of deviation from reference weights, while direction dictates specific stock overweights. However, standard architectures utilizing a return signal processed through a fixed-scaling allocation layer fail to govern these choices. Prior to weight capping, tilt intensity remains nearly constant, and direction is rigidly bound to the raw signal, preventing adaptive portfolio adjustments.",
+            "Freeing tilt intensity and direction introduces two structural failure modes: signal scale drift and aggressive style chasing. Adjusting weights independently of the return signal can offset gradient updates, causing the signal scale to diverge from realized returns. Additionally, unconstrained networks exploit historical training rewards to take excessive style exposures. The proposed GovE2E framework resolves these issues via dual-space governance, decoupling weight adjustments from raw return signals while enforcing mathematical boundaries.",
+            "GovE2E implements a direction gate and an allocation residual to independently adjust individual stock tilts. An error budget restricts the prediction error of the signal, forcing its scale down from several multiples of realized returns to a comparable magnitude. Furthermore, explicit penalties constrain style exposure and active risk relative to equal-weight benchmarks. Across empirical tests on the CSI 300 and S&P 500 universes, GovE2E yields out-of-sample Sharpe ratios that significantly exceed equal-weight baselines and four established allocation methods.",
+            "At equivalent tilt intensities, learned directions generated by GovE2E outperform predictions from conventional two-stage models across all four tested market periods, achieving statistical significance in three. The inclusion of the error budget successfully neutralizes signal scale drift, preserving gradient stability. Meanwhile, active risk and style penalties directly mitigate unintended factor bets, preventing performance degradation during market regimes where historical style rewards reverse.",
+            "This dual-space governance model breaks the long-standing trade-off between end-to-end optimization efficiency and risk control. By mathematically bounding signal error and active risk within the allocation architecture, it enables deep learning models to dynamically allocate capital without succumbing to structural divergence or factor overexposure. The mechanism provides a blueprint for stable, end-to-end decision-making systems across high-noise financial domains."
+          ]
+        },
+        {
+          "id": "arxiv:2612.11941v1",
+          "headline": "Protocol crowding limits yields in delta neutral stablecoins",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Matthew Lorig",
+          "url": "https://arxiv.org/abs/2612.11941v1",
+          "motif": "heavy iron press",
+          "brief": [
+            "Ethena's delta-neutral strategy faces endogenous capacity limits because large positions compress the perpetual-spot basis, rendering high funding rates self-defeating. When the protocol scales, its own order flow reduces the equilibrium return it seeks to capture.",
+            "Modeling the system as a three-dimensional linear-quadratic control problem reveals that optimal trading rates decompose into baseline, basis-chasing, inventory brake, and target-tracking terms. The crowding parameter directly governs all four feedback coefficients, establishing a strict mathematical limit on scalable protocol size."
+          ],
+          "expanded": [
+            "Yield-bearing synthetic stablecoins relying on delta-neutral perpetual and spot positioning are subject to strict endogenous diminishing returns governed by market impact. As the protocol's position size expands, its order flow degrades the perpetual-spot basis, pulling down the mean-reverting funding rate that generates the underlying yield.",
+            "The analytical framework models this interaction by extending a stochastic control setup into a three-dimensional state vector incorporating the basis level, the protocol position size, and the target position driven by investor capital flows. Investor minting and redemption demand is treated as a diffusion process responsive to current funding rates, capturing organic inflows alongside yield-chasing behavior.",
+            "Solving the Hamilton-Jacobi-Bellman equation via an explicit ten-coefficient quadratic ansatz yields an optimal trading rate linear in the system state. The policy decomposes into four additive components: a baseline execution rate, a basis-chasing adjustment, an inventory brake preventing overexposure, and a target-tracking term for incoming collateral obligations.",
+            "The inclusion of the crowding parameter fundamentally alters all feedback coefficients in the control matrix. Rather than scaling linearly with capital influx, the system exhibits asymptotic capacity bounds where marginal yield approaches zero due to internal basis compression.",
+            "This mathematical limit breaks the assumption of infinitely scalable delta-neutral synthetic dollars. It establishes that yield degradation is an internal structural property of large balance sheets rather than merely an external market condition, necessitating explicit protocol-level position caps to preserve capital integrity."
+          ]
+        },
+        {
+          "id": "arxiv:2612.07868v2",
+          "headline": "Algorithmic collusion depends on initial states and adverse selection",
+          "domain": "AI",
+          "source": "arXiv q-fin.MF",
+          "authors": "Nan Chen, Yumin Xu, Ruixun Zhang",
+          "url": "https://arxiv.org/abs/2612.07868v2",
+          "motif": "engraved chessboard dispute",
+          "brief": [
+            "Multi-agent reinforcement learning fails to assume universal tacit collusion in general-sum stochastic games. The proposed BATTLE algorithm integrates perturbed best-response rules with a fictitious-play belief estimator, updating Q-values faster than policies to bypass standard saddle-point convergence constraints.",
+            "Applying the algorithm to Bertrand oligopolies and market making demonstrates that market structure dictates collusion stability. Adverse selection acts as a primary disciplining mechanism, forcing algorithmic quotes to competitive benchmarks when informed trading volume increases."
+          ],
+          "expanded": [
+            "Traditional multi-agent reinforcement learning relies on computing Nash equilibria every episode, creating severe computational bottlenecks and instability. The Belief-Augmented Two-Timescale Learning algorithm eliminates this requirement by pairing a fast Q-value update schedule with a slow belief estimator that tracks rival actions without assuming full transparency of opponent reward functions.",
+            "The methodology models general-sum stochastic games through a decoupled architecture. Q-values update on a fast timescale to capture immediate reward dynamics, while policies and fictitious-play belief estimators update on a slower timescale to absorb non-stationarity. Theoretical proofs establish that the stochastic process converges to an epsilon-Nash equilibrium from any basin of a Lyapunov-stable rest point without global optimality assumptions.",
+            "Numerical simulations in Bertrand oligopoly and algorithmic market-making environments reveal that collusion is highly contingent rather than universal. Initial policy configurations and discount factors dictate whether markets settle into cooperative pricing or competitive equilibria. Furthermore, explicit belief modeling distinguishes robust reward-punishment structures from fragile pseudo-collusion episodes.",
+            "In algorithmic market making, the presence of informed traders introduces adverse selection that systematically undermines collusive spreads. As informed order flow intensifies, the algorithm\u2019s learned quotes retreat toward the competitive benchmark, proving that tacit collusion requires insulation from informed flow and dominance by uninformed liquidity traders.",
+            "These findings invalidate broad regulatory assumptions that autonomous pricing agents will universally converge on monopolistic outcomes. Instead, market design parameters such as order flow toxicity, tick sizes, and execution latency determine whether multi-agent systems achieve cartel stability or competitive pricing destruction."
+          ]
+        },
+        {
+          "id": "hf:2612.11711",
+          "headline": "Action decision models improve computer use agents",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Zixian Ma, Piotr Teterwak, David An",
+          "url": "https://arxiv.org/abs/2612.11711",
+          "motif": "engraved mechanical loom",
+          "brief": [
+            "Standard computer use agents select plausible actions that frequently fail to advance complex tasks. Action Decision Models solve this limitation by learning reusable action preferences derived from privileged lookahead evaluation.",
+            "A teacher model compares short execution continuations while a student model learns these preferences from history alone. This approach improves mean task success by 5 to 7.2 percent across web benchmarks and yields a 4M-parameter head matching a 4B decoder with 40 percent lower FLOPs."
+          ],
+          "expanded": [
+            "Choosing individually plausible actions fails to ensure long-horizon progress in computer-use tasks because immediate steps often lead to dead ends. Action Decision Models decouple action selection from immediate outcome modeling by learning reusable preferences over competing trajectories.",
+            "The methodology employs a teacher model with privileged lookahead to evaluate short action continuations and score competing candidates. A student policy then trains on these preference signals using only the current observation and interaction history.",
+            "Quantitative evaluations across three web benchmarks demonstrate that ADM-based decisions increase mean task success by over 5 percent on local browsers and 7.2 percent under stealth browsers. On WebVoyager, success increases by approximately 10 percent, while Qwen3.5-9B supervised fine-tuning with ADM reaches 60.1 percent on OSWorld-Verified.",
+            "Second-order implications center on computational efficiency and scalability. A compact 4M-parameter ADM head matches the performance of a 4B decoder while consuming roughly 40 percent fewer system FLOPs during inference.",
+            "This framework breaks the dependency on costly outcome-only reinforcement learning by enabling preference-based training. Reusing the learned preferences improves actor performance by 5.7 percent via offline training and up to 8 percent in online reinforcement learning on Online-Mind2Web."
+          ]
+        },
+        {
+          "id": "arxiv:2612.12087v1",
+          "headline": "Limit order execution toxicity modeled via competing risks",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Chun Hin Cheung, Guanqiao Feng, Shravanth Srinivas",
+          "url": "https://arxiv.org/abs/2612.12087v1",
+          "motif": "engraved ledger books",
+          "brief": [
+            "Passive limit orders suffer from adverse selection when informed counterparties execute just prior to unfavorable price moves. Existing literature evaluates fill timing and toxicity independently, while dominant Transformer architectures impose prohibitive quadratic computational costs that preclude live order management usage.",
+            "A dynamic competing-risks survival framework jointly models fill timing and adverse selection as the limit order book updates. Testing four sequence encoders reveals that linear-time Mamba delivers the optimal operational profile by minimizing toxic execution costs while maintaining real-time inference speeds at small batch sizes."
+          ],
+          "expanded": [
+            "Passive limit order routing creates a structural exposure to adverse selection, where execution precisely precedes negative price trajectories. Prior quantitative models decouple fill timing from order toxicity, failing to capture their simultaneous evolution. Furthermore, complex sequence architectures scale poorly against real-time market data constraints.",
+            "The authors introduce a dynamic competing-risks survival framework that simultaneously estimates the hazard of order execution and the probability of adverse selection upon fill. The model continuously updates these risks as incoming limit order book messages alter market state, bypassing static evaluations.",
+            "Evaluating four distinct sequence encoders\u2014GRU, Transformer, GRU-Transformer, and Mamba\u2014the study finds all architectures significantly outperform uninformed baselines in fill-timing discrimination. However, toxicity detection efficacy is strictly horizon-dependent, yielding high predictive value at short markout horizons that degrades over longer intervals due to class scarcity.",
+            "Crucially, no single encoder dominates across both operational objectives of timing precision and toxicity classification. While Transformers achieve high representation capacity, their quadratic scaling remains unsuited for sub-millisecond execution loops required in modern electronic market making.",
+            "The linear-time Mamba encoder emerges as the superior operational candidate for live trading desks. It achieves the fastest inference latency at small batch sizes typical of order book management and yields the maximum reduction in toxic fill costs during passive-order backtesting, resolving a core deployment bottleneck."
+          ]
+        },
+        {
+          "id": "arxiv:2612.09638v1",
+          "headline": "Path integrals and neural surrogates accelerate options pricing",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Cl\u00e1udia Nunes, Pedro Teig\u00e3o",
+          "url": "https://arxiv.org/abs/2612.09638v1",
+          "motif": "engraved calculation tables",
+          "brief": [
+            "Option pricing under stochastic volatility remains computationally bottlenecked by high-dimensional numerical integration and slow calibration routines.",
+            "Combining Feynman path integrals with neural surrogates reduces the integration problem and cuts execution times by up to fifteenfold."
+          ],
+          "expanded": [
+            "Stochastic volatility models provide realistic representations of asset dynamics but impose severe computational costs during calibration and valuation tasks.",
+            "The authors formulate the pricing problem using a Hamiltonian framework and Feynman path integrals to analytically integrate over asset price paths.",
+            "This reduction leaves only the lower-dimensional stochastic volatility process to solve numerically, paired with neural network surrogates for instant inference.",
+            "Empirical benchmarks using S&P 500 index options demonstrate a 3.7- to 15-fold speedup and a 50 percent reduction in memory usage compared to Monte Carlo.",
+            "Different calibration objectives materially alter implied volatility surface fits, enabling desk-specific optimizations for risk managers and market makers."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
