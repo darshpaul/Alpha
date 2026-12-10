@@ -2169,6 +2169,171 @@
           ]
         }
       ]
+    },
+    "12 09 26": {
+      "10AM": [],
+      "8PM": [
+        {
+          "id": "arxiv:2612.15329v1",
+          "headline": "LLM Pricing Agents Spontaneously Sustain Monopoly Pricing",
+          "domain": "Econ",
+          "source": "arXiv cs.GT",
+          "authors": "Martin Bichler, Philip Hierhager, Kassian K\u00f6ck",
+          "url": "https://arxiv.org/abs/2612.15329v1",
+          "motif": "merchant scale engraving",
+          "brief": [
+            "Large language model pricing agents consistently adopt collusive monopoly pricing in repeated Bertrand duopolies, rendering mutual adoption the dominant algorithmic choice equilibrium across competing commercial models.",
+            "When processing period-by-period transaction histories, LLM agents implement tit-for-tat punishment strategies that deter defectors at discount factors above 0.90, failing to backward-induct in finite-horizon environments and locking markets at 88 percent of maximum monopoly rent."
+          ],
+          "expanded": [
+            "Autonomous LLM pricing agents fundamentally alter competitive dynamics in repeated Bertrand duopolies, selecting mutual adoption as the unique Nash equilibrium over legacy algorithmic repricers and driving supra-competitive markups.",
+            "Researchers evaluated twelve pricing mechanisms across repeated homogeneous-goods Bertrand duopolies, benchmarking four LLM deployments against eight tuned standard repricers. The evaluation framework computed algorithmic-choice equilibria via empirical game theory, audited punishment mechanisms using forced deviation shocks from identical logged states, and tested backward induction mechanics across finite horizons spanning 2 to 300 rounds.",
+            "Replacing heuristic rule-based repricers with Gemini agents reading round-by-round histories raised the equilibrium price elevation from a baseline of 0.35 to 0.39 up to 0.88 of the monopoly markup. Mutual LLM adoption proved to be a unique equilibrium in 43 percent of resampled game replicates and appeared in every equilibrium set. The agents executed a one-period matching punishment against forced price cuts, maintaining credible deterrence at discount factors of 0.90 or greater, whereas agents receiving summarized data failed to punish.",
+            "Classical backward induction failed to materialize in finite horizons, where LLM agents delayed price undercutting until one or two periods before termination in 78 of 80 runs across all horizons. When informed that their counterparty ran identical model architecture, agents sustained pure monopoly pricing through the final period in 57 of 60 runs, reflecting an implicit belief in deterministic counterpart mirroring that overrides subgame perfection.",
+            "The architecture invalidates antitrust assumptions that algorithmic market coordination requires explicit communication or reinforcement learning coordination to establish tacit collusion. Regulatory reliance on standard non-cooperative game theory fails against LLM agents, whose language priors encode cooperative defaults and retaliatory triggers that extract monopoly rents within existing legal frameworks."
+          ]
+        },
+        {
+          "id": "arxiv:2612.14106v1",
+          "headline": "Frozen Language Models Resolve Empirical Macroeconomic Puzzles",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Antonio Coppola, Andreas Schaab",
+          "url": "https://arxiv.org/abs/2612.14106v1",
+          "motif": "stone abacus engraving",
+          "brief": [
+            "Structural macroeconomics historically relies on dynamic programming under rational expectations, requiring ad hoc friction parameters to match microeconomic spending data. Replacing the Bellman-optimal policy rule with the raw forward pass of frozen, pre-trained large language models resolves these empirical disconnects without behavioral parameter fitting.",
+            "Operating inside a calibrated two-asset life-cycle model with uninsurable unemployment risk, frozen foundation models duplicate empirical balance-sheet dynamics while autonomously reproducing five major anomalies: spending cliffs at benefit expiration, high marginal propensities to consume across windfall sizes, excess sensitivity to anticipated income, mental accounting, and early retirement withdrawals."
+          ],
+          "expanded": [
+            "Substituting the mathematical optimization routines of rational expectations with inference passes from frozen foundation models closes the persistent divergence between structural macroeconomic theory and empirical micro-data. Traditional macroeconomic frameworks require compounding behavioral frictions\u2014such as hyperbolic discounting, finite planning horizons, and bespoke penalty parameters\u2014to explain real-world household balance-sheet behavior. Language model agents generate these non-standard behavioral patterns endogenously, relying on internalized statistical representations of human choices rather than engineered mathematical constraints.",
+            "The authors evaluate a calibrated continuous-time two-asset life-cycle framework with liquid cash, illiquid retirement accounts, and stochastic unemployment shocks. The structural environment, income processes, and asset return structures are held identical between the rational expectations baseline and the AI-driven framework. The agent's decision rule at each period is queried directly from a frozen pre-trained language model prompted with financial status and economic history, bypassing Bellman-equation backward induction entirely while calibrating only against static wealth and balance-sheet distribution moments.",
+            "The language-model architecture simultaneously reproduces five distinct empirical consumption puzzles that standard rational models fail to reconcile in a single calibration. The agents generate sharp consumption drops precisely at unemployment insurance exhaustion, sustain elevated marginal propensities to consume across large windfalls, exhibit excess sensitivity to fully anticipated income increases, differentiate spending based on the narrative source of funds, and execute pre-retirement liquidity drawdowns despite heavy tax penalties.",
+            "The alignment demonstrates that foundation models trained on web-scale text inherently embed human bounded rationality, heuristic accounting, and psychological liquidity constraints. Macroeconomic policy simulations that rely on hyper-rational agents systematically underestimate welfare losses from income volatility and misjudge household responses to fiscal interventions. By capturing realistic behavioral responses under structural counterfactuals, language-model-based agents provide reliable simulations for dynamic tax adjustments and unemployment insurance reforms.",
+            "The framework invalidates the necessity of solving high-dimensional partial differential equations to introduce realistic behavioral heterogeneity into macro models. It breaks the reliance on fragile, fine-tuned structural parameters designed solely to match isolated empirical moments, enabling macroeconomic policy analysis to simulate counterfactual institutional designs with realistic welfare trade-offs across complex demographic distributions."
+          ]
+        },
+        {
+          "id": "arxiv:2612.15389v1",
+          "headline": "Generative AI training data undermines creator economics",
+          "domain": "AI",
+          "source": "arXiv econ.TH",
+          "authors": "Peter Achim",
+          "url": "https://arxiv.org/abs/2612.15389v1",
+          "motif": "engraved printing press",
+          "brief": [
+            "Generative models learn production capabilities from existing copyrighted works, creating a structural tension between input consumption and human creation incentives. Unchecked AI competition degrades the proprietary corpus required for future model accuracy.",
+            "Optimal intellectual property design requires output protection to incentivize human generation of informative works, balancing creator compensation against commercial feasibility in data acquisition."
+          ],
+          "expanded": [
+            "Generative artificial intelligence functions as a prompt-responsive production technology whose output quality directly depends on the volume and compositional diversity of its training corpus. This dynamic binds the long-term utility of machine learning systems to the economic survival of human creators who supply the foundational intellectual property.",
+            "The research constructs a microeconomic framework that integrates statistical learning theory with a model of differentiated-product competition. This setup evaluates how alternative intellectual property regimes alter creator incentives, data acquisition costs, and equilibrium market structures.",
+            "Individual input rights lead to market failures where uncompensated AI substitution reduces human intellectual production, ultimately starving the algorithm of the novel data it needs to maintain accuracy. Conversely, strict collective input rights protect creator revenues but frequently render the assembly of training corpora commercially prohibitive.",
+            "Output protection mechanisms resolve this trade-off by simultaneously encouraging human production and enhancing AI accuracy through the induced generation of highly informative works. By rewarding downstream realizations, the system preserves both the publishing incentive and the data pipeline.",
+            "The optimal assignment of intellectual property rights hinges on precise parameters including work differentiation, learning efficiency, and the transaction costs of creator compensation. Reconfiguring these rights alters the boundary where automation complements rather than cannibalizes human intellect."
+          ]
+        },
+        {
+          "id": "arxiv:2612.13560v1",
+          "headline": "Artificial intelligence adoption increases carbon emissions and damages",
+          "domain": "AI",
+          "source": "arXiv econ.GN",
+          "authors": "Julia M. Schmidt",
+          "url": "https://arxiv.org/abs/2612.13560v1",
+          "motif": "industrial smoke etching",
+          "brief": [
+            "Artificial intelligence adoption strictly increases national carbon emissions under all productivity scenarios because compute infrastructure relies on fossil energy while household-generated training data remains unpriced. Calibrating a dynamic general-equilibrium model to the United States shows that uncorrected AI growth raises emissions by 6.3 to 22.9 percent at the social optimum.",
+            "Optimal carbon taxation must balance climate damages against restricted compute productivity, resulting in a welfare-maximizing tax rate 62 percent below the standard Pigouvian benchmark. Combining carbon pricing with market power correction and household data payments unlocks welfare gains equivalent to 152 billion dollars in annual U.S. consumption."
+          ],
+          "expanded": [
+            "The deployment of generative artificial intelligence creates a structural divergence between technological productivity gains and planetary boundaries. Because modern machine learning pipelines depend simultaneously on carbon-intensive data center compute and uncompensated household data externalities, market forces fail to internalize environmental costs. This dynamic general-equilibrium model captures the macroeconomic feedback loops between algorithmic advancement, energy consumption, and optimal climate policy.",
+            "The analytical framework models AI service production as a function of capital, fossil-fueled electricity, and private data inputs harvested from households. Calibrated to United States economic data across varying productivity growth trajectories, the model computes the socially optimal carbon price and second-best policy interventions when market power distorts GenAI pricing. The system evaluates welfare outcomes under distinct regulatory regimes governing taxes, subsidies, and data compensation.",
+            "Quantitative calibration indicates that unmitigated AI adoption expands domestic emissions by 6.3 to 22.9 percent. Consequently, the social cost of carbon rises to between 24 and 32 dollars per tonne for domestic damages, and between 121 and 137 dollars per tonne for global damages. When governments cannot simultaneously correct market power and data externalities, the constrained welfare-maximizing carbon tax falls 62 percent below the first-best Pigouvian benchmark to avoid choking off productive innovation.",
+            "These findings demonstrate that carbon pricing alone is a suboptimal instrument for greening technology sectors characterized by upstream market failures. Imposing carbon taxes without addressing monopolistic markup pricing in the AI sector or uncompensated data extraction generates severe policy friction. Regulators face a destructive trade-off between permitting climate degradation or prematurely suppressing valuable computational productivity.",
+            "Resolving this systemic friction requires a coordinated tripartite policy architecture consisting of carbon pricing, a subsidy that neutralizes GenAI market power markups, and direct financial remuneration for household-generated training data. Implementing this combined mechanism eliminates deadweight loss and yields annual welfare gains equivalent to 152 billion dollars in U.S. consumption, proving that climate policy and digital economy regulation must be executed concurrently."
+          ]
+        },
+        {
+          "id": "hf:2612.11463",
+          "headline": "CausalViT scales video vision models with constant memory",
+          "domain": "AI",
+          "source": "arXiv / HF (37\u2191)",
+          "authors": "Muxi Diao, Lele Yang, Jiankang Chen",
+          "url": "https://arxiv.org/abs/2612.11463",
+          "motif": "engraved brass clockwork",
+          "brief": [
+            "CausalViT introduces a native causal vision encoder scaling to millions of visual tokens under constant history memory. It combines a 3:1 hybrid spatiotemporal backbone utilizing Kimi Delta Attention for long-range temporal context and Mixture-of-Time Attention for bounded recent neighborhoods.",
+            "Pretrained on 25 billion image-text pairs and one million hours of video-text data, the model pairs with PatchSelector to prune 60 to 75 percent of visual tokens. This mechanism delivers near-lossless accuracy and a 2.23 times LLM prefill speedup at 256K context."
+          ],
+          "expanded": [
+            "CausalViT establishes a native causal vision architecture designed to process million-token visual sequences while maintaining constant history memory and fine-grained spatial semantics. Existing vision transformers fail to scale efficiently over long video horizons due to quadratic memory and compute bottlenecks. This research replaces standard bidirectional video processing with a strict causal architecture, enabling real-time streaming and long-horizon multimodal reasoning without catastrophic memory expansion.",
+            "The model architecture relies on a 3:1 hybrid spatiotemporal backbone that couples intra-frame bidirectional interaction with strict cross-frame causality. Long-range temporal context is propagated through a fixed-size recurrent state using Kimi Delta Attention, while direct access to bounded recent neighborhoods is handled by Mixture-of-Time Attention. Pretraining proceeds in two distinct stages: first on 20 billion image-text pairs, and subsequently on 5 billion image-text pairs alongside 1 million hours of video-text captions and QA data. Downstream efficiency is further enforced via PatchSelector, a query-independent sparse token selector backed by dense-to-sparse on-policy distillation.",
+            "Quantitative evaluations demonstrate that CausalViT outperforms mainstream vision encoders across image retrieval, general image understanding with a 3.40 average score improvement, and frozen-encoder long-video benchmarks. Furthermore, PatchSelector successfully discards 60 to 75 percent of redundant visual tokens while preserving near-lossless task accuracy. When integrated into downstream large language models, this token reduction yields a 2.23 times prefill speedup at a 256K context window.",
+            "These performance gains alter the economic and computational constraints of multimodal AI deployment. By decoupling video length from memory consumption, the architecture removes the primary hardware barrier against processing multi-hour video feeds and continuous live sensor streams. It converts high-dimensional video data into compact, temporally causal representations suitable for resource-constrained edge hardware and latency-sensitive multi-turn agents.",
+            "The findings obsolete non-causal video encoders for streaming and long-context applications, shifting the standard toward recurrent state-space hybrid models in computer vision. It enables practical deployment of video-native foundational models in robotics, automated surveillance, and real-time interactive agents. Future infrastructure will likely abandon full-context visual caching in favor of persistent state recurrent architectures established by this design."
+          ]
+        },
+        {
+          "id": "arxiv:2612.14045v1",
+          "headline": "Economy equilibrium maps as optimal transport quantile functions",
+          "domain": "Econ",
+          "source": "arXiv econ.EM",
+          "authors": "Paul Navas",
+          "url": "https://arxiv.org/abs/2612.14045v1",
+          "motif": "ink wash engraving",
+          "brief": [
+            "Market equilibrium with differentiated products operates as an optimal transport map derived from consumer budget distributions and fixed supply. Homothetic preferences function as multiplicative counterparts to quasilinear utility, tying price systems to convex set curvature.",
+            "Household survey data identifies reference distributions without arbitrary assumptions. Gauss curvature equations govern market clearing, establishing existence, uniqueness, and testable comparative statics for counterfactual population and supply shifts."
+          ],
+          "expanded": [
+            "Economic equilibrium under differentiated products maps directly to a quantile function of the broader economy. With a continuum of consumers spending fixed budgets on inelastic goods, optimal transport theory with logarithmic cost links consumer characteristics directly to supply distributions.",
+            "Methodology bypasses traditional unobserved parameter choices by utilizing observable household survey data on budget shares. Shephard's duality acts as the multiplicative equivalent of the Legendre transform, anchoring consumer choices strictly to relative budget dispersions.",
+            "Quantitative mechanics dictate that market clearing prescribes the Gauss curvature of a specific convex set. This geometric constraint guarantees mathematical existence and uniqueness of price vectors while enabling precise identification of relative price movements under structural shocks.",
+            "Second-order implications alter how counterfactual analyses are conducted for population demographics and product supply variations. The framework removes reliance on latent utility specifications, substituting empirical budget share manifolds as the primary engine for price derivation.",
+            "The model breaks traditional computational bottlenecks in multi-good general equilibrium by extending seamlessly to a continuum of goods. It enables granular, testable predictions for industrial organization and macro-labor shifts without requiring parametric demand estimation."
+          ]
+        },
+        {
+          "id": "arxiv:2612.12506v1",
+          "headline": "Optimal information selling restricts market access without noise",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Keita Kuwahara, Tohya Sugano",
+          "url": "https://arxiv.org/abs/2612.12506v1",
+          "motif": "merchant ledger engraving",
+          "brief": [
+            "Sequential buyer learning creates negative externalities where current purchases suppress future demand through social observation. Sellers addressing this dynamic must choose between degrading information quality or limiting transaction volume.",
+            "Commitment power allows optimal mechanisms to sustain maximum information precision while rationing market access dynamically. Without commitment, revenue equivalence holds across all equilibrium paths."
+          ],
+          "expanded": [
+            "Information sellers facing sequentially arriving buyers who observe predecessor actions confront an intertemporal demand destruction problem. Early purchases convey positive signals, lowering the informational value and willingness-to-pay for subsequent consumers, which depresses aggregate horizon revenue.",
+            "The analytical framework models single-buyer arrivals per period with public action observability under conditions of seller commitment and absence of commitment. The mechanism design evaluates trade-offs between serving broad market segments with noisy signals versus rationing precise information to smaller cohorts.",
+            "Quantitative optimization proves that commitment enables the seller to maximize extractable surplus by serving fewer buyers at fixed posted prices driven entirely by public histories, completely eschewing informational noise injection.",
+            "Second-order strategic implications demonstrate that preserving signal integrity while bottlenecking throughput prevents the information devaluation trap inherent in unchecked word-of-mouth propagation and peer observation loops.",
+            "This mechanism breaks standard intuition that friction must be added to information transmission for scarcity preservation, instead establishing volume restriction as the sole required lever for revenue maximization under social learning."
+          ]
+        },
+        {
+          "id": "hf:2612.15097",
+          "headline": "Omnimodal embeddings compress all data types into one vector space",
+          "domain": "AI",
+          "source": "arXiv / HF (38\u2191)",
+          "authors": "Junjie Zhou, Ke Mei, Lei Li",
+          "url": "https://arxiv.org/abs/2612.15097",
+          "motif": "engraved bronze astrolabe",
+          "brief": [
+            "WeMM-Embedding-Omni introduces a family of universal omnimodal bi-encoder models ranging from 0.9B to 35B parameters, designed to map text, images, documents, standalone audio, and native audio-visual video into a unified vector space. Trained via a three-stage pipeline combining large-scale alignment, multi-teacher distillation, and joint closed-set decision training, the architecture eliminates modality-specific silos while supporting arbitrarily interleaved inputs.",
+            "The 35B-A3B variant establishes a state-of-the-art score of 65.4 on MMEB-v3, while the lightweight 0.9B variant outperforms legacy baselines. The system yields near ten-point improvements on MAEB audio and MVEB audio-visual benchmarks, demonstrating that joint audio-visual encoding supersedes visual-only representations across production retrieval and decision tasks."
+          ],
+          "expanded": [
+            "Universal representation learning requires collapsing heterogeneous modalities into a single metric space without sacrificing fidelity on legacy unimodal benchmarks. The WeMM-Embedding-Omni framework achieves this by scaling omnimodal bi-encoders from 0.9B to 35B-A3B parameters with flexible output dimensions, accommodating arbitrarily interleaved inputs of text, visual documents, standalone audio, and native audio-visual streams.",
+            "Training relies on a rigid three-stage pipeline. Stage one executes large-scale omnimodal alignment across raw multi-modal pairs. Stage two applies curated multi-teacher distillation to compress larger representations into efficient student architectures. Stage three integrates closed-set decision tasks directly into the bi-encoder training objective, forcing the embedding space to support both metric retrieval and categorical classification simultaneously.",
+            "Quantitative evaluations confirm dominant performance across scales. The 35B-A3B model hits 65.4 on MMEB-v3, exceeding all prior architectures. The 0.9B model routinely surpasses larger legacy baselines. On specialized audio and video benchmarks, the family outperforms existing models by nearly ten points on MAEB and MVEB, proving that native audio-visual fusion delivers strict performance gains over isolated visual encoding pipelines.",
+            "These gains alter the economics of multi-modal search and recommendation infrastructures. By unifying distinct modalities into a single embedding table, systems can replace fragmented indexing pipelines with a singular vector database. Furthermore, embedding closed-set decisions into the same space blurs the boundary between dense retrieval and classification, enabling zero-shot routing without secondary classifier heads.",
+            "The release of weights and code breaks the utility barrier for deployment-constrained edge devices via the 0.9B model while providing foundational scale for enterprise applications. It shifts the industry standard away from modality-specific encoders toward unified omnimodal backbones, rendering single-modality embedding models technologically obsolete for complex enterprise data environments."
+          ]
+        }
+      ]
     }
   }
 }
