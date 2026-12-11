@@ -2499,6 +2499,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 11 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.13730",
+          "headline": "Heterogeneous Architecture Fine Tunes Trillion Parameter Models Locally",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Peilin Li, Xingxing Hao, Hongtao Chen",
+          "url": "https://arxiv.org/abs/2612.13730",
+          "motif": "blacksmith bellows woodcut",
+          "brief": [
+            "Fine-tuning sparse Mixture-of-Experts (MoE) architectures at the trillion-parameter scale has historically collapsed under severe PCIe bandwidth saturation and memory fragmentation during conventional GPU-to-CPU offloading. KTransformers-FineTune (KT-FT) transitions the system paradigm from passive memory offloading to bidirectional heterogeneous co-compute, transforming the host CPU into an active, parallel processing unit for sparse expert layers while reserving accelerator hardware for dense core execution.",
+            "The architecture integrates a layout-aware memory engine that eliminates activation repacking latency alongside skew-tolerant scheduling to suppress token-routing imbalances across host execution threads. Remaining GPU VRAM is harvested for parameter-efficient LoRA expert modules, yielding a 4.0x to 16.1x throughput improvement over standard offloading frameworks and sustaining context windows up to 128K tokens without out-of-memory faults."
+          ],
+          "expanded": [
+            "Enterprise fine-tuning of frontier Mixture-of-Experts models has reached an economic barrier where post-pretraining adaptation demands either multi-node accelerator clusters or suffers extreme throughput degradation under typical unified-memory offload strategies. KTransformers-FineTune resolves this compute-memory mismatch by replacing passive data transfers with continuous GPU-CPU co-computation, allowing sparse parameters to execute directly within system RAM while minimizing PCIe link dependency.",
+            "The underlying system implements three coordinated runtime mechanisms: a layout-aware memory engine, a skew-tolerant execution scheduler, and dynamic LoRA expert placement. The memory engine restructures tensor formats in system RAM to correspond directly with host instruction sets, stripping away runtime repacking cycles. Simultaneously, the skew-tolerant scheduler dynamically smooths token distribution across compute resources to prevent pipeline stalls during routing imbalances, while unallocated GPU memory is reserved for localized low-rank adaptation tensors to accelerate convergence.",
+            "Benchmark evaluations reveal that the co-compute paradigm achieves between 4.0x and 16.1x higher fine-tuning throughput compared to existing offload pipelines across equivalent parameter regimes. The architecture reliably scales context lengths to 128K tokens without memory exhaustion and demonstrates that the 671-billion-parameter DeepSeek model can be fine-tuned in native BF16 precision at a 2,048-token context length using a single 10 GB VRAM GPU combined with standard host CPU resources.",
+            "At an infrastructure level, this architecture materially compresses the capital requirements for domain-specific fine-tuning by decoupling sparse model execution from proprietary accelerator clusters. Organizations operating under strict data governance constraints can complete full-precision adaptations on commodity server chassis, bypassing third-party cloud interfaces and long-lead accelerator procurement cycles entirely.",
+            "The deployment of active host-memory co-compute renders high-bandwidth NVLink backplanes non-essential for sparse parameter adaptation, undermining the assumption that massive model customization requires dense GPU clustering. By transforming commodity host memory into high-throughput execution space, the platform standardizes on-premises adaptation of frontier open-weight models on workstation-grade hardware budgets."
+          ]
+        },
+        {
+          "id": "arxiv:2612.15979v1",
+          "headline": "Exact Simulation of General SABR Model Solved",
+          "domain": "Finance",
+          "source": "arXiv q-fin.RM",
+          "authors": "Haodong Gao, Siyi Wang",
+          "url": "https://arxiv.org/abs/2612.15979v1",
+          "motif": "engraved differential equation",
+          "brief": [
+            "Researchers have solved a twenty year open problem in quantitative finance by developing an exact Monte Carlo simulation method for the general SABR stochastic volatility model across all parameter configurations.",
+            "By deriving a closed form Fourier Laplace transform of the conditional distribution via second order ordinary differential equations, the algorithm eliminates discretization bias under arbitrary elasticity and correlation coefficients."
+          ],
+          "expanded": [
+            "The stochastic alpha beta rho model underpins interest rate and foreign exchange derivatives pricing, yet exact simulation has remained intractable since its introduction in 2002 due to non linear drift and diffusion terms. Prior approximations worked only for restricted parameter subspaces, introducing systematic pricing errors in stress testing.",
+            "The authors construct a rigorous sampling framework handling both absorbing and reflecting boundary conditions at zero. The methodology involves formulating a Fourier Laplace transform of the conditional distribution function and solving the governing second order linear ordinary differential equation explicitly.",
+            "Error analysis quantifies previously ignored truncation and numerical inversion residuals, proving they are strictly bounded and reducible below machine precision. Empirical tests demonstrate superior convergence profiles against legacy proxy schemes in regimes where exact draws were previously impossible.",
+            "Eliminating simulation bias in the general parameter space removes a hidden source of risk mismeasurement in exotic derivatives books, particularly during high volatility regimes where boundary behavior dictates tail risk profiles.",
+            "This algorithmic advance enables exact valuation of path dependent structures under skew heavy dynamics, rendering approximate perturbation expansions obsolete for production risk systems."
+          ]
+        },
+        {
+          "id": "hf:2612.17346",
+          "headline": "Language model programs control diffusion via pixel code",
+          "domain": "AI",
+          "source": "arXiv / HF (23\u2191)",
+          "authors": "Hongyang Du, Yunfei Xie, Cheng Wan",
+          "url": "https://arxiv.org/abs/2612.17346",
+          "motif": "engraved printing press",
+          "brief": [
+            "Diffusion models struggle with precise spatial layouts, text glyphs, and exact counts due to entangled latent spaces. Code as Pixels intercepts the generation process at an intermediate step, decodes clean latent estimates for an external coding agent to inspect and edit explicitly in pixel space, and re-encodes the result for final denoising.",
+            "This training-free framework achieves state-of-the-art performance across six open-source benchmarks using single-round generation. Across three refinement rounds, it enables frozen text-to-image models to execute drift-free multi-turn edits, outperforming dedicated proprietary architectures through targeted test-time compute scaling."
+          ],
+          "expanded": [
+            "Traditional computer graphics divorces scene layout from rendering, whereas modern generative paradigms rely on continuous latent diffusion and flow-matching. These continuous representations obscure exact coordinate spaces, numerical counts, and typographic glyphs. Existing latent-space interventions such as attention manipulation and velocity editing fail to resolve entanglement issues. Code as Pixels abandons latent manipulation in favor of explicit pixel-space programmatic intervention.",
+            "The framework operates as a training-free wrapper around frozen base diffusion models. During the intermediate stages of generation, the system decodes a one-step clean latent estimate into discrete pixels. A specialized coding agent executes programmatic transformations directly on this pixel array, modifying layout, text, or structure deterministically before the region is re-encoded back into the diffusion trajectory.",
+            "In single-round text-to-image evaluations, Code as Pixels establishes a new open-source state of the art on six out of seven benchmarks, exceeding baseline architectures like Qwen-Image. When deployed iteratively across three refinement rounds, frozen base models execute single-turn and drift-free multi-turn edits without additional fine-tuning, surpassing systems such as GPT-Image-2. Scaling test-time compute further elevates frozen models like MiniMax-H3-Image past proprietary competitors.",
+            "These results demonstrate that brittle latent spaces can be bypassed by leveraging hybrid pipelines that alternate between probabilistic generation and deterministic symbolic execution. By utilizing code agents as intermediate editors, the system bridges the gap between semantic prompt comprehension and pixel-level exactness without incurring the heavy training costs associated with reward-tuned diffusion architectures.",
+            "This approach breaks the reliance on massive reinforcement learning from human feedback to fix spatial and typographic artifacts in diffusion outputs. It enables existing, frozen generative models to inherit the precision of programming languages, shifting the scaling bottleneck from parameter counts to test-time programmatic compute cycles."
+          ]
+        },
+        {
+          "id": "hf:2612.15230",
+          "headline": "SearchEvo framework optimizes open web agent harnesses",
+          "domain": "AI",
+          "source": "arXiv / HF (21\u2191)",
+          "authors": "Xikai Liu, Chunyang Li, Yingxin Li",
+          "url": "https://arxiv.org/abs/2612.15230",
+          "motif": "engraved brass astrolabe",
+          "brief": [
+            "Open-web search agents fail due to unverified retrieval, tangled execution layers, and unpredictable long-trajectory edits. SearchEvo addresses this by separating evaluation from execution and enforcing bottom-up, ledger-guided single-layer edits on frozen model backbones.",
+            "Using frozen DeepSeek and Qwen backbones, SearchEvo improves DRACO scores by 10.1 points, reduces tool calls by 6.9x, and cuts end-to-end costs by 57%. Furthermore, harnesses evolved solely on practice tasks transfer zero-shot with gains up to 15.9 points on unseen benchmarks."
+          ],
+          "expanded": [
+            "Open-web search agent capabilities are fundamentally constrained by rigid harnesses rather than model weights alone. Existing optimization techniques suffer from silent retrieval failures, noisy judge scores, coupled execution layers, and unpredictable trajectory edits that invalidate iterative self-improvement.",
+            "The authors introduce SearchEvo, which isolates three locked evaluation layers consisting of a sandbox, a zero-cache gateway, and a judge, from four causally ordered evolvable execution layers covering retrieval tools, evidence memory, loop control, and research planning. The system restricts its evolution loop to practice tasks, executing bottom-up diagnosis from judge-independent signals, applying ledger-guided single-layer edits, and filtering candidates through a strict three-state acceptance gate.",
+            "Evaluated across DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones, SearchEvo outperforms six external harnesses across all scales. DeepSeek-V4.1-Flash-1017 achieves 82.4 on ResearchRubrics and 88.3 percent accuracy on BrowseComp under uncapped evolution, while reducing tool calls by up to a factor of 6.9 and lowering end-to-end execution costs by up to 57 percent.",
+            "These performance gains generalize outside the training distribution. Harnesses evolved strictly on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot performance improvements of up to 15.9 points without modifying the underlying model weights.",
+            "This methodology breaks the dependency on continuous weight retraining for agent capability gains, proving that structural harness optimization delivers superior efficiency and generalizability. It enables deployment-ready search agents that operate reliably with lower compute overhead and higher task accuracy across varied open-world domains."
+          ]
+        },
+        {
+          "id": "arxiv:2612.10349v1",
+          "headline": "Event contract position limits enable cheap outcome manipulation",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Maksym Nechepurenko",
+          "url": "https://arxiv.org/abs/2612.10349v1",
+          "motif": "engraving of broken scales",
+          "brief": [
+            "Trader incentives to manipulate binary event contracts scale directly with position size, requiring strict exchange controls. Comparing stake limits to contract-count limits reveals that dollar-at-risk rules permit vastly different leverage depending on how worst-case profits are calibrated.",
+            "Empirical analysis of execution data shows that low acquisition costs allow traders to build massive face-value exposures for negligible capital outlay. Across multiple sampled markets, published accountability thresholds are routinely violated or bypassed due to fundamental gaps in exchange rule interpretations."
+          ],
+          "expanded": [
+            "The expected settlement gain for a trader attempting to influence a binary event contract is strictly bounded by their aggregate position size. While exchanges implement safeguards via position limits and accountability levels, the mathematical equivalence between contract-count limits and dollar-at-risk stakes breaks down under empirical scrutiny.",
+            "The author analyzes public execution logs, open interest records, and order book data across distinct event contract samples. This includes a presidential speech word market and two separate samples comprising 520 and 174 earnings-call word contracts respectively, evaluating acquisition costs against published exchange rules.",
+            "Quantitative findings demonstrate severe discrepancies between nominal capital requirements and actual payout exposures. In one presidential speech market, a single word contract carried over USD 86,000 in closing face amount on the YES side, while total YES purchases cost approximately USD 952. Furthermore, across the 520 earnings-call contracts, reported purchase costs ruled out standard USD 25,000 per-strike accountability levels.",
+            "These structural loopholes indicate that current exchange enforcement mechanisms fail to neutralize the financial incentive for participants to actively influence underlying event outcomes. Because account ownership and the direct causal impact of a speaker's actions on settlement probabilities remain unobserved, systemic manipulation risks persist undetected.",
+            "This vulnerability breaks standard assumptions of market integrity in prediction venues and enables low-cost manipulation of binary outcomes. It mandates an immediate overhaul of exchange risk parameters, requiring regulators to abandon contract-count limits in favor of strict, unhedged capital-at-risk restrictions tied directly to worst-case payout potential."
+          ]
+        },
+        {
+          "id": "arxiv:2612.17089v1",
+          "headline": "Insurance markets price artificial intelligence operational risks",
+          "domain": "AI",
+          "source": "arXiv q-fin.MF",
+          "authors": "Ofelia Bonesini, Alessandro Doldi, Beatrice Ongarato",
+          "url": "https://arxiv.org/abs/2612.17089v1",
+          "motif": "actuary ledger engraving",
+          "brief": [
+            "Commercial deployment of artificial intelligence requires formalized mechanisms for risk transfer and loss mitigation. This study models the interaction between risk-averse insurers and AI-dependent agents using convex risk measures within a Stackelberg game theoretic framework.",
+            "Equilibrium conditions prove the viability of specialized coverage structures. Optimal insurance contracts balance moral hazard against catastrophic model failure, quantifying the exact threshold where operational safeguards substitute for external financial indemnity."
+          ],
+          "expanded": [
+            "Artificial intelligence integration into high-stakes operational environments generates systemic vulnerabilities that traditional commercial policies fail to price adequately. As autonomous agents assume critical decision-making authority, the probability distribution of potential losses fat-tails significantly, demanding a rigorous mathematical foundation for risk transfer and premium calculation.",
+            "The authors formulate a Stackelberg game where the insurer acts as the leader setting policy terms and the insured agent acts as the follower optimizing operational safety investments. Both actors evaluate exposure using convex risk measures, capturing the non-linear penalty of extreme outcomes and ensuring that capital reserve requirements scale appropriately with model complexity.",
+            "Analytical solutions for the explicit model yield closed-form expressions for optimal insurance coverage limits, premium schedules, and internal risk mitigation efforts. Numerical simulations demonstrate that as AI system opacity increases, optimal deductibles rise sharply while the scope of indemnification contracts contracts to prevent catastrophic moral hazard.",
+            "Second-order implications reveal that uniform regulatory mandates or poorly structured liability laws can destabilize the insurance market for advanced technologies. If policy terms fail to account for the correlated tail risks inherent in shared foundation models, insurers face systemic insolvency pressures identical to those seen in pre-2008 credit default swaps.",
+            "This framework breaks naive assumptions that liability can be outsourced entirely to third-party underwriters without internal operational controls. It enables actuaries and risk officers to design mathematically sound insurance products that compel firms to maintain rigorous oversight of autonomous systems while protecting corporate balance sheets from tail-risk wipeout."
+          ]
+        },
+        {
+          "id": "hf:2612.17335",
+          "headline": "Memory retrieval eliminates redundancy in streaming gaussian splatting",
+          "domain": "AI",
+          "source": "arXiv / HF (24\u2191)",
+          "authors": "Honggyu An, Mungyeom Kim, Minkyeong Jeon",
+          "url": "https://arxiv.org/abs/2612.17335",
+          "motif": "chiaroscuro library interior",
+          "brief": [
+            "Feed-forward 3D Gaussian splatting systems traditionally generate redundant primitives in overlapping spatial regions, triggering heavy storage bloat, accumulating chunk misalignment, and corrupting cross-chunk rendering integrity. ReMemSplat bypasses these failure modes by deploying dual spatial and token memory architectures that restrict new Gaussian generation strictly to unobserved or poorly reconstructed areas.",
+            "The framework leverages a dual-memory retrieval mechanism paired with a streaming token refiner to update historical representations without full-scene recomputation. Quantitative evaluations across five datasets demonstrate superior rendering fidelity compared to offline and streaming baselines while scaling seamlessly to sequence lengths that cause traditional offline pipelines to exhaust memory limits."
+          ],
+          "expanded": [
+            "Real-time 3D reconstruction from continuous image streams requires updating spatial models without incurring catastrophic memory overhead or quality degradation over time. Standard feed-forward pipelines independently predict pixel-aligned Gaussians for every incoming chunk, causing geometric redundancy in shared vantage points, inter-chunk drift, and destructive interference that compromises global scene consistency.",
+            "ReMemSplat addresses this bottleneck by coupling query-based feed-forward 3D Gaussian splatting with two dedicated memory banks: a 3D Gaussian spatial memory and a historical token memory. Instead of re-predicting already mapped surfaces, the system renders previously generated Gaussians directly into current views, restricting new query initialization exclusively to newly uncovered geometry or high-error regions.",
+            "When unobserved zones require reconstruction, the decoder retrieves relevant historical tokens from the token memory retrieval module. Concurrently, a streaming token refiner intercepts existing tokens impacted by the current observation chunk and updates them with incoming visual data, ensuring localized modifications do not degrade the fidelity of previously processed spatial segments.",
+            "Across rigorous benchmark tests spanning five distinct datasets, ReMemSplat outperforms existing offline and streaming alternatives in both structural accuracy and rendering speed. Crucially, the memory-retrieval mechanism bounds memory growth relative to scene complexity rather than sequence length, enabling stable execution on extended trajectories where conventional offline optimization methods systematically run out of memory.",
+            "This architecture removes the fundamental trade-off between sequence duration and memory exhaustion in dense visual reconstruction, opening viable pathways for continual, long-horizon scene updates in robotics, autonomous navigation, and persistent augmented reality environments without requiring global batch re-optimization."
+          ]
+        },
+        {
+          "id": "hf:2612.16984",
+          "headline": "Coding agents fail to build efficient search engines",
+          "domain": "AI",
+          "source": "arXiv / HF (24\u2191)",
+          "authors": "Jianlyu Chen, Bingyu Yan, Haoran Jin",
+          "url": "https://arxiv.org/abs/2612.16984",
+          "motif": "engraved printing press",
+          "brief": [
+            "Autonomous coding agents cannot currently engineer production-grade search engines without severe performance degradations. Researchers introduced Search-Engine Bench, evaluating proprietary and open-weight models across forty-seven distinct development tasks spanning the modern information retrieval stack.",
+            "While agents successfully generated executable code in most trials, they systematically failed to optimize for latency, handle resource constraints, or generalize to unseen queries. The primary bottleneck lies in ineffective utilization of validation feedback and an inability to balance retrieval accuracy against computational overhead."
+          ],
+          "expanded": [
+            "Autonomous coding agents exhibit critical performance bottlenecks when tasked with the end-to-end engineering of complex software systems like search engines. Despite possessing strong baseline code generation capabilities, current LLM-driven agents lack the systematic reasoning required to architect, tune, and optimize multi-component systems under strict operational constraints.",
+            "To measure these deficiencies, researchers developed Search-Engine Bench, comprising forty-seven realistic tasks covering the entire search stack. The benchmark isolates interactive development on public validation data from rigorous evaluation on private held-out queries, testing agents on pipeline construction, backbone model training, and retrieval-augmented generation integration.",
+            "Experimental evaluations across representative proprietary and open-weight models paired with standard coding harnesses revealed stark quantitative limitations. Although agents consistently outputted executable solutions during runs, they demonstrated profound failure modes in adapting to task-specific requirements, optimizing latency-accuracy trade-offs, and effectively processing validation feedback.",
+            "These failures indicate that current agentic workflows rely on surface-level pattern matching rather than deep structural understanding of algorithmic efficiency. Agents consistently generated bloated, unoptimized retrieval loops that violated resource budgets, exposing a fundamental inability to reason about computational complexity in distributed systems.",
+            "The benchmark establishes that autonomous software engineering remains bounded by agent self-correction and optimization ceilings. Until agents can reliably interpret empirical validation data to refine systemic architecture, human oversight remains mandatory for deploying high-throughput, low-latency infrastructure."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
