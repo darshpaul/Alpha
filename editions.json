@@ -2503,163 +2503,163 @@
     "12 11 26": {
       "10AM": [
         {
-          "id": "hf:2612.13730",
-          "headline": "Heterogeneous Architecture Fine Tunes Trillion Parameter Models Locally",
-          "domain": "AI",
-          "source": "arXiv / HF (9\u2191)",
-          "authors": "Peilin Li, Xingxing Hao, Hongtao Chen",
-          "url": "https://arxiv.org/abs/2612.13730",
-          "motif": "blacksmith bellows woodcut",
-          "brief": [
-            "Fine-tuning sparse Mixture-of-Experts (MoE) architectures at the trillion-parameter scale has historically collapsed under severe PCIe bandwidth saturation and memory fragmentation during conventional GPU-to-CPU offloading. KTransformers-FineTune (KT-FT) transitions the system paradigm from passive memory offloading to bidirectional heterogeneous co-compute, transforming the host CPU into an active, parallel processing unit for sparse expert layers while reserving accelerator hardware for dense core execution.",
-            "The architecture integrates a layout-aware memory engine that eliminates activation repacking latency alongside skew-tolerant scheduling to suppress token-routing imbalances across host execution threads. Remaining GPU VRAM is harvested for parameter-efficient LoRA expert modules, yielding a 4.0x to 16.1x throughput improvement over standard offloading frameworks and sustaining context windows up to 128K tokens without out-of-memory faults."
-          ],
-          "expanded": [
-            "Enterprise fine-tuning of frontier Mixture-of-Experts models has reached an economic barrier where post-pretraining adaptation demands either multi-node accelerator clusters or suffers extreme throughput degradation under typical unified-memory offload strategies. KTransformers-FineTune resolves this compute-memory mismatch by replacing passive data transfers with continuous GPU-CPU co-computation, allowing sparse parameters to execute directly within system RAM while minimizing PCIe link dependency.",
-            "The underlying system implements three coordinated runtime mechanisms: a layout-aware memory engine, a skew-tolerant execution scheduler, and dynamic LoRA expert placement. The memory engine restructures tensor formats in system RAM to correspond directly with host instruction sets, stripping away runtime repacking cycles. Simultaneously, the skew-tolerant scheduler dynamically smooths token distribution across compute resources to prevent pipeline stalls during routing imbalances, while unallocated GPU memory is reserved for localized low-rank adaptation tensors to accelerate convergence.",
-            "Benchmark evaluations reveal that the co-compute paradigm achieves between 4.0x and 16.1x higher fine-tuning throughput compared to existing offload pipelines across equivalent parameter regimes. The architecture reliably scales context lengths to 128K tokens without memory exhaustion and demonstrates that the 671-billion-parameter DeepSeek model can be fine-tuned in native BF16 precision at a 2,048-token context length using a single 10 GB VRAM GPU combined with standard host CPU resources.",
-            "At an infrastructure level, this architecture materially compresses the capital requirements for domain-specific fine-tuning by decoupling sparse model execution from proprietary accelerator clusters. Organizations operating under strict data governance constraints can complete full-precision adaptations on commodity server chassis, bypassing third-party cloud interfaces and long-lead accelerator procurement cycles entirely.",
-            "The deployment of active host-memory co-compute renders high-bandwidth NVLink backplanes non-essential for sparse parameter adaptation, undermining the assumption that massive model customization requires dense GPU clustering. By transforming commodity host memory into high-throughput execution space, the platform standardizes on-premises adaptation of frontier open-weight models on workstation-grade hardware budgets."
-          ]
-        },
-        {
-          "id": "arxiv:2612.15979v1",
-          "headline": "Exact Simulation of General SABR Model Solved",
+          "id": "arxiv:2612.15702v1",
+          "headline": "Optimal portfolio selection relies on art not math",
           "domain": "Finance",
-          "source": "arXiv q-fin.RM",
-          "authors": "Haodong Gao, Siyi Wang",
-          "url": "https://arxiv.org/abs/2612.15979v1",
-          "motif": "engraved differential equation",
+          "source": "arXiv econ.GN",
+          "authors": "Victor Olkhov",
+          "url": "https://arxiv.org/abs/2612.15702v1",
+          "motif": "chiaroscuro empty desk",
           "brief": [
-            "Researchers have solved a twenty year open problem in quantitative finance by developing an exact Monte Carlo simulation method for the general SABR stochastic volatility model across all parameter configurations.",
-            "By deriving a closed form Fourier Laplace transform of the conditional distribution via second order ordinary differential equations, the algorithm eliminates discretization bias under arbitrary elasticity and correlation coefficients."
+            "Markowitz portfolio variance calculations fail to reflect actual exchange trading mechanics because they assume constant trade volumes rather than random ones. Deriving true market-based risk requires forecasting up to the fourth statistical moments of asset values, trading volumes, and macroeconomic variables.",
+            "Because necessary macroeconomic forecasts do not exist, optimal portfolio selection lacks empirical justification. Quantitative risk management is replaced entirely by speculative investment artistry, empirical intuition, and black-box artificial intelligence heuristics."
           ],
           "expanded": [
-            "The stochastic alpha beta rho model underpins interest rate and foreign exchange derivatives pricing, yet exact simulation has remained intractable since its introduction in 2002 due to non linear drift and diffusion terms. Prior approximations worked only for restricted parameter subspaces, introducing systematic pricing errors in stress testing.",
-            "The authors construct a rigorous sampling framework handling both absorbing and reflecting boundary conditions at zero. The methodology involves formulating a Fourier Laplace transform of the conditional distribution function and solving the governing second order linear ordinary differential equation explicitly.",
-            "Error analysis quantifies previously ignored truncation and numerical inversion residuals, proving they are strictly bounded and reducible below machine precision. Empirical tests demonstrate superior convergence profiles against legacy proxy schemes in regimes where exact draws were previously impossible.",
-            "Eliminating simulation bias in the general parameter space removes a hidden source of risk mismeasurement in exotic derivatives books, particularly during high volatility regimes where boundary behavior dictates tail risk profiles.",
-            "This algorithmic advance enables exact valuation of path dependent structures under skew heavy dynamics, rendering approximate perturbation expansions obsolete for production risk systems."
+            "Standard financial economics treats optimal portfolio selection as a solvable mathematical optimization problem derived from historical variance and covariance. This paper demonstrates that such models are fundamentally disconnected from the actual structural mechanics of exchange-traded assets.",
+            "The analysis reconstructs the mathematical foundations of portfolio variance by incorporating stochastic trade volumes rather than assuming constant consecutive trade sizes. It then traces the recursive statistical requirements for forecasting future return deviations and market risk.",
+            "Quantitatively, establishing valid risk forecasts requires predicting up to the fourth statistical moments of both security values and consecutive trade volumes. Furthermore, these asset-level moments depend directly on unforecastable fourth-order statistical moments of broader macroeconomic variables.",
+            "The absence of reliable fourth-moment macroeconomic data creates an insurmountable barrier for econometric modeling. Traditional variance-covariance optimization breaks down theoretically, rendering quantitative risk forecasts statistically indistinguishable from noise.",
+            "This invalidates the theoretical rigor of modern quantitative asset management and passive risk parity models. Practitioners must acknowledge that portfolio construction is an empirical art driven by heuristic AI and subjective anticipation rather than rigorous economic science."
           ]
         },
         {
-          "id": "hf:2612.17346",
-          "headline": "Language model programs control diffusion via pixel code",
+          "id": "hf:2612.17246",
+          "headline": "Foundation models encode unexpressed knowledge beneath standard outputs",
+          "domain": "AI",
+          "source": "arXiv / HF (83\u2191)",
+          "authors": "Fei Shen, Linrui Xu, Chuancheng Shi",
+          "url": "https://arxiv.org/abs/2612.17246",
+          "motif": "engraved anatomical chart",
+          "brief": [
+            "Large foundation models consistently acquire factual information and regularities that fail to manifest during standard text generation or task execution. This divergence between internal representations and behavioral outputs creates systematic unreliability across prompt variations.",
+            "Probing internal components recovers hidden knowledge absent from surface-level responses. Mechanistic interventions demonstrate that models often possess correct information without routing it to the final decision boundary."
+          ],
+          "expanded": [
+            "Large foundation models acquire extensive information and regularities during training that they do not always express or utilize reliably during inference. Simple rephrasing disrupts factual recall, and vision models can output correct answers while ignoring provided images. This paper formally defines this unexpressed data as latent knowledge, mapping its formation, internal organization, and relationship to parametric and dark knowledge.",
+            "The authors conduct a comparative taxonomy of latent knowledge studies across content types, internal carriers, extraction methods, and supporting evidence. Behavioral comparisons alone prove insufficient for attributing output shifts to knowledge access, requiring rigorous accounting for information supplied by specific conditions. Linear probes and targeted component interventions are utilized to recover hidden signals and test functional utilization.",
+            "Quantitative evaluations show that probes reliably recover information that standard generation paths omit. When performance improves via prompting, supervised readouts, or donor models, the paper requires assessing true reuse. Systems must demonstrate generalization to new inputs, independence from donors at inference, and retention of baseline capabilities to prove genuine knowledge access rather than shallow task learning.",
+            "Second-order implications center on reliability metrics and computational overhead. Internal states provide signals for assessing answer validity without external ground truth, but extracting latent knowledge introduces non-trivial compute costs. Validating non-verbalizable perceptual and action knowledge remains a primary bottleneck for scaling these diagnostic methods across architectures.",
+            "These findings break the assumption that model outputs reflect the entirety of model competence. They enable precise steering, enhanced reliability auditing, and the extraction of latent world models for autonomous agents. However, ensuring these inferred regularities withstand independent empirical tests and counterexample revision remains necessary for scientific discovery applications."
+          ]
+        },
+        {
+          "id": "hf:2612.16918",
+          "headline": "Vision Language Action Pretraining via Decoupled Internet Video Latents",
+          "domain": "AI",
+          "source": "arXiv / HF (35\u2191)",
+          "authors": "Weiyu Zhao, Haozhe Xie, Shuo Yang",
+          "url": "https://arxiv.org/abs/2612.16918",
+          "motif": "engraved mechanical gears",
+          "brief": [
+            "Vision-language-action models currently stall at scale due to scarce teleoperated robot datasets. MiDiVLA bypasses this bottleneck by extracting pseudo-action labels directly from unlabeled Internet videos via multi-scale decoupled dynamics modeling.",
+            "By applying degeneration constraints at the coarsest quantization scale and utilizing a temporal composition branch, the system isolates true manipulation dynamics from visual artifacts. This unsupervised pretraining lifts real-world Franka task success from 38.7 percent to 61.7 percent."
+          ],
+          "expanded": [
+            "General-purpose robotic manipulation has historically been bounded by the high cost and narrow scale of teleoperated trajectories. Sourcing supervision directly from uncurated Internet videos offers a vast alternative, provided action-relevant transition dynamics can be reliably extracted from passive visual observations without explicit proprioceptive labels.",
+            "The authors observe that action information distributes across multiple quantization scales rather than sitting at a single resolution. Crucially, the coarsest scale acts as the sole tier without upstream action leakage. MiDiVLA exploits this property by enforcing a degeneration constraint that concentrates temporally critical dynamics at that coarsest scale, actively suppressing appearance-specific features while preserving motion transitions.",
+            "A temporal composition branch is added to further isolate reusable transition dynamics from static frame-specific artifacts. Evaluated across LARY, SimplerEnv, and four physical Franka robot manipulation tasks, the resulting latent actions deliver robust pseudo-labels for initial VLA pretraining prior to downstream fine-tuning on limited real-world robot trajectories.",
+            "Quantitative benchmarks confirm substantial performance gains across disparate simulation and hardware setups. Pretraining on EgoDex data elevates average success rates in SimplerEnv from 52.1 percent to 64.6 percent. On physical Franka hardware manipulation benchmarks, average success increases from 38.7 percent to 61.7 percent.",
+            "This methodology breaks the dependency on expensive, task-specific teleoperation by demonstrating that scalable robot policies can be effectively bootstrapped from the existing corpus of human internet video. It establishes an architectural blueprint for extracting actionable physics from passive pixels without manual annotation."
+          ]
+        },
+        {
+          "id": "arxiv:2612.11507v1",
+          "headline": "Private inventory tracking yields index rebalancing alpha",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Khizar Qureshi, Jose Blanchet",
+          "url": "https://arxiv.org/abs/2612.11507v1",
+          "motif": "ledger and inkwell",
+          "brief": [
+            "Index rebalancing announcements force tracking funds to trade, creating predictable price pressure that informed participants exploit through strategic front-running. This paper models two competing traders with private inventory constraints who use order flow observation to infer rival positions under noisy public forecasts.",
+            "Using fifteen US review cycles of MSCI flow estimates and stock returns, the authors construct two perfect Bayesian equilibria. They demonstrate that near specific cost-impact thresholds, minor forecasting errors trigger outsized trade adjustments and asymmetric profit capture."
+          ],
+          "expanded": [
+            "Index rebalancing events generate predictable liquidity demand as passive funds adjust holdings to match benchmark modifications. This paper examines how traders with private initial inventories and noisy public return forecasts compete to extract alpha before mandatory position liquidation.",
+            "The authors formulate a game-theoretic model involving two traders executing two rounds of orders before closing positions. Each participant knows its own inventory and infers rival holdings from observed market orders, relying on public forecasts of index membership to guide valuation beliefs.",
+            "Across fifteen US index review cycles using historical MSCI flow estimates and stock returns, the model derives exact profit gains and optimal constrained trade adjustments. The framework proves that when temporary-to-permanent price impact ratios approach a threshold defined by execution costs, minute forecast errors induce massive order shifts in one equilibrium.",
+            "This sensitivity means that small informational edges regarding private inventories or return forecasts translate into disproportionate execution gains near critical market friction boundaries. The second-order implication is that liquidity provision during rebalancing periods is highly unstable and vulnerable to predatory inference.",
+            "These findings break standard assumption sets that treat price impact as purely linear or frictionless, enabling execution algorithms to better mask footprint sizes. By calibrating daily cumulative return forecasts against empirical US data, the research provides a deployable mechanism for front-running passive capital flows without triggering adverse selection penalties."
+          ]
+        },
+        {
+          "id": "hf:2612.16694",
+          "headline": "Sparse token inference accelerates local image editing",
           "domain": "AI",
           "source": "arXiv / HF (23\u2191)",
-          "authors": "Hongyang Du, Yunfei Xie, Cheng Wan",
-          "url": "https://arxiv.org/abs/2612.17346",
-          "motif": "engraved printing press",
+          "authors": "Daneul Kim, Masato Ishii, Akio Hayakawa",
+          "url": "https://arxiv.org/abs/2612.16694",
+          "motif": "chiaroscuro woodcut print",
           "brief": [
-            "Diffusion models struggle with precise spatial layouts, text glyphs, and exact counts due to entangled latent spaces. Code as Pixels intercepts the generation process at an intermediate step, decodes clean latent estimates for an external coding agent to inspect and edit explicitly in pixel space, and re-encodes the result for final denoising.",
-            "This training-free framework achieves state-of-the-art performance across six open-source benchmarks using single-round generation. Across three refinement rounds, it enables frozen text-to-image models to execute drift-free multi-turn edits, outperforming dedicated proprietary architectures through targeted test-time compute scaling."
+            "Pretrained image editors process every image token at every denoising step regardless of edit scope, making local modifications as computationally expensive as full image generation.",
+            "The SLICE framework identifies and updates only edited tokens and their local context, using periodic dense drift measurements and calibrated predictors to maintain output fidelity without retraining."
           ],
           "expanded": [
-            "Traditional computer graphics divorces scene layout from rendering, whereas modern generative paradigms rely on continuous latent diffusion and flow-matching. These continuous representations obscure exact coordinate spaces, numerical counts, and typographic glyphs. Existing latent-space interventions such as attention manipulation and velocity editing fail to resolve entanglement issues. Code as Pixels abandons latent manipulation in favor of explicit pixel-space programmatic intervention.",
-            "The framework operates as a training-free wrapper around frozen base diffusion models. During the intermediate stages of generation, the system decodes a one-step clean latent estimate into discrete pixels. A specialized coding agent executes programmatic transformations directly on this pixel array, modifying layout, text, or structure deterministically before the region is re-encoded back into the diffusion trajectory.",
-            "In single-round text-to-image evaluations, Code as Pixels establishes a new open-source state of the art on six out of seven benchmarks, exceeding baseline architectures like Qwen-Image. When deployed iteratively across three refinement rounds, frozen base models execute single-turn and drift-free multi-turn edits without additional fine-tuning, surpassing systems such as GPT-Image-2. Scaling test-time compute further elevates frozen models like MiniMax-H3-Image past proprietary competitors.",
-            "These results demonstrate that brittle latent spaces can be bypassed by leveraging hybrid pipelines that alternate between probabilistic generation and deterministic symbolic execution. By utilizing code agents as intermediate editors, the system bridges the gap between semantic prompt comprehension and pixel-level exactness without incurring the heavy training costs associated with reward-tuned diffusion architectures.",
-            "This approach breaks the reliance on massive reinforcement learning from human feedback to fix spatial and typographic artifacts in diffusion outputs. It enables existing, frozen generative models to inherit the precision of programming languages, shifting the scaling bottleneck from parameter counts to test-time programmatic compute cycles."
+            "Pretrained visual editing models apply uniform computation across all image tokens throughout every denoising step. This architecture forces local modifications to incur the full cost of global redrawing, ignoring the inherently sparse nature of targeted visual edits.",
+            "SLICE operates without model retraining by evaluating token velocity against a source reconstruction baseline. It isolates edited regions through spatial consistency filtering and tracks accumulated approximation drift via intermittent full-token evaluations.",
+            "Empirical benchmarks demonstrate 2.24x and 2.35x speedups on H100 hardware for Qwen-Image-Edit and FLUX.1 Kontext models respectively. Combining spatial sparsity with temporal caching yields a 4.37x speedup, while application to a four-step distilled editor yields an additional 1.66x gain on local edits.",
+            "These efficiency gains decouple edit localization from global compute scaling, proving that diffusion models contain significant spatial redundancy during inference that standard architectures fail to exploit.",
+            "This approach enables real-time local visual editing on resource-constrained hardware and establishes a template for applying sparse execution paradigms to generative vision models without sacrificing output quality."
           ]
         },
         {
-          "id": "hf:2612.15230",
-          "headline": "SearchEvo framework optimizes open web agent harnesses",
+          "id": "hf:2612.17132",
+          "headline": "World model foresight eliminates robot control latency",
           "domain": "AI",
-          "source": "arXiv / HF (21\u2191)",
-          "authors": "Xikai Liu, Chunyang Li, Yingxin Li",
-          "url": "https://arxiv.org/abs/2612.15230",
-          "motif": "engraved brass astrolabe",
+          "source": "arXiv / HF (18\u2191)",
+          "authors": "Kangye Ji, Lei Bai, Huanan Liu",
+          "url": "https://arxiv.org/abs/2612.17132",
+          "motif": "clockwork mechanism engraving",
           "brief": [
-            "Open-web search agents fail due to unverified retrieval, tangled execution layers, and unpredictable long-trajectory edits. SearchEvo addresses this by separating evaluation from execution and enforcing bottom-up, ledger-guided single-layer edits on frozen model backbones.",
-            "Using frozen DeepSeek and Qwen backbones, SearchEvo improves DRACO scores by 10.1 points, reduces tool calls by 6.9x, and cuts end-to-end costs by 57%. Furthermore, harnesses evolved solely on practice tasks transfer zero-shot with gains up to 15.9 points on unseen benchmarks."
+            "Vision-language-action policies suffer from severe inference latency, forcing robots to execute actions based on stale visual observations. This temporal misalignment degrades performance in dynamic environments.",
+            "WM4VLA couples an action-conditioned world model with an execution-aligned schedule to forecast future observations directly, cutting policy latency from 4.18 seconds to 31.3 milliseconds on a single RTX 4090 GPU."
           ],
           "expanded": [
-            "Open-web search agent capabilities are fundamentally constrained by rigid harnesses rather than model weights alone. Existing optimization techniques suffer from silent retrieval failures, noisy judge scores, coupled execution layers, and unpredictable trajectory edits that invalidate iterative self-improvement.",
-            "The authors introduce SearchEvo, which isolates three locked evaluation layers consisting of a sandbox, a zero-cache gateway, and a judge, from four causally ordered evolvable execution layers covering retrieval tools, evidence memory, loop control, and research planning. The system restricts its evolution loop to practice tasks, executing bottom-up diagnosis from judge-independent signals, applying ledger-guided single-layer edits, and filtering candidates through a strict three-state acceptance gate.",
-            "Evaluated across DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones, SearchEvo outperforms six external harnesses across all scales. DeepSeek-V4.1-Flash-1017 achieves 82.4 on ResearchRubrics and 88.3 percent accuracy on BrowseComp under uncapped evolution, while reducing tool calls by up to a factor of 6.9 and lowering end-to-end execution costs by up to 57 percent.",
-            "These performance gains generalize outside the training distribution. Harnesses evolved strictly on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot performance improvements of up to 15.9 points without modifying the underlying model weights.",
-            "This methodology breaks the dependency on continuous weight retraining for agent capability gains, proving that structural harness optimization delivers superior efficiency and generalizability. It enables deployment-ready search agents that operate reliably with lower compute overhead and higher task accuracy across varied open-world domains."
+            "Asynchronous action chunking attempts to overlap VLA inference with physical robot execution, but fails to account for the observation-execution gap. Because the policy plans from outdated visual frames, execution diverges from environmental reality, causing catastrophic failures in fast-paced manipulation tasks.",
+            "The authors introduce WM4VLA, a framework utilizing a horizon-conditioned world model to predict future states directly from action sequences without generating intermediate frames. This skips recursive rollout overhead, maintaining high forecasting fidelity while drastically reducing computational graph complexity.",
+            "Evaluated on Kinetix, Meta-World, and real-world conveyor-picking tasks, WM4VLA outperforms existing asynchronous baselines both with and without policy retraining. End-to-end latency drops by 99.2 percent down to 31.3 milliseconds on consumer-grade NVIDIA RTX 4090 hardware.",
+            "By tightly coupling forecasting speed with prediction horizons, the framework proves that predictive world models can compensate for heavy multimodal policy compute bottlenecks. This resolves the traditional trade-off between semantic policy intelligence and high-frequency control bandwidth.",
+            "This architecture breaks the assumption that heavy VLA policies cannot run at high control frequencies. It enables resource-constrained edge hardware to execute reactive, vision-driven robotic manipulation without requiring multi-GPU server clusters."
           ]
         },
         {
-          "id": "arxiv:2612.10349v1",
-          "headline": "Event contract position limits enable cheap outcome manipulation",
+          "id": "hf:2612.17181",
+          "headline": "Executable programs replace static meshes in three dimensional modeling",
+          "domain": "AI",
+          "source": "arXiv / HF (115\u2191)",
+          "authors": "Junwei He, Hongbo Ma, Qinfeng Xiao",
+          "url": "https://arxiv.org/abs/2612.17181",
+          "motif": "architectural drafting desk",
+          "brief": [
+            "Modern generative models produce realistic meshes and radiance fields that lack explicit structure for simulation and manufacturing. 3D coding replaces static geometric outputs with executable programs that software compiles into geometry, appearance, and behavior, unifying scattered communities under a single programmatic taxonomy.",
+            "The field spans sketches, parametric CAD, procedural geometry, and animated physics, optimized via code pretraining, execution-guided reinforcement learning, and multi-turn coding agents. Evaluating 50 datasets and 71 benchmarks reveals systemic non-comparability driven by execution filtering and procedural templates, necessitating counterfactual edit-intent protocols."
+          ],
+          "expanded": [
+            "Standard generative architectures yield opaque 3D assets incapable of downstream manipulation, structural editing, or physical simulation. 3D coding redefines spatial data generation by mapping inputs to programming languages that natively preserve parametric relationships, hierarchy, and procedural logic.",
+            "The surveyed literature organizes generation, reconstruction, and editing workflows across 50 datasets and 71 benchmarks. Methodologies range from supervised fine-tuning and differentiable search to execution-guided reinforcement learning and Code World Models capable of multi-turn agentic synthesis.",
+            "Quantitative scrutiny of published benchmarks shows that reported performance metrics are heavily skewed by artifact normalization, execution filtering, hidden target cues, and shared procedural templates. Standardizing evaluation requires testing whether generated programs retain parametric design intent following counterfactual geometry edits.",
+            "Moving from static volumetric representations to executable code alters downstream dependencies in mechanical engineering, Building Information Modeling, robotics, and game engines. Programmatic 3D assets inherit software version control, automated refactoring, and deterministic parametric transformations.",
+            "This paradigm shift enables closed-loop robotic simulation and generative world models driven by symbolic execution rather than probabilistic rasterization. Remaining bottlenecks center on data scaling, compilation speed, and bridging native neural generation with symbolic code synthesis."
+          ]
+        },
+        {
+          "id": "arxiv:2612.14586v1",
+          "headline": "Gaussian mixture models optimize portfolio risk calculation",
           "domain": "Finance",
-          "source": "arXiv q-fin.TR",
-          "authors": "Maksym Nechepurenko",
-          "url": "https://arxiv.org/abs/2612.10349v1",
-          "motif": "engraving of broken scales",
-          "brief": [
-            "Trader incentives to manipulate binary event contracts scale directly with position size, requiring strict exchange controls. Comparing stake limits to contract-count limits reveals that dollar-at-risk rules permit vastly different leverage depending on how worst-case profits are calibrated.",
-            "Empirical analysis of execution data shows that low acquisition costs allow traders to build massive face-value exposures for negligible capital outlay. Across multiple sampled markets, published accountability thresholds are routinely violated or bypassed due to fundamental gaps in exchange rule interpretations."
-          ],
-          "expanded": [
-            "The expected settlement gain for a trader attempting to influence a binary event contract is strictly bounded by their aggregate position size. While exchanges implement safeguards via position limits and accountability levels, the mathematical equivalence between contract-count limits and dollar-at-risk stakes breaks down under empirical scrutiny.",
-            "The author analyzes public execution logs, open interest records, and order book data across distinct event contract samples. This includes a presidential speech word market and two separate samples comprising 520 and 174 earnings-call word contracts respectively, evaluating acquisition costs against published exchange rules.",
-            "Quantitative findings demonstrate severe discrepancies between nominal capital requirements and actual payout exposures. In one presidential speech market, a single word contract carried over USD 86,000 in closing face amount on the YES side, while total YES purchases cost approximately USD 952. Furthermore, across the 520 earnings-call contracts, reported purchase costs ruled out standard USD 25,000 per-strike accountability levels.",
-            "These structural loopholes indicate that current exchange enforcement mechanisms fail to neutralize the financial incentive for participants to actively influence underlying event outcomes. Because account ownership and the direct causal impact of a speaker's actions on settlement probabilities remain unobserved, systemic manipulation risks persist undetected.",
-            "This vulnerability breaks standard assumptions of market integrity in prediction venues and enables low-cost manipulation of binary outcomes. It mandates an immediate overhaul of exchange risk parameters, requiring regulators to abandon contract-count limits in favor of strict, unhedged capital-at-risk restrictions tied directly to worst-case payout potential."
-          ]
-        },
-        {
-          "id": "arxiv:2612.17089v1",
-          "headline": "Insurance markets price artificial intelligence operational risks",
-          "domain": "AI",
           "source": "arXiv q-fin.MF",
-          "authors": "Ofelia Bonesini, Alessandro Doldi, Beatrice Ongarato",
-          "url": "https://arxiv.org/abs/2612.17089v1",
-          "motif": "actuary ledger engraving",
+          "authors": "Zhaolin Hu, Jing Li, Shushang Zhu",
+          "url": "https://arxiv.org/abs/2612.14586v1",
+          "motif": "chiaroscuro ledger etching",
           "brief": [
-            "Commercial deployment of artificial intelligence requires formalized mechanisms for risk transfer and loss mitigation. This study models the interaction between risk-averse insurers and AI-dependent agents using convex risk measures within a Stackelberg game theoretic framework.",
-            "Equilibrium conditions prove the viability of specialized coverage structures. Optimal insurance contracts balance moral hazard against catastrophic model failure, quantifying the exact threshold where operational safeguards substitute for external financial indemnity."
+            "Gaussian mixture models capture asset return randomness, enabling exact analytical solutions for conditional value-at-risk and entropic risk measures. This eliminates simulation variance in portfolio optimization.",
+            "Deriving analytical structures reduces stochastic problems to deterministic ones. The Gaussian kernel density input mathematically equates to imposing l2 regularization, linking risk models directly to Bernstein approximations."
           ],
           "expanded": [
-            "Artificial intelligence integration into high-stakes operational environments generates systemic vulnerabilities that traditional commercial policies fail to price adequately. As autonomous agents assume critical decision-making authority, the probability distribution of potential losses fat-tails significantly, demanding a rigorous mathematical foundation for risk transfer and premium calculation.",
-            "The authors formulate a Stackelberg game where the insurer acts as the leader setting policy terms and the insured agent acts as the follower optimizing operational safety investments. Both actors evaluate exposure using convex risk measures, capturing the non-linear penalty of extreme outcomes and ensuring that capital reserve requirements scale appropriately with model complexity.",
-            "Analytical solutions for the explicit model yield closed-form expressions for optimal insurance coverage limits, premium schedules, and internal risk mitigation efforts. Numerical simulations demonstrate that as AI system opacity increases, optimal deductibles rise sharply while the scope of indemnification contracts contracts to prevent catastrophic moral hazard.",
-            "Second-order implications reveal that uniform regulatory mandates or poorly structured liability laws can destabilize the insurance market for advanced technologies. If policy terms fail to account for the correlated tail risks inherent in shared foundation models, insurers face systemic insolvency pressures identical to those seen in pre-2008 credit default swaps.",
-            "This framework breaks naive assumptions that liability can be outsourced entirely to third-party underwriters without internal operational controls. It enables actuaries and risk officers to design mathematically sound insurance products that compel firms to maintain rigorous oversight of autonomous systems while protecting corporate balance sheets from tail-risk wipeout."
-          ]
-        },
-        {
-          "id": "hf:2612.17335",
-          "headline": "Memory retrieval eliminates redundancy in streaming gaussian splatting",
-          "domain": "AI",
-          "source": "arXiv / HF (24\u2191)",
-          "authors": "Honggyu An, Mungyeom Kim, Minkyeong Jeon",
-          "url": "https://arxiv.org/abs/2612.17335",
-          "motif": "chiaroscuro library interior",
-          "brief": [
-            "Feed-forward 3D Gaussian splatting systems traditionally generate redundant primitives in overlapping spatial regions, triggering heavy storage bloat, accumulating chunk misalignment, and corrupting cross-chunk rendering integrity. ReMemSplat bypasses these failure modes by deploying dual spatial and token memory architectures that restrict new Gaussian generation strictly to unobserved or poorly reconstructed areas.",
-            "The framework leverages a dual-memory retrieval mechanism paired with a streaming token refiner to update historical representations without full-scene recomputation. Quantitative evaluations across five datasets demonstrate superior rendering fidelity compared to offline and streaming baselines while scaling seamlessly to sequence lengths that cause traditional offline pipelines to exhaust memory limits."
-          ],
-          "expanded": [
-            "Real-time 3D reconstruction from continuous image streams requires updating spatial models without incurring catastrophic memory overhead or quality degradation over time. Standard feed-forward pipelines independently predict pixel-aligned Gaussians for every incoming chunk, causing geometric redundancy in shared vantage points, inter-chunk drift, and destructive interference that compromises global scene consistency.",
-            "ReMemSplat addresses this bottleneck by coupling query-based feed-forward 3D Gaussian splatting with two dedicated memory banks: a 3D Gaussian spatial memory and a historical token memory. Instead of re-predicting already mapped surfaces, the system renders previously generated Gaussians directly into current views, restricting new query initialization exclusively to newly uncovered geometry or high-error regions.",
-            "When unobserved zones require reconstruction, the decoder retrieves relevant historical tokens from the token memory retrieval module. Concurrently, a streaming token refiner intercepts existing tokens impacted by the current observation chunk and updates them with incoming visual data, ensuring localized modifications do not degrade the fidelity of previously processed spatial segments.",
-            "Across rigorous benchmark tests spanning five distinct datasets, ReMemSplat outperforms existing offline and streaming alternatives in both structural accuracy and rendering speed. Crucially, the memory-retrieval mechanism bounds memory growth relative to scene complexity rather than sequence length, enabling stable execution on extended trajectories where conventional offline optimization methods systematically run out of memory.",
-            "This architecture removes the fundamental trade-off between sequence duration and memory exhaustion in dense visual reconstruction, opening viable pathways for continual, long-horizon scene updates in robotics, autonomous navigation, and persistent augmented reality environments without requiring global batch re-optimization."
-          ]
-        },
-        {
-          "id": "hf:2612.16984",
-          "headline": "Coding agents fail to build efficient search engines",
-          "domain": "AI",
-          "source": "arXiv / HF (24\u2191)",
-          "authors": "Jianlyu Chen, Bingyu Yan, Haoran Jin",
-          "url": "https://arxiv.org/abs/2612.16984",
-          "motif": "engraved printing press",
-          "brief": [
-            "Autonomous coding agents cannot currently engineer production-grade search engines without severe performance degradations. Researchers introduced Search-Engine Bench, evaluating proprietary and open-weight models across forty-seven distinct development tasks spanning the modern information retrieval stack.",
-            "While agents successfully generated executable code in most trials, they systematically failed to optimize for latency, handle resource constraints, or generalize to unseen queries. The primary bottleneck lies in ineffective utilization of validation feedback and an inability to balance retrieval accuracy against computational overhead."
-          ],
-          "expanded": [
-            "Autonomous coding agents exhibit critical performance bottlenecks when tasked with the end-to-end engineering of complex software systems like search engines. Despite possessing strong baseline code generation capabilities, current LLM-driven agents lack the systematic reasoning required to architect, tune, and optimize multi-component systems under strict operational constraints.",
-            "To measure these deficiencies, researchers developed Search-Engine Bench, comprising forty-seven realistic tasks covering the entire search stack. The benchmark isolates interactive development on public validation data from rigorous evaluation on private held-out queries, testing agents on pipeline construction, backbone model training, and retrieval-augmented generation integration.",
-            "Experimental evaluations across representative proprietary and open-weight models paired with standard coding harnesses revealed stark quantitative limitations. Although agents consistently outputted executable solutions during runs, they demonstrated profound failure modes in adapting to task-specific requirements, optimizing latency-accuracy trade-offs, and effectively processing validation feedback.",
-            "These failures indicate that current agentic workflows rely on surface-level pattern matching rather than deep structural understanding of algorithmic efficiency. Agents consistently generated bloated, unoptimized retrieval loops that violated resource budgets, exposing a fundamental inability to reason about computational complexity in distributed systems.",
-            "The benchmark establishes that autonomous software engineering remains bounded by agent self-correction and optimization ceilings. Until agents can reliably interpret empirical validation data to refine systemic architecture, human oversight remains mandatory for deploying high-throughput, low-latency infrastructure."
+            "Traditional portfolio risk management relies on empirical distributions or restrictive normality assumptions, both of which fail to capture heavy tails and multimodal asset returns without heavy computational overhead.",
+            "The authors deploy Gaussian mixture models to jointly model input distributions and compute risk, leveraging the algebraic properties of mixtures to derive closed-form expressions for portfolio moments and downside risk metrics.",
+            "Under the Gaussian mixture framework, conditional value-at-risk and entropic risk measures yield exact analytical structures, converting intractable stochastic optimization problems into deterministic programs solvable by standard algorithms.",
+            "A direct mathematical equivalence emerges between utilizing Gaussian kernel densities as input distributions and applying l2 regularization, bridging empirical risk minimization with structural regularization in portfolio construction.",
+            "This methodology enables precise chance-constrained programming via Bernstein approximations, removing simulation bottlenecks in large-scale asset allocation and tightening the feedback loop between risk estimation and optimal portfolio weights."
           ]
         }
       ],
