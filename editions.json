@@ -2668,163 +2668,143 @@
     "12 12 26": {
       "10AM": [
         {
-          "id": "hf:2611.38678",
-          "headline": "Causal Self Forcing Outperforms Bidirectional Video Distillation",
+          "id": "federal register:af6890a69f",
+          "headline": "FDIC finalizes stablecoin subsidiary approval rules",
+          "domain": "Finance",
+          "source": "Federal Register",
+          "authors": "Federal Deposit Insurance Corporation",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+          "motif": "legal codex engraving",
+          "brief": [
+            "The Federal Deposit Insurance Corporation adopted a final rule under the GENIUS Act establishing formal application procedures for insured depository institutions seeking to issue payment stablecoins via dedicated subsidiaries. These permitted payment stablecoin issuers face stringent prudential, risk management, disclosure, and reporting mandates.",
+            "The regulation codifies custodial service standards for tokenized deposits and payment stablecoins, adjusts bank capital requirements for parent institutions, and clarifies that reserve assets held for stablecoin backing lack federal deposit insurance coverage."
+          ],
+          "expanded": [
+            "The regulatory framework implements specific statutory directives from the GENIUS Act, creating a standardized pathway for federally insured banks to issue payment stablecoins through segregated subsidiary entities known as permitted payment stablecoin issuers or PPSIs. This formalizes institutional stablecoin issuance under direct federal oversight.",
+            "The FDIC established these procedures through formal rulemaking, integrating prudential standards, capital adjustments for consolidated parent banks, and exact definitions for reserve asset segregation. The rule explicitly details application requirements, ongoing reporting thresholds, and operational constraints for subsidiary issuers.",
+            "Core findings within the rule dictate that parent insured depository institutions must adjust their capital calculations to account for subsidiary stablecoin risks. Furthermore, funds identified specifically as reserve assets for payment stablecoins are legally excluded from standard pass-through deposit insurance coverage.",
+            "Second-order implications include higher compliance costs and capital retention burdens for traditional banks attempting to compete in the digital asset space. The strict non-insurance of reserve assets fundamentally alters risk perception for institutional holders relying on stablecoin collateral.",
+            "The framework enables regulated banking institutions to legally issue payment stablecoins while locking out unbacked or poorly reserved non-bank operators through rigorous capital and custodial barriers. It definitively breaks the assumption that stablecoin reserves enjoy implicit federal deposit insurance protection."
+          ]
+        },
+        {
+          "id": "bis:4fefd3c494",
+          "headline": "Climate transition concerns elevate household inflation expectations",
+          "domain": "Econ",
+          "source": "BIS",
+          "authors": "Maarten van Rooij",
+          "url": "https://www.bis.org/publications/working-paper-1399-inflation-expectations-context-climate-change-and-green-transition",
+          "motif": "smoldering coal heap",
+          "brief": [
+            "Household inflation expectations are fundamentally shaped by subjective perceptions of climate change and the green transition. Survey data from Dutch residents demonstrates that individuals who anticipate severe climate damage or costly mitigation policies directly project higher long-run consumer price growth.",
+            "The transmission mechanism operates through anticipated cost-push shocks from carbon pricing, regulatory compliance, and physical asset destruction. Rather than viewing climate policy strictly through an environmental lens, consumers price green mandates as an immediate tax on everyday goods and energy."
+          ],
+          "expanded": [
+            "Macroeconomic stability relies heavily on anchored inflation expectations, yet traditional central bank models largely treat climate policy and ecological shifts as exogenous supply shocks. This research establishes a direct psychological and economic bridge between climate awareness and household price projections, proving that green transition anxiety is now a core driver of consumer inflation psychology.",
+            "The empirical methodology utilizes a novel, representative survey of Dutch households designed to isolate individual views on climate change, policy stringency, and expected economic fallout. By mapping specific questionnaire responses against quantitative price trajectory forecasts, the study separates general economic pessimism from targeted climate-driven inflation concerns.",
+            "Quantitative findings reveal that respondents who perceive high economic damage from climate change or anticipate aggressive government green policies expect significantly higher inflation over the long run. Specifically, the anticipation of carbon taxation and energy grid overhauls triggers an immediate mental accounting of consumer price spikes across non-discretionary sectors.",
+            "These behavioral patterns create severe secondary implications for monetary policy credibility. If households universally price the green transition as an inflationary regime shift, wage-price spirals may materialize independently of central bank interest rate settings, neutralizing conventional tightening tools.",
+            "This dynamic breaks the traditional separation between fiscal-environmental mandates and monetary stability. It forces central banks to explicitly incorporate climate transition sentiment into inflation forecasting models, as unmanaged public expectations regarding green policies risk permanently de-anchoring long-term price stability targets."
+          ]
+        },
+        {
+          "id": "arxiv:2612.14872v1",
+          "headline": "Poisson stopping bounds resolve continuous optimization limits",
           "domain": "AI",
-          "source": "arXiv / HF (13\u2191)",
-          "authors": "Jingyang Ou, Ziheng Chen, Hongzhou Zhu",
-          "url": "https://arxiv.org/abs/2611.38678",
-          "motif": "engraved printing plate",
+          "source": "arXiv math.PR",
+          "authors": "Rutger-Jan Lange, Daniel Ralph",
+          "url": "https://arxiv.org/abs/2612.14872v1",
+          "motif": "precision brass astrolabe",
           "brief": [
-            "Autoregressive video generation models suffer from architectural mismatch when distilled using bidirectional teachers. Causal teachers eliminate this structural friction but historically underperform due to error accumulation during multi-step sampling.",
-            "Causal Self Forcing bypasses this limitation by forcing the diffusion teacher to score student rollouts under heavily noised history contexts. This masks rollout drift and yields a few-step student surpassing its own multi-step teacher."
+            "Mathematical optimization requires continuous monitoring, yet real-world observation is discrete. Lange and Ralph formalize optimal stopping when decisions are restricted to Poisson arrival times, eliminating the need for generator equations or smooth-fit assumptions.",
+            "As arrival rates diverge to infinity, the discrete value function converges to the classical continuous limit if and only if pointwise majorization holds. This requires a newly defined regularity condition: Poisson lower semicontinuity."
           ],
           "expanded": [
-            "Current few-step autoregressive video world models rely on Distribution Matching Distillation driven by bidirectional teachers. This creates an architectural mismatch with causal students. While causal teachers resolve this mismatch, they previously produced weaker students because error propagation during sampling was assumed to ruin the teacher's supervisory signal.",
-            "The authors challenge the premise that causal teacher sampling flaws must impair distillation. In Distribution Matching Distillation, the causal teacher does not generate full videos independently; it acts as a critic scoring student rollouts. The primary vector of degradation is the accumulation of errors under clean yet drifted evaluation contexts.",
-            "To eliminate this vulnerability, the authors introduce Causal Self Forcing using a Diffusion-Forcing teacher architecture built on the Wan2.2-5B framework. The mechanism evaluates student rollouts exclusively under heavily noised history contexts, which masks underlying trajectory errors rather than amplifying them during the scoring phase.",
-            "Empirical benchmarks demonstrate that the resulting few-step Causal Self Forcing student outperforms baseline distillations utilizing standard bidirectional or causal teachers. Crucially, the distilled model surpasses the absolute performance of its own multi-step teacher across standard evaluation metrics.",
-            "This methodology breaks the efficiency ceiling for minute-long video generation tasks. The distilled architecture achieves parity with or exceeds the output quality of substantially larger scale foundational world models, proving that teacher evaluation context noise mitigation is a critical vector for autoregressive compression."
+            "Classical optimal stopping assumes continuous observation of stochastic processes. This paper replaces continuous monitoring with Poisson arrival restricted sampling, providing a generalized framework for Hunt processes under discrete constraints.",
+            "The methodology bypasses traditional differential equations and smooth-fit requirements. Instead, it proves that the optimal value is the unique fixed point of a Poisson optional stopping times operator defined purely through resolvents.",
+            "Quantitative evaluation of the high-intensity limit shows values monotonically increasing toward the classical continuous benchmark as arrival intensity approaches infinity, matching the unrestricted stopping problem when pointwise majorization is satisfied.",
+            "Second-order implications center on the breakdown of classical regularity. The newly introduced Poisson lower semicontinuity condition holds even when Shiryaev's small-time condition and standard lower semicontinuity fail.",
+            "This framework enables exact pricing and control in environments where monitoring is strictly episodic rather than continuous, breaking reliance on differential operators in jump-diffusion and financial execution models."
           ]
         },
         {
-          "id": "arxiv:2612.10372v1",
-          "headline": "Inventory resets lower fees but reduce profit in RFQ markets",
+          "id": "federal register:f3ec0d7f40",
+          "headline": "Energy Department Vacates Residential Cooking Efficiency Standards",
+          "domain": "Politics",
+          "source": "Federal Register",
+          "authors": "Energy Department",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
+          "motif": "empty iron skillet",
+          "brief": [
+            "The United States Department of Energy has formally vacated efficiency standards for consumer conventional cooking products originally enacted in February 2024. This regulatory reversal follows a direct legal mandate from the United States Court of Appeals for the Fifth Circuit.",
+            "Federal oversight on conventional cooking appliances is officially dissolved, eliminating compliance burdens for manufacturers. The legal challenge successfully dismantled the agency's statutory authority to impose specific energy consumption limits on these residential devices."
+          ],
+          "expanded": [
+            "Federal energy policy regarding consumer cooking appliances has undergone a mandatory retraction. The United States Department of Energy executed a formal removal of conventional cooking product standards that were previously established through a direct final rule on February 14, 2024.",
+            "The regulatory repeal stems directly from judicial intervention by the United States Court of Appeals for the Fifth Circuit. The court's ruling invalidated the underlying statutory justifications utilized by the agency to mandate lower energy consumption thresholds across domestic gas and electric ranges.",
+            "With the elimination of these standards, zero mandatory kilowatt-hour limits or standby power restrictions remain legally enforceable for standard kitchen ovens and cooktops. Compliance testing protocols and reporting requirements previously mandated for appliance manufacturers are simultaneously terminated.",
+            "This judicial defeat curtails federal intervention in consumer goods markets, removing administrative hurdles for manufacturing firms. Capital allocation previously earmarked for re-engineering heating elements and ignition systems can now be redirected without penalty.",
+            "The outcome strips the Department of Energy of a key mechanism for enforcing appliance efficiency mandates through direct final rules. Future regulatory attempts in this product category will require revised legal justifications to withstand judicial review in federal appellate courts."
+          ]
+        },
+        {
+          "id": "bis:428090f99b",
+          "headline": "Banks route cross-border lending by sector",
           "domain": "Finance",
-          "source": "arXiv physics.soc-ph",
-          "authors": "Nalin Dhiman, Kritika Thakur",
-          "url": "https://arxiv.org/abs/2612.10372v1",
-          "motif": "merchant ledger and scales",
+          "source": "BIS",
+          "authors": "Swapan-Kumar Pradhan",
+          "url": "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
+          "motif": "ledger and quill",
           "brief": [
-            "Dealer inventory control links current market exposure directly to future quoting opportunities and execution costs. We model inventory as a controlled random walker and evaluate exchange resets through continuation values using a self-financing framework.",
-            "Conventional baseline controllers earn higher mean profit, while reset controllers successfully pay lower fees, carry lower squared inventory, reduce loading-exposure proxies, and improve tail risk outcomes at the fifth percentile."
+            "Globally active banks do not route cross-border loans uniformly. Parent institutions systematically separate booking locations depending on the industrial sector of the ultimate borrower, arbitraging regulatory capital and funding costs across jurisdictions.",
+            "Using BIS international banking statistics tracking parent nationality, booking location, and borrower domicile, the data proves sector-specific credit allocation drives international financial architecture, overriding simple geographical proximity or uniform internal treasury optimization."
           ],
           "expanded": [
-            "Inventory intervention strategies dictate how dealers manage risk and exposure across sequential quoting opportunities in request-for-quote markets. The fundamental trade-off exists between capturing immediate spread and maintaining operational flexibility for future trades.",
-            "We deploy a prospectively specified synthetic study utilizing an offline RFQ execution engine with equal tuning budgets, independent validation, two held-out opponent structures, and independent price and customer paths across multiple policy executions.",
-            "The conventional controller achieves a superior primary mean profit compared to the reset controller. However, the reset controller concurrently incurs lower transaction fees, maintains lower squared inventory and loading-exposure proxies, and yields a less negative descriptive fifth PnL percentile.",
-            "These findings indicate that apparent gains from reset interventions are heavily dependent on parameter selection and baseline exposure configurations. Isolating the intervention rule requires strict matching of predictive information, quote-price rules, and admissible inventory bands.",
-            "This reproducible benchmark framework enables researchers and practitioners to decouple true intervention performance from auxiliary advantages embedded within a broader trading policy, preventing misattribution of structural trading alpha."
+            "International banking flows are frequently analyzed as monolithic aggregates driven by macroeconomic conditions in home or host countries. This paper establishes that the geographical architecture of cross-border lending is fundamentally granular, varying significantly at the individual sector level based on strategic booking location choices.",
+            "The analysis leverages BIS international banking statistics, a granular dataset that maps three distinct dimensions simultaneously: the nationality of the parent banking group, the specific jurisdiction where the cross-border claim is booked, and the domicile of the borrower.",
+            "Quantitative findings demonstrate that banks exploit specific financial centers for distinct exposures. For instance, manufacturing loans concentrate in distinct hubs compared to financial sector claims, driven by local funding advantages, tax arbitrage, and differing national capital requirements.",
+            "These observed booking patterns indicate that international capital allocation is more fragmented than previously modeled. When regulatory arbitrage shifts across jurisdictions, entire sectoral credit channels reroute independently of broader bilateral banking ties.",
+            "This mechanism breaks standard macroeconomic assumptions regarding monetary transmission across borders. Central banks modeling credit crunches or capital flight must account for sector-specific booking fragmentation rather than relying on aggregate cross-border bank exposure metrics."
           ]
         },
         {
-          "id": "arxiv:2612.16306v1",
-          "headline": "Minimizing equity drawdown under constant default hazard",
+          "id": "arxiv:2612.16128v1",
+          "headline": "Quantifying Private Information Flows in Equity Markets",
           "domain": "Finance",
-          "source": "arXiv q-fin.MF",
-          "authors": "Aleksandar Mijatovi\u0107, Martijn R. Pistorius, Dante Mata",
-          "url": "https://arxiv.org/abs/2612.16306v1",
-          "motif": "engraved skeleton hourglass",
+          "source": "arXiv eess.SP",
+          "authors": "Yuan Zhao, Atah Abdi, Ali Abdi",
+          "url": "https://arxiv.org/abs/2612.16128v1",
+          "motif": "ledger and quill",
           "brief": [
-            "Small investors holding equities vulnerable to sudden default and structural gaps face a precise optimal stopping problem: minimizing the prophet's drawdown. By modeling pre-default log-prices as general spectrally negative L\u00e9vy processes with Poisson default intensities and random recovery values, the authors derive explicit solutions for optimal liquidation boundaries without relying on heuristic approximations.",
-            "The resulting computational algorithm ingests L\u00e9vy measure, volatility, and drift parameters to output exact exercise policies. This framework replaces traditional trailing-stop heuristics with mathematically rigorous thresholds that dynamically account for jump risks, pricing gaps, and sudden absorbing barriers."
+            "Traditional probability of informed trading metrics quantify order flow fractions but fail to capture daily event dynamics. This research models trading books as information transmission channels to extract event-type estimation probabilities and mutual information metrics.",
+            "Analyzing seventeen years of data across five hundred equities demonstrates that channel throughput models successfully complement standard asymmetry metrics, providing precise quantification of private information transmission efficiency."
           ],
           "expanded": [
-            "Equity holders face compounded structural hazards that standard pricing models frequently decouple: continuous volatility, discontinuous jump gaps, and binary default events. When a firm collapses, the asset value drops precipitously to a random recovery payout. Investors seeking to lock in gains before this terminal absorbing state must balance the opportunity cost of premature liquidation against the catastrophic risk of holding through a default event.",
-            "The paper formalizes this tension by defining the objective function as minimizing the prophet's drawdown, operationalized as the ratio of the ultimate historical peak price to the realized sale price at the exact moment of liquidation. The underlying pre-default asset dynamics are governed by a general spectrally negative L\u00e9vy process, capturing both smooth diffusive movements and downward jumps. Default arrives at a constant Poisson intensity, paying out a fractional recovery value upon impact.",
-            "Using stochastic optimal stopping theory and fluctuation theory for L\u00e9vy processes, the authors construct explicit analytical representations for the value function and the optimal exercise boundary. The resulting computational framework translates the underlying parameters\u2014drift, volatility, jump measure, and default intensity\u2014into concrete numerical liquidation thresholds. The algorithm is directly deployable across standard jump-diffusion and infinite-activity models.",
-            "These findings demonstrate that optimal exit thresholds cannot be approximated accurately by standard Gaussian diffusion models when jump risks are present. The inclusion of downward gaps forces the liquidation boundary lower in calm regimes while steepening the urgency to sell as volatility clusters or default intensities shift upward, altering the expected holding period distribution for risky assets.",
-            "This research eliminates ad-hoc risk management heuristics in retail and institutional execution algorithms. By providing a closed-form computational route for exit timing under jump-default constraints, it enables automated trading systems and risk engines to price tail-risk liquidation dynamically, shifting portfolio defense from reactive stop-losses to deterministic terminal optimization."
+            "Informed trading distorts market fairness through asymmetric access to private information. Conventional models like PIN measure aggregate fractions of informed trades but lack granularity regarding specific daily information events, necessitating a structural information-theoretic framework.",
+            "The authors treat the market as an information transmission channel. Channel inputs represent underlying states of daily information events, while observable outputs consist of recorded buy and sell order volumes across transaction histories.",
+            "Processing seventeen years of trading data for over five hundred US equities yields two core parameters: the probability of correctly estimating distinct information event types, and the exact mutual information extractable from buy-sell order imbalances.",
+            "Second-order implications reveal that order flow alone contains measurable, quantifiable capacities for event classification that standard volatility or volume indicators systematically fail to isolate or price efficiently.",
+            "This methodology enables granular tracking of information leakage and structural asymmetry, breaking reliance on legacy heuristic models and providing regulators and quantitative funds with direct measurement of channel throughput."
           ]
         },
         {
-          "id": "arxiv:2612.16151v1",
-          "headline": "Robust optimization framework for uncertain diffusion markets",
-          "domain": "Finance",
-          "source": "arXiv q-fin.MF",
-          "authors": "Jaehyun Kim, Hoi Ying Wong",
-          "url": "https://arxiv.org/abs/2612.16151v1",
-          "motif": "monochrome engraving ledger",
+          "id": "bis:06e9c4ec0f",
+          "headline": "Global quarterly GDP database covers postwar era",
+          "domain": "Econ",
+          "source": "BIS",
+          "authors": "Raphael Auer",
+          "url": "https://www.bis.org/publications/working-paper-1402-global-long-run-quarterly-gdp-database-sources-construction-and-validation",
+          "motif": "dusty library ledger",
           "brief": [
-            "A unified mathematical framework resolves robust stochastic optimization problems under nondominated model uncertainty within diffusion markets. The formulation simultaneously accommodates regular controls, singular controls, stopping decisions, and complex path-dependent constraints.",
-            "Derivation of the robust value identifies an explicit saddle point linking optimal market strategies directly to worst-case probability laws. Aggregation properties hold under either the Continuum Hypothesis or standard c\u00e0dl\u00e0g volatility assumptions, yielding concrete applications in shortfall-averse consumption and portfolio choice."
+            "A newly compiled dataset standardizes seasonally adjusted quarterly real GDP across 148 economies from 1947 through 2026. The aggregation provides 21,944 observations built directly from national accounts, international releases, and documented academic reconstructions.",
+            "Uniform quarterly tracking removes historical data fragmentation across emerging and developed markets. Researchers gain a synchronized panel for long-run macroeconomic analysis without resorting to interpolation or low-frequency proxies."
           ],
           "expanded": [
-            "Financial modeling under ambiguity requires pricing mechanisms and portfolio optimization rules that survive worst-case probability distributions rather than relying on a single baseline measure. This research establishes a comprehensive mathematical structure for robust stochastic control in diffusion markets featuring nondominated model uncertainty, bridging the gap between static ambiguity aversion and dynamic execution.",
-            "The methodology constructs a general framework handling regular and singular controls alongside optimal stopping times and path-dependent objectives. By leveraging advanced measure-theoretic aggregation techniques, the authors establish the existence of saddle points under explicit technical conditions, specifically utilizing either the Continuum Hypothesis or c\u00e0dl\u00e0g volatility constraints to ensure mathematical tractability.",
-            "Core findings characterize the exact saddle point consisting of an optimal agent strategy paired with a worst-case probability law. This dual characterization translates into explicit verification theorems applicable to consumption and investment problems incorporating explicit shortfall aversion, both with and without exponential discounting.",
-            "These results imply that standard risk-neutral or expected utility models systematically underestimate tail risk when volatility itself is misspecified. The framework forces asset managers and risk architects to price worst-case paths dynamically, altering hedging boundaries and capital reserve requirements across path-dependent derivative portfolios.",
-            "Ultimately, this architecture breaks the reliance on simplified prior-free or single-prior Gaussian assumptions in algorithmic trading and portfolio construction. It enables rigorous valuation models for institutional investors operating under severe structural uncertainty, closing a critical theoretical gap in modern quantitative finance."
-          ]
-        },
-        {
-          "id": "arxiv:2612.10829v1",
-          "headline": "Dynamic prevention algorithms lower insurer ruin probability",
-          "domain": "Finance",
-          "source": "arXiv q-fin.MF",
-          "authors": "Jonathan Klinge, Maren Diane Schmeck",
-          "url": "https://arxiv.org/abs/2612.10829v1",
-          "motif": "engraved ledger book",
-          "brief": [
-            "Insurers operating under the Cram\u00e9r-Lundberg risk model minimize ultimate ruin probability by dynamically adjusting preventive investments rather than relying on static allocations. This feedback control framework optimizes capital allocation by continuously adapting to surplus levels, altering both claim frequency and claim severity simultaneously.",
-            "When prevention targets only claim frequency, the optimal strategy collapses to a constant matching static benchmarks. However, simultaneous targeting of frequency and severity yields a state-dependent feedback map that converges to the adjustment coefficient maximizer under light-tailed distributions and large capital."
-          ],
-          "expanded": [
-            "Traditional actuarial ruin theory treats risk prevention as a static, predetermined expenditure fixed at the outset of an insurance contract. This paper replaces static prevention with a dynamic control problem within the classical Cram\u00e9r-Lundberg framework, allowing an insurer to allocate a fraction of premium income toward mitigation measures that suppress both the arrival rate and the magnitude of incoming claims over time.",
-            "The methodology formulates a stochastic control problem to minimize the ultimate probability of ruin, proving the existence of an admissible prevention strategy of feedback type. The authors analyze the associated Hamilton-Jacobi-Bellman equation, demonstrating the existence of a unique solution under appropriate boundary conditions for both single-variable and multi-variable prevention dynamics.",
-            "Quantitative results establish a structural dichotomy based on the scope of mitigation. When prevention impacts strictly claim frequency, the optimal control remains constant and yields an explicit analytical characterization identical to classical static optimization. When mitigation simultaneously suppresses claim severity and frequency, the optimal strategy becomes fully state-dependent.",
-            "For light-tailed claim size distributions at high capital reserves, the optimal feedback map asymptotically approaches the maximizer of the adjustment coefficient. Numerical simulations confirm that employing this state-dependent adjustment substantially depresses the probability of ruin compared to traditional static reserves and unoptimized baseline flows.",
-            "This framework eliminates the inefficiency of fixed safety loadings in insurance portfolios, enabling continuous risk-appetite calibration. It breaks standard assumptions of static capital requirements by demonstrating that optimal solvency requires active, capital-dependent feedback loops rather than passive reserve cushions."
-          ]
-        },
-        {
-          "id": "arxiv:2612.09863v1",
-          "headline": "Spectral pricing methods accelerate Parisian option valuation",
-          "domain": "Finance",
-          "source": "arXiv q-fin.PR",
-          "authors": "Andrey Itkin",
-          "url": "https://arxiv.org/abs/2612.09863v1",
-          "motif": "engraved geometric plate",
-          "brief": [
-            "Spectral methods resolve cumulative and consecutive European Parisian options under piecewise-constant local volatility by exploiting diffusion layering. Fourier transforms and multidomain Chebyshev approximation reduce cumulative contracts to banded spatial systems, while first-passage probability representations yield scalar Volterra equations for consecutive barriers.",
-            "The approach exhibits approximately second-order temporal convergence and permits computational reuse across strikes, durations, and maturities. Comparative tests against finite-difference and Markov chain implementations demonstrate substantial runtime advantages for consecutive contracts while maintaining equivalent pricing accuracy."
-          ],
-          "expanded": [
-            "Pricing path-dependent options such as Parisian contracts under realistic local volatility surfaces creates severe computational bottlenecks in standard finite-difference and Markov chain frameworks. The core problem involves tracking occupation times and first-passage events efficiently across multidimensional state spaces without incurring prohibitive scaling penalties for multiple strikes and maturities.",
-            "Andrey Itkin develops spectral constructions tailored to piecewise-constant local volatility in both price and time dimensions. For cumulative contracts, the method applies Fourier transformation in occupation time combined with multidomain Chebyshev approximation, reducing the governing pricing problem to a family of one-dimensional problems governed by banded spatial systems. For consecutive contracts, spectral representations of first-passage probabilities yield a scalar Volterra equation for the barrier value.",
-            "Rigorous mathematical analysis establishes a comparison principle and, under zero drift, proves the well-posedness of the Volterra equation, identifying its unique solution with the probabilistic barrier value. The analysis characterizes the leading square-root term at the onset of knockout and proves the regularity of the residual. The resulting numerical scheme, which treats the weakly singular kernel, achieves approximately second-order temporal convergence.",
-            "Because the spectral constructions decouple the spatial discretization from the payoff parameters, the framework permits direct computational reuse across varying strikes, Parisian durations, and expiration maturities. This structural property eliminates the redundant recalculations typical of traditional grid-based methods when pricing across an entire implied volatility surface.",
-            "These techniques break existing computational limits in exotic derivatives pricing, enabling real-time calibration and risk management for path-dependent structures that previously required massive parallel clusters. The mathematical reduction from high-dimensional partial differential equations to banded systems and scalar Volterra equations provides a template for solving other complex barrier and occupation-time path-dependent derivatives."
-          ]
-        },
-        {
-          "id": "hf:2612.16851",
-          "headline": "Planopolis Converts Top-Down Layouts Into Semantic Cities",
-          "domain": "AI",
-          "source": "arXiv / HF (29\u2191)",
-          "authors": "Sangoh Kim, Jinhyeok Choi, Soojong Jeon",
-          "url": "https://arxiv.org/abs/2612.16851",
-          "motif": "architectural blueprint engraving",
-          "brief": [
-            "Planopolis is a generative framework that constructs detailed 3D urban meshes directly from 2D semantic layouts and height maps. By using cascaded semantic conditioning, the system resolves spatial adherence failures typical of prior generative models.",
-            "The output meshes provide spatially aligned depth and semantic maps that condition downstream video diffusion models. This pipeline enables the generation of high-fidelity, text-controlled appearance walkthroughs along arbitrary camera trajectories."
-          ],
-          "expanded": [
-            "Generating realistic 3D urban environments from abstract top-down layouts has historically suffered from a trade-off between geometric detail and layout fidelity. Existing generative pipelines fail to preserve precise spatial arrangements while producing complex structural geometry, largely due to a lack of explicit semantic guidance during shape generation.",
-            "Planopolis addresses this via a pretrained 3D generative model enhanced with Cascaded Semantic Conditioning. The framework operates in stages: height-aware semantic distribution lifting guides sparse structure generation, while predicted voxel semantics govern subsequent shape generation and face semantic decoding.",
-            "Empirical evaluations demonstrate that Planopolis achieves state-of-the-art performance in layout adherence and structural coherence. The generated meshes maintain strict geometric fidelity to input maps while eliminating artifacts commonly found in intermediate representations.",
-            "By coupling 3D geometric generation with semantic video diffusion, the system produces temporally consistent appearance rendering along complex camera trajectories. This decouples geometry creation from texture synthesis while maintaining strict spatial alignment.",
-            "This capability enables scalable, automated generation of high-fidelity virtual urban environments for simulation, robotics training, and game development. It removes the bottleneck of manual 3D asset modeling for large-scale synthetic worlds."
-          ]
-        },
-        {
-          "id": "hf:2612.17336",
-          "headline": "Agentic framework edits video motion via point tracks",
-          "domain": "AI",
-          "source": "arXiv / HF (24\u2191)",
-          "authors": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee",
-          "url": "https://arxiv.org/abs/2612.17336",
-          "motif": "engraved mechanical gears",
-          "brief": [
-            "Instruction-based video editors fail to alter underlying physics and object trajectories while preserving background integrity. Existing generation models rely on ambiguous text prompts rather than explicit spatial constraints, causing systemic drift in unedited regions.",
-            "A newly introduced agentic framework combines programmatic vision tools with track-conditioned video-to-video synthesis. A coding agent measures source video motion into point tracks, computes target paths based on text prompts, and employs an iterative review loop to execute edits."
-          ],
-          "expanded": [
-            "Precise video editing requires modifying causal interactions and object trajectories without disrupting invariant scene elements. Current commercial models rely on text inference, which frequently results in structural collapse, temporal inconsistency, and inaccurate spatial relocation of targets.",
-            "The proposed methodology deploys a multi-stage agentic architecture utilizing computer vision tools to quantify source motion into dense point tracks. A dedicated coding agent translates textual modification prompts into explicit geometric target tracks, separating modified trajectories from preserved background tracks.",
-            "Experimental evaluations across physical events, object interactions, and character action modifications demonstrate significant performance gains. The track-conditioned generation model adheres strictly to the programmed coordinate shifts, sharply reducing pixel distortion and background hallucination relative to baseline architectures.",
-            "By shifting video editing from semantic text inference to explicit geometric trajectory programming, the system introduces determinism into generative media pipelines. Unchanged track preservation isolates interventions, preventing the catastrophic forgetting typical of end-to-end latent diffusion models.",
-            "This framework breaks reliance on brute-force text prompting for physical simulations in video generation. It enables programmatic manipulation of spatial-temporal data, establishing a reliable pathway for automated visual effects, sports analytics modification, and precise synthetic training data generation."
+            "Macroeconomic analysis of the postwar era has long suffered from fragmented national accounts and incompatible seasonal adjustments across borders. This database resolves the coverage gap by unifying historical quarterly GDP growth records into a single harmonized repository spanning nearly eight decades.",
+            "Methodology relies on direct extraction from primary national statistical agencies supplemented by verified international organization releases and academic back-casts. Every included series preserves explicit documentation of its underlying quarterly indicators and seasonal filtering techniques to ensure cross-country comparability.",
+            "The final matrix comprises 21,944 validated observations across 148 distinct economies starting from the second quarter of 1947 through projected figures for the third quarter of 2026. Coverage density scales significantly higher in post-1970 subsets, though core developed economies retain complete uninterrupted series from the late 1940s onward.",
+            "Standardized long-run panels eliminate the distortion introduced by mismatched business cycle dating and ad hoc interpolation methods. Cross-border contagion analysis and global output gap estimations can now be executed on consistent quarterly frequency bands rather than annualized aggregates.",
+            "This release deprecates legacy fragmented datasets and manual country-by-country data collection efforts. It enables high-frequency econometric testing of structural economic shifts, monetary policy lags, and long-horizon growth convergence models previously constrained by data availability."
           ]
         }
       ],
