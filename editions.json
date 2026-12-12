@@ -2664,6 +2664,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 12 26": {
+      "10AM": [
+        {
+          "id": "hf:2611.38678",
+          "headline": "Causal Self Forcing Outperforms Bidirectional Video Distillation",
+          "domain": "AI",
+          "source": "arXiv / HF (13\u2191)",
+          "authors": "Jingyang Ou, Ziheng Chen, Hongzhou Zhu",
+          "url": "https://arxiv.org/abs/2611.38678",
+          "motif": "engraved printing plate",
+          "brief": [
+            "Autoregressive video generation models suffer from architectural mismatch when distilled using bidirectional teachers. Causal teachers eliminate this structural friction but historically underperform due to error accumulation during multi-step sampling.",
+            "Causal Self Forcing bypasses this limitation by forcing the diffusion teacher to score student rollouts under heavily noised history contexts. This masks rollout drift and yields a few-step student surpassing its own multi-step teacher."
+          ],
+          "expanded": [
+            "Current few-step autoregressive video world models rely on Distribution Matching Distillation driven by bidirectional teachers. This creates an architectural mismatch with causal students. While causal teachers resolve this mismatch, they previously produced weaker students because error propagation during sampling was assumed to ruin the teacher's supervisory signal.",
+            "The authors challenge the premise that causal teacher sampling flaws must impair distillation. In Distribution Matching Distillation, the causal teacher does not generate full videos independently; it acts as a critic scoring student rollouts. The primary vector of degradation is the accumulation of errors under clean yet drifted evaluation contexts.",
+            "To eliminate this vulnerability, the authors introduce Causal Self Forcing using a Diffusion-Forcing teacher architecture built on the Wan2.2-5B framework. The mechanism evaluates student rollouts exclusively under heavily noised history contexts, which masks underlying trajectory errors rather than amplifying them during the scoring phase.",
+            "Empirical benchmarks demonstrate that the resulting few-step Causal Self Forcing student outperforms baseline distillations utilizing standard bidirectional or causal teachers. Crucially, the distilled model surpasses the absolute performance of its own multi-step teacher across standard evaluation metrics.",
+            "This methodology breaks the efficiency ceiling for minute-long video generation tasks. The distilled architecture achieves parity with or exceeds the output quality of substantially larger scale foundational world models, proving that teacher evaluation context noise mitigation is a critical vector for autoregressive compression."
+          ]
+        },
+        {
+          "id": "arxiv:2612.10372v1",
+          "headline": "Inventory resets lower fees but reduce profit in RFQ markets",
+          "domain": "Finance",
+          "source": "arXiv physics.soc-ph",
+          "authors": "Nalin Dhiman, Kritika Thakur",
+          "url": "https://arxiv.org/abs/2612.10372v1",
+          "motif": "merchant ledger and scales",
+          "brief": [
+            "Dealer inventory control links current market exposure directly to future quoting opportunities and execution costs. We model inventory as a controlled random walker and evaluate exchange resets through continuation values using a self-financing framework.",
+            "Conventional baseline controllers earn higher mean profit, while reset controllers successfully pay lower fees, carry lower squared inventory, reduce loading-exposure proxies, and improve tail risk outcomes at the fifth percentile."
+          ],
+          "expanded": [
+            "Inventory intervention strategies dictate how dealers manage risk and exposure across sequential quoting opportunities in request-for-quote markets. The fundamental trade-off exists between capturing immediate spread and maintaining operational flexibility for future trades.",
+            "We deploy a prospectively specified synthetic study utilizing an offline RFQ execution engine with equal tuning budgets, independent validation, two held-out opponent structures, and independent price and customer paths across multiple policy executions.",
+            "The conventional controller achieves a superior primary mean profit compared to the reset controller. However, the reset controller concurrently incurs lower transaction fees, maintains lower squared inventory and loading-exposure proxies, and yields a less negative descriptive fifth PnL percentile.",
+            "These findings indicate that apparent gains from reset interventions are heavily dependent on parameter selection and baseline exposure configurations. Isolating the intervention rule requires strict matching of predictive information, quote-price rules, and admissible inventory bands.",
+            "This reproducible benchmark framework enables researchers and practitioners to decouple true intervention performance from auxiliary advantages embedded within a broader trading policy, preventing misattribution of structural trading alpha."
+          ]
+        },
+        {
+          "id": "arxiv:2612.16306v1",
+          "headline": "Minimizing equity drawdown under constant default hazard",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Aleksandar Mijatovi\u0107, Martijn R. Pistorius, Dante Mata",
+          "url": "https://arxiv.org/abs/2612.16306v1",
+          "motif": "engraved skeleton hourglass",
+          "brief": [
+            "Small investors holding equities vulnerable to sudden default and structural gaps face a precise optimal stopping problem: minimizing the prophet's drawdown. By modeling pre-default log-prices as general spectrally negative L\u00e9vy processes with Poisson default intensities and random recovery values, the authors derive explicit solutions for optimal liquidation boundaries without relying on heuristic approximations.",
+            "The resulting computational algorithm ingests L\u00e9vy measure, volatility, and drift parameters to output exact exercise policies. This framework replaces traditional trailing-stop heuristics with mathematically rigorous thresholds that dynamically account for jump risks, pricing gaps, and sudden absorbing barriers."
+          ],
+          "expanded": [
+            "Equity holders face compounded structural hazards that standard pricing models frequently decouple: continuous volatility, discontinuous jump gaps, and binary default events. When a firm collapses, the asset value drops precipitously to a random recovery payout. Investors seeking to lock in gains before this terminal absorbing state must balance the opportunity cost of premature liquidation against the catastrophic risk of holding through a default event.",
+            "The paper formalizes this tension by defining the objective function as minimizing the prophet's drawdown, operationalized as the ratio of the ultimate historical peak price to the realized sale price at the exact moment of liquidation. The underlying pre-default asset dynamics are governed by a general spectrally negative L\u00e9vy process, capturing both smooth diffusive movements and downward jumps. Default arrives at a constant Poisson intensity, paying out a fractional recovery value upon impact.",
+            "Using stochastic optimal stopping theory and fluctuation theory for L\u00e9vy processes, the authors construct explicit analytical representations for the value function and the optimal exercise boundary. The resulting computational framework translates the underlying parameters\u2014drift, volatility, jump measure, and default intensity\u2014into concrete numerical liquidation thresholds. The algorithm is directly deployable across standard jump-diffusion and infinite-activity models.",
+            "These findings demonstrate that optimal exit thresholds cannot be approximated accurately by standard Gaussian diffusion models when jump risks are present. The inclusion of downward gaps forces the liquidation boundary lower in calm regimes while steepening the urgency to sell as volatility clusters or default intensities shift upward, altering the expected holding period distribution for risky assets.",
+            "This research eliminates ad-hoc risk management heuristics in retail and institutional execution algorithms. By providing a closed-form computational route for exit timing under jump-default constraints, it enables automated trading systems and risk engines to price tail-risk liquidation dynamically, shifting portfolio defense from reactive stop-losses to deterministic terminal optimization."
+          ]
+        },
+        {
+          "id": "arxiv:2612.16151v1",
+          "headline": "Robust optimization framework for uncertain diffusion markets",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Jaehyun Kim, Hoi Ying Wong",
+          "url": "https://arxiv.org/abs/2612.16151v1",
+          "motif": "monochrome engraving ledger",
+          "brief": [
+            "A unified mathematical framework resolves robust stochastic optimization problems under nondominated model uncertainty within diffusion markets. The formulation simultaneously accommodates regular controls, singular controls, stopping decisions, and complex path-dependent constraints.",
+            "Derivation of the robust value identifies an explicit saddle point linking optimal market strategies directly to worst-case probability laws. Aggregation properties hold under either the Continuum Hypothesis or standard c\u00e0dl\u00e0g volatility assumptions, yielding concrete applications in shortfall-averse consumption and portfolio choice."
+          ],
+          "expanded": [
+            "Financial modeling under ambiguity requires pricing mechanisms and portfolio optimization rules that survive worst-case probability distributions rather than relying on a single baseline measure. This research establishes a comprehensive mathematical structure for robust stochastic control in diffusion markets featuring nondominated model uncertainty, bridging the gap between static ambiguity aversion and dynamic execution.",
+            "The methodology constructs a general framework handling regular and singular controls alongside optimal stopping times and path-dependent objectives. By leveraging advanced measure-theoretic aggregation techniques, the authors establish the existence of saddle points under explicit technical conditions, specifically utilizing either the Continuum Hypothesis or c\u00e0dl\u00e0g volatility constraints to ensure mathematical tractability.",
+            "Core findings characterize the exact saddle point consisting of an optimal agent strategy paired with a worst-case probability law. This dual characterization translates into explicit verification theorems applicable to consumption and investment problems incorporating explicit shortfall aversion, both with and without exponential discounting.",
+            "These results imply that standard risk-neutral or expected utility models systematically underestimate tail risk when volatility itself is misspecified. The framework forces asset managers and risk architects to price worst-case paths dynamically, altering hedging boundaries and capital reserve requirements across path-dependent derivative portfolios.",
+            "Ultimately, this architecture breaks the reliance on simplified prior-free or single-prior Gaussian assumptions in algorithmic trading and portfolio construction. It enables rigorous valuation models for institutional investors operating under severe structural uncertainty, closing a critical theoretical gap in modern quantitative finance."
+          ]
+        },
+        {
+          "id": "arxiv:2612.10829v1",
+          "headline": "Dynamic prevention algorithms lower insurer ruin probability",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Jonathan Klinge, Maren Diane Schmeck",
+          "url": "https://arxiv.org/abs/2612.10829v1",
+          "motif": "engraved ledger book",
+          "brief": [
+            "Insurers operating under the Cram\u00e9r-Lundberg risk model minimize ultimate ruin probability by dynamically adjusting preventive investments rather than relying on static allocations. This feedback control framework optimizes capital allocation by continuously adapting to surplus levels, altering both claim frequency and claim severity simultaneously.",
+            "When prevention targets only claim frequency, the optimal strategy collapses to a constant matching static benchmarks. However, simultaneous targeting of frequency and severity yields a state-dependent feedback map that converges to the adjustment coefficient maximizer under light-tailed distributions and large capital."
+          ],
+          "expanded": [
+            "Traditional actuarial ruin theory treats risk prevention as a static, predetermined expenditure fixed at the outset of an insurance contract. This paper replaces static prevention with a dynamic control problem within the classical Cram\u00e9r-Lundberg framework, allowing an insurer to allocate a fraction of premium income toward mitigation measures that suppress both the arrival rate and the magnitude of incoming claims over time.",
+            "The methodology formulates a stochastic control problem to minimize the ultimate probability of ruin, proving the existence of an admissible prevention strategy of feedback type. The authors analyze the associated Hamilton-Jacobi-Bellman equation, demonstrating the existence of a unique solution under appropriate boundary conditions for both single-variable and multi-variable prevention dynamics.",
+            "Quantitative results establish a structural dichotomy based on the scope of mitigation. When prevention impacts strictly claim frequency, the optimal control remains constant and yields an explicit analytical characterization identical to classical static optimization. When mitigation simultaneously suppresses claim severity and frequency, the optimal strategy becomes fully state-dependent.",
+            "For light-tailed claim size distributions at high capital reserves, the optimal feedback map asymptotically approaches the maximizer of the adjustment coefficient. Numerical simulations confirm that employing this state-dependent adjustment substantially depresses the probability of ruin compared to traditional static reserves and unoptimized baseline flows.",
+            "This framework eliminates the inefficiency of fixed safety loadings in insurance portfolios, enabling continuous risk-appetite calibration. It breaks standard assumptions of static capital requirements by demonstrating that optimal solvency requires active, capital-dependent feedback loops rather than passive reserve cushions."
+          ]
+        },
+        {
+          "id": "arxiv:2612.09863v1",
+          "headline": "Spectral pricing methods accelerate Parisian option valuation",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PR",
+          "authors": "Andrey Itkin",
+          "url": "https://arxiv.org/abs/2612.09863v1",
+          "motif": "engraved geometric plate",
+          "brief": [
+            "Spectral methods resolve cumulative and consecutive European Parisian options under piecewise-constant local volatility by exploiting diffusion layering. Fourier transforms and multidomain Chebyshev approximation reduce cumulative contracts to banded spatial systems, while first-passage probability representations yield scalar Volterra equations for consecutive barriers.",
+            "The approach exhibits approximately second-order temporal convergence and permits computational reuse across strikes, durations, and maturities. Comparative tests against finite-difference and Markov chain implementations demonstrate substantial runtime advantages for consecutive contracts while maintaining equivalent pricing accuracy."
+          ],
+          "expanded": [
+            "Pricing path-dependent options such as Parisian contracts under realistic local volatility surfaces creates severe computational bottlenecks in standard finite-difference and Markov chain frameworks. The core problem involves tracking occupation times and first-passage events efficiently across multidimensional state spaces without incurring prohibitive scaling penalties for multiple strikes and maturities.",
+            "Andrey Itkin develops spectral constructions tailored to piecewise-constant local volatility in both price and time dimensions. For cumulative contracts, the method applies Fourier transformation in occupation time combined with multidomain Chebyshev approximation, reducing the governing pricing problem to a family of one-dimensional problems governed by banded spatial systems. For consecutive contracts, spectral representations of first-passage probabilities yield a scalar Volterra equation for the barrier value.",
+            "Rigorous mathematical analysis establishes a comparison principle and, under zero drift, proves the well-posedness of the Volterra equation, identifying its unique solution with the probabilistic barrier value. The analysis characterizes the leading square-root term at the onset of knockout and proves the regularity of the residual. The resulting numerical scheme, which treats the weakly singular kernel, achieves approximately second-order temporal convergence.",
+            "Because the spectral constructions decouple the spatial discretization from the payoff parameters, the framework permits direct computational reuse across varying strikes, Parisian durations, and expiration maturities. This structural property eliminates the redundant recalculations typical of traditional grid-based methods when pricing across an entire implied volatility surface.",
+            "These techniques break existing computational limits in exotic derivatives pricing, enabling real-time calibration and risk management for path-dependent structures that previously required massive parallel clusters. The mathematical reduction from high-dimensional partial differential equations to banded systems and scalar Volterra equations provides a template for solving other complex barrier and occupation-time path-dependent derivatives."
+          ]
+        },
+        {
+          "id": "hf:2612.16851",
+          "headline": "Planopolis Converts Top-Down Layouts Into Semantic Cities",
+          "domain": "AI",
+          "source": "arXiv / HF (29\u2191)",
+          "authors": "Sangoh Kim, Jinhyeok Choi, Soojong Jeon",
+          "url": "https://arxiv.org/abs/2612.16851",
+          "motif": "architectural blueprint engraving",
+          "brief": [
+            "Planopolis is a generative framework that constructs detailed 3D urban meshes directly from 2D semantic layouts and height maps. By using cascaded semantic conditioning, the system resolves spatial adherence failures typical of prior generative models.",
+            "The output meshes provide spatially aligned depth and semantic maps that condition downstream video diffusion models. This pipeline enables the generation of high-fidelity, text-controlled appearance walkthroughs along arbitrary camera trajectories."
+          ],
+          "expanded": [
+            "Generating realistic 3D urban environments from abstract top-down layouts has historically suffered from a trade-off between geometric detail and layout fidelity. Existing generative pipelines fail to preserve precise spatial arrangements while producing complex structural geometry, largely due to a lack of explicit semantic guidance during shape generation.",
+            "Planopolis addresses this via a pretrained 3D generative model enhanced with Cascaded Semantic Conditioning. The framework operates in stages: height-aware semantic distribution lifting guides sparse structure generation, while predicted voxel semantics govern subsequent shape generation and face semantic decoding.",
+            "Empirical evaluations demonstrate that Planopolis achieves state-of-the-art performance in layout adherence and structural coherence. The generated meshes maintain strict geometric fidelity to input maps while eliminating artifacts commonly found in intermediate representations.",
+            "By coupling 3D geometric generation with semantic video diffusion, the system produces temporally consistent appearance rendering along complex camera trajectories. This decouples geometry creation from texture synthesis while maintaining strict spatial alignment.",
+            "This capability enables scalable, automated generation of high-fidelity virtual urban environments for simulation, robotics training, and game development. It removes the bottleneck of manual 3D asset modeling for large-scale synthetic worlds."
+          ]
+        },
+        {
+          "id": "hf:2612.17336",
+          "headline": "Agentic framework edits video motion via point tracks",
+          "domain": "AI",
+          "source": "arXiv / HF (24\u2191)",
+          "authors": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee",
+          "url": "https://arxiv.org/abs/2612.17336",
+          "motif": "engraved mechanical gears",
+          "brief": [
+            "Instruction-based video editors fail to alter underlying physics and object trajectories while preserving background integrity. Existing generation models rely on ambiguous text prompts rather than explicit spatial constraints, causing systemic drift in unedited regions.",
+            "A newly introduced agentic framework combines programmatic vision tools with track-conditioned video-to-video synthesis. A coding agent measures source video motion into point tracks, computes target paths based on text prompts, and employs an iterative review loop to execute edits."
+          ],
+          "expanded": [
+            "Precise video editing requires modifying causal interactions and object trajectories without disrupting invariant scene elements. Current commercial models rely on text inference, which frequently results in structural collapse, temporal inconsistency, and inaccurate spatial relocation of targets.",
+            "The proposed methodology deploys a multi-stage agentic architecture utilizing computer vision tools to quantify source motion into dense point tracks. A dedicated coding agent translates textual modification prompts into explicit geometric target tracks, separating modified trajectories from preserved background tracks.",
+            "Experimental evaluations across physical events, object interactions, and character action modifications demonstrate significant performance gains. The track-conditioned generation model adheres strictly to the programmed coordinate shifts, sharply reducing pixel distortion and background hallucination relative to baseline architectures.",
+            "By shifting video editing from semantic text inference to explicit geometric trajectory programming, the system introduces determinism into generative media pipelines. Unchanged track preservation isolates interventions, preventing the catastrophic forgetting typical of end-to-end latent diffusion models.",
+            "This framework breaks reliance on brute-force text prompting for physical simulations in video generation. It enables programmatic manipulation of spatial-temporal data, establishing a reliable pathway for automated visual effects, sports analytics modification, and precise synthetic training data generation."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
