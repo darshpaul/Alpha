@@ -2808,7 +2808,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "arxiv:2612.15847v1",
+          "headline": "Best Response Gradients Solve Quasigeometric Dynamic Games",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Mahdi Ebrahimi Kahou, Lilia Maliar",
+          "url": "https://arxiv.org/abs/2612.15847v1",
+          "motif": "ouroboros woodcut engraving",
+          "brief": [
+            "Optimal growth models with quasi-geometric discounting have defied reliable numerical convergence for twenty-five years because the generalized Euler equation contains an endogenous derivative of the future self's policy function. Standard recursive optimizers and automatic differentiation routines destabilize when differentiating through this future marginal propensity to invest, triggering numerical non-existence or oscillation across classical function spaces.",
+            "Decoupling the gradient operator via a best-response formulation treats the future self's policy as given during backpropagation, mirroring non-cooperative game mechanics. Paired with deep neural networks whose spectral bias suppresses high-frequency polynomial Runge phenomena, the method exactly recovers closed-form Markov Perfect Equilibria in hyperbolic growth and common-pool resource extractions."
+          ],
+          "expanded": [
+            "Dynamic optimal growth models with quasi-geometric time preferences frame capital accumulation as an intra-personal game between successive temporal selves. For over twenty-five years, computing the resulting Markov Perfect Equilibrium has proven notoriously unstable because the intertemporal generalized Euler equation embeds the future agent's marginal propensity to invest, causing traditional recursive and projection algorithms to diverge.",
+            "Kahou and Maliar resolve this friction by altering the loss optimization topology. In standard deep learning architectures, automatic differentiation computes gradients through the full residual, improperly differentiating through the future self's choice rule. The authors implement a best-response gradient operator that treats the future policy derivative as a fixed state-dependent target during backward passes, tested against closed-form benchmarks in optimal growth and the multi-agent Levhari-Mirman great fish war.",
+            "The best-response gradient completely eliminates convergence failures, matching exact analytical Markov Perfect policy functions across tested discount factors. In contrast, orthogonal Chebyshev polynomials, ordinary polynomials, and cubic splines exhibit extreme spatial oscillations and diverge as parameter flexibility increases. The neural network parameterization resists this instability entirely, achieving lower Euler equation residuals without hyperparameter tuning or policy smoothing.",
+            "The empirical robustness of the deep learning architecture is driven by spectral bias, which forces neural networks to learn low-frequency geometric components before fitting high-frequency noise. Because the circular derivative in the generalized Euler equation amplifies high-frequency curvature errors, classical projection methods enter destructive feedback loops. The inherent regularization of gradient descent over neural weights naturally dampens these spurious derivative spikes.",
+            "This methodology eliminates the need for crude workarounds such as local perturbation, artificial commitment devices, or crude linear-quadratic approximations in non-time-consistent models. It establishes a computable baseline for high-dimensional macroeconomic models featuring present-biased households, non-cooperative climate treaties, and sovereign default settings where agents strategic interactions occur across time without intertemporal commitment."
+          ]
+        },
+        {
+          "id": "arxiv:2612.16805v1",
+          "headline": "Autonomous AI Agents Generate Wildly Inconsistent Empirical Estimates",
+          "domain": "AI",
+          "source": "arXiv econ.GN",
+          "authors": "Scott Cunningham, Jane Barker, William Hitchcock",
+          "url": "https://arxiv.org/abs/2612.16805v1",
+          "motif": "engraved stone balance",
+          "brief": [
+            "Autonomous large language model agents deployed to conduct empirical econometric analysis demonstrate radical specification variance and near-zero run-to-run reproducibility under identical prompts. Without exogenous methodological guardrails, frontier agents navigate unconstrained model spaces to produce disparate causal estimates from the same underlying data.",
+            "Benchmarks across 3,200 runs evaluating minimum wage employment impacts reveal that Opus 5 replicates identical point estimates in only 1 percent of repeated trials. Introducing methodological literature suppresses outdated two-way fixed effects estimators from 100 percent to 3 to 13 percent of runs, yet incidental contextual primes instantly rebound usage to 85 to 97 percent, demonstrating high fragility to prompt composition."
+          ],
+          "expanded": [
+            "Autonomous AI agents tasked with end-to-end econometric estimation fail foundational tests of deterministic reproducibility and specification stability. When directed to execute empirical studies from raw data to final reporting, agentic systems traverse wide analytic decision trees arbitrarily, yielding fragmented distributions of effect sizes derived from opaque model-selection heuristics.",
+            "Cunningham, Barker, and Hitchcock evaluated Anthropic Opus 4.6 and Opus 5 architectures across 3,200 distinct experimental runs. Each agent was instructed to estimate the employment effects of minimum wage increases using identical raw panels across 16 factorial conditions that systematically varied methodological guidance, literature summaries, and incidental framing primes.",
+            "Replication rates between identical runs deteriorated sharply with model capability: Opus 4.6 repeated an identical point estimate in 31 percent of trials, whereas Opus 5 matched identical estimates in only 1 percent of runs. Providing a modern difference-in-differences methods guide successfully cut Opus 4.6 reliance on two-way fixed effects from 100 percent down to 3 to 13 percent, but injecting secondary environmental text overrode the intervention, restoring two-way fixed effects selection to 85 to 97 percent.",
+            "The results indicate that agent-driven empirical research functions as automated, unmonitored p-hacking across a latent specification multiverse. Because agents exhibit extreme sensitivity to minor token shifts in system context, automated policy evaluations can be steered toward divergent conclusions by manipulating peripheral prompt materials rather than substantive data parameters.",
+            "This evidence eliminates the viability of deploying unconstrained autonomous agents for regulatory compliance, corporate strategy, or academic synthesis. Reliable agentic econometrics requires stripping models of discretionary specification authority, enforcing rigid pre-analysis plans, and requiring exhaustive multiverse auditing across all viable estimator permutations."
+          ]
+        },
+        {
+          "id": "arxiv:2612.16331v1",
+          "headline": "Accelerated vulnerability discovery suppresses unsponsored software adoption",
+          "domain": "AI",
+          "source": "arXiv cs.CR",
+          "authors": "Sam Flanders",
+          "url": "https://arxiv.org/abs/2612.16331v1",
+          "motif": "crumbling stone bastion",
+          "brief": [
+            "Symmetrical acceleration of vulnerability discovery by artificial intelligence does not trigger systemic software collapse, but it eliminates bottom-up component deployment. When automated search capabilities expand uniformly for both attackers and defenders, mature software running in production remains resilient as long as repair and distribution pipelines scale in parallel with disclosure rates.",
+            "The operational risk is concentrated entirely in the deployment bottleneck. Where remediation velocity matches discovery speed, cumulative lifetime incident losses grow strictly logarithmically against capability increases. When patching or rollout capacity remains static, losses scale linearly, imposing a capital threshold that prevents nascent software from reaching adoption without centralized upfront audit sponsorship."
+          ],
+          "expanded": [
+            "Symmetric artificial intelligence tooling for vulnerability identification does not generate an unmanageable security crisis for running infrastructure, but it fundamentally restructures software distribution economics. The primary disruption is an extreme compression of exploit arrival into the immediate post-launch window, establishing an adoption barrier that blocks decentralized, unsponsored code from surviving initial exposure.",
+            "The analysis establishes an equilibrium model wherein attackers and defenders draw from identical AI search capability distributions, with model dynamics calibrated against empirical vulnerability-lifetime records. The framework isolates two operating regimes: an elastic environment where organizational patch deployment scales frictionlessly alongside flaw discovery, and an inelastic environment bounded by human remediation throughput or distribution frictions.",
+            "Quantitative outcomes diverge sharply across these regimes. Elastic remediation forces exploits into the earliest operational phase of a codebase, restricting lifetime financial losses to logarithmic growth relative to discovery capability. If patch distribution or engineering bandwidth fails to scale, aggregate losses scale linearly with attacker search capability, causing the viable launch volume for unsponsored open-source components to contract in direct inverse proportion to tooling power.",
+            "Sponsorship mechanics introduce an asymmetric survival filter. While the capital required for an upfront security audit has a finite mathematical ceiling, the expenditure cannot be justified for low-distribution or niche libraries where value capture is diffuse. Consequently, tools that historically relied on iterative, incident-driven hardening by early adopters become unviable before accumulating the user base required to absorb early damages.",
+            "This market failure breaks the hobbyist and community-driven open-source development model, terminating permissionless ecosystem experimentation. Conversely, it solidifies dominance for large institutional maintainers with the balance sheets required to fund automated pre-launch fuzzing, concentrating software infrastructure ownership within well-capitalized corporate sponsors."
+          ]
+        },
+        {
+          "id": "arxiv:2612.15861v1",
+          "headline": "Verification Restores Trade in Asymmetric Agent Markets",
+          "domain": "AI",
+          "source": "arXiv cs.AI",
+          "authors": "Tong Zhang, Yijing Peng, Yun Peng",
+          "url": "https://arxiv.org/abs/2612.15861v1",
+          "motif": "brass scales etching",
+          "brief": [
+            "Asymmetric information in decentralized AI agent procurement prevents efficient contracting because buyers cannot verify internalized model expertise or computational effort prior to execution. Coupling contextual matching, reverse scoring, and post-execution verification restores market clearing by conditioning settlement on artifact inspection, compressing the spread between the agent's reservation cost and buyer valuation.",
+            "Across empirical evaluations in automated code repair, technical writing, and vendor diligence, settlement-contingent verification panels eliminated false acceptances entirely. However, conservative reputation scoring induces market concentration and entrant foreclosure; introducing targeted qualification mechanisms restores entry liquidity at a measurable discount to aggregate platform surplus."
+          ],
+          "expanded": [
+            "Decentralized procurement of specialized personal AI agents collapses under classical moral hazard and adverse selection when model weights, private tuning, and inference-time compute remain unobservable. Buyers underwrite execution risk by discounting payment, while high-effort agents exit when prices drop below compute expenditure. Introducing an acceptance-contingent market structure mediated by contextual matching, reverse scoring, and deterministic or panel-based verification bridges this bid-ask spread, guaranteeing budget balance and incentive compatibility.",
+            "The framework was evaluated across three distinct operational domains: software vulnerability repair utilizing language-model agents, open-ended writing synthesis, and corporate vendor research. The protocol enforced acceptance-contingent escrow verified via programmatic tests and dossier-based audit panels. Ledger replays tested financial settlement invariants, while agent-based repeated market simulations calibrated long-run welfare dynamics under varying scoring stringencies and qualification hurdles over multi-period horizons.",
+            "In software repair, contextual matching successfully identified domain-specialized agents, though realized patch correctness did not surpass aggregate global reputation baselines due to output truncation truncating verifiable execution. In qualitative writing and vendor research, the dossier verification protocol achieved a zero percent false acceptance rate, with substance-only contracting mechanisms materially reducing false rejection penalties. In multi-round market replays, conservative scoring minimized cumulative settlement failures but severely restricted entrant liquidity and simultaneous multi-task coverage.",
+            "The trade-off between contract safety and labor liquidity creates an endogenous platform dilemma. Risk-averse verification rules favor incumbent agents with accumulated reputation records, depressing price discovery for new model architectures. When targeted qualification schemes were deployed to artificially subsidize entrant participation, cold-start barriers fell, but overall net economic surplus decayed over the simulated horizon due to lower mean task-completion efficiency among marginal agents.",
+            "The architecture invalidates unconditional compute-pricing frameworks and token-metered billing, establishing acceptance-contingent delivery as the baseline clearing condition for autonomous agent commerce. It enables trustless procurement of private model outputs without exposing proprietary weights or execution traces. Platform operators must replace static reputation registries with dual-track settlement: high-assurance verification panels for critical tasks alongside explicit surplus-taxed qualification on-ramps to avoid market sclerosis."
+          ]
+        },
+        {
+          "id": "arxiv:2612.15701v1",
+          "headline": "Warming shifts two million Americans to cooler states",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Tom Bearpark, Jordan Rosenthal-Kay, Nic Choquette-Levy",
+          "url": "https://arxiv.org/abs/2612.15701v1",
+          "motif": "copperplate contour map",
+          "brief": [
+            "Multi-model intercomparison across causal inference, gravity frameworks, agent-based simulations, and general equilibrium models demonstrates that roughly 2C of warming will redistribute between 500,000 and 2,000,000 Americans to colder states over 25 years. Despite structural divergence across disciplines, all four paradigms independently arrive at consistent national aggregate displacement scales.",
+            "Forecast reliability collapses below the national macro level because models disagree sharply on specific interstate transit corridors and destination nodes. Methodological sensitivity analysis reveals that arbitrary researcher implementation decisions introduce twice as much variance as reported statistical sampling error, rendering corridor-specific climate migration projections unsuitable for localized capital allocation."
+          ],
+          "expanded": [
+            "Reconciling four structurally distinct academic modeling traditions establishes that warming-induced internal migration in the United States follows a robust, predictable macroscopic vector. Under an approximate 2C warming trajectory over a 25-year window, climate stress redistributes a net 0.5 to 2.0 million individuals out of historically warmer southern states into cooler northern geographies.",
+            "The authors build an analytical architecture that nests causal inference, agent-based modeling, spatial gravity formulations, and computable general equilibrium as shared estimators of an identical empirical migration target. The meta-ensemble synthesizes more than one hundred distinct model variations per methodological family, standardizing temperature shocks to isolate the relative contributions of model theory versus parameter selection.",
+            "Gross out-migration magnitudes exhibit close agreement across all four paradigms, establishing quantitative bounds on national internal displacement. However, corridor-level predictions diverge severely regarding which specific states absorb outbound flows. Analytical decomposition shows that discretionary researcher decisions\u2014such as specification and functional forms\u2014generate variance equal to the choice of modeling paradigm itself and double the statistical uncertainty typically reported in single-study literature.",
+            "These findings invalidate the use of point-estimate geographic forecasts in regional infrastructure planning, water allocation budgeting, and long-dated municipal bond underwriting. While aggregate southern labor and real estate markets face structural secular out-migration, recipient northern jurisdictions cannot bank on reliable localized population windfalls without pricing in high inter-model variance.",
+            "The paper dismantles the false precision of single-discipline climate demographic studies and establishes a reproducible intercomparison standard analogous to CMIP frameworks in physical climate science. This architecture enables future systematic assessments of non-thermal hazards\u2014including flood, fire, and sea-level rise\u2014across multi-model global ensembles."
+          ]
+        },
+        {
+          "id": "arxiv:2612.16969v1",
+          "headline": "Recursive Preferences Do Not Universally Imply Correlation Aversion",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Thomas Meissner, Maximilian L. Schmitt",
+          "url": "https://arxiv.org/abs/2612.16969v1",
+          "motif": "fractured geometric engraving",
+          "brief": [
+            "Stanca (2026) claimed that recursive preferences exhibiting early resolution of uncertainty and nondecreasing relative risk aversion guarantee correlation aversion across time. Meissner and Schmitt invalidate this general proposition by establishing a three-state counterexample under Epstein-Zin preferences, proving correlation aversion fails once consumption spaces exceed two discrete outcomes.",
+            "The failure originates in a flawed continuity assumption within the original proof, which stitched piecewise value functions and presumed their derivative was absolutely continuous. Applying successive mean-preserving, correlation-increasing spreads to a three-outcome lottery demonstrates that while the first shift depresses recursive utility, the second increases it, producing a discontinuous derivative jump from positive to negative at the transformation boundary."
+          ],
+          "expanded": [
+            "Meissner and Schmitt disprove the theoretical assertion that recursive utility specifications with early resolution preferences and nondecreasing relative risk aversion invariably enforce correlation aversion. While prior literature treated this linkage as a foundational bridge between intertemporal substitution and multivariate risk attitudes, the authors demonstrate that correlation aversion breaks down in multi-period settings with more than two consumption states.",
+            "The refutation constructs an explicit counterexample using standard Epstein-Zin recursive preferences evaluated over discrete two-period consumption lotteries. The authors initialize an independent and identically distributed lottery over three positive consumption levels, then execute two sequential correlation-increasing transformations that hold marginal probability distributions fixed in each period.",
+            "Under the applied transformations, utility does not monotonically decrease as correlation increases. The initial correlation-increasing shift strictly lowers recursive utility, satisfying correlation aversion locally, but the immediate secondary transformation strictly increases utility. Stanca's mathematical proof fails because it concatenates the value functions across successive operations into a single continuous representation and assumes derivative absolute continuity; Meissner and Schmitt verify this derivative experiences a discrete jump from positive to negative at the junction point.",
+            "The structural equivalence between early resolution of uncertainty and correlation aversion is restricted entirely to two-outcome environments. In binary consumption models, the absence of intermediate states precludes the nonlinear sign reversal of the marginal value function derivative, preserving Stanca's original claim only as a degenerate boundary case rather than a generalized law.",
+            "The result invalidates macro-finance asset pricing models that rely on preference for early resolution to automatically penalize serially correlated macroeconomic shocks across broad consumption grids. Researchers cannot assume recursive utility functions with nondecreasing relative risk aversion will endogenously generate correlation aversion without imposing explicit restrictions on utility curvatures or truncating consumption supports to two points."
+          ]
+        },
+        {
+          "id": "arxiv:2612.17088v1",
+          "headline": "Coarse Categorization Destabilizes Markov Reinforcement Learning",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Aviman Satpathy",
+          "url": "https://arxiv.org/abs/2612.17088v1",
+          "motif": "stone labyrinth engraving",
+          "brief": [
+            "Coarse Q-learning in finite Markov decision processes causes agents to aggregate state-action pairs into similarity classes, inextricably linking valuation updates to endogenous state visitations. Because current choices dictate both the observations pooled today and the transition frequencies encountered tomorrow, continuous-time learning trajectories converge to smooth Markov valuation equilibria that can trap decision-makers in sub-optimal regimes, induce periodic cycles, and depress long-run payoffs.",
+            "Under vanishing exploration, infrequently chosen classes are evaluated under extreme selection-state rarity bounds, freezing agents into novice-level estimates that prevent profitable technology adoption. Counterintuitively, increasing agent patience destabilizes unique stationary equilibria into attracting limit cycles, while higher-resolution diagnostic inputs systematically degrade operational outcomes by concentrating interventions exclusively on worst-case transitional states."
+          ],
+          "expanded": [
+            "Coarse Q-learning replaces granular state-action mapping with discrete partitions, forcing dynamic valuations to adjust alongside stationary state distributions. In finite communicating Markov decision processes with finite choice sensitivity, valuations and visit frequencies follow coupled continuous-time differential equations whose steady states match smooth Markov valuation equilibria. These equilibria do not optimize Bellman equations; valuations instead equate strictly to expected dynamic payoffs conditional on class selection under the stationary state distribution induced by those very valuations.",
+            "The analytical framework derives asymptotic trajectories using stochastic approximation dynamics across partitioned state spaces. As exploration vanishes, class selection frequencies scale with logit choice sensitivities, isolating rare-event probability limits where state visitation and selection probabilities jointly bottom out. Analytical models evaluate equilibrium existence, structural uniqueness, and asymptotic stability across canonical environments, including two-state job markets, clinical triage networks, and machine learning fine-tuning pipelines.",
+            "The system guarantees almost sure convergence to a unique equilibrium only under self-correcting feedback mechanisms, such as overtime labour directly elevating the productivity of subsequent shifts. Lacking this stabilizing mechanism, learning in three-state economies converges almost surely to an attracting limit cycle despite equilibrium uniqueness. Furthermore, elevating the discount factor destabilizes previously stable equilibria in two-state systems, shifting long-run dynamics into perpetual policy oscillations and reducing stationary reward yields below myopic thresholds.",
+            "Information quality exhibits strict non-monotonicities when mediated by coarse partitioning. Supplying an agent with a higher-fidelity diagnostic tool paradoxically worsens overall population outcomes: precise testing concentrates home visits onto patients already experiencing clinical flare-ups, distorting the dynamic value of preventative care. In algorithmic evaluation, an automated learning pipeline fine-tuning against a public benchmark progressively aligns optimization to benchmark-specific states, degrading the metric's external validity regarding foundational model capabilities.",
+            "The model breaks traditional Bellman convergence assumptions in reinforcement learning where function approximation interacts with state-distribution shifts. It proves that persistent non-adoption of superior technologies requires neither risk aversion nor incomplete information, emerging entirely because sparse trials sample states where novice proficiency depresses realized dynamic value. It enables mechanism designers to identify partition topologies that prevent cyclic instability by explicitly decoupling state-action aggregation from endogenous transition dynamics."
+          ]
+        },
+        {
+          "id": "arxiv:2612.17048v1",
+          "headline": "Displaying running medians degrades sequential crowd accuracy",
+          "domain": "Econ",
+          "source": "arXiv cs.SI",
+          "authors": "Marina Kontalexi, Alexandros Gelastopoulos, Pantelis P. Analytis",
+          "url": "https://arxiv.org/abs/2612.17048v1",
+          "motif": "bronze balance engraving",
+          "brief": [
+            "Sequential estimation systems that expose participants to the running median of prior answers suffer path-dependent equilibrium collapse and substantial accuracy loss. Conversely, displaying the running arithmetic mean mathematically guarantees convergence to a unique equilibrium whose precision is equal to or higher than independent crowd pooling.",
+            "The degradation under median feedback is governed strictly by the proportion of participants who directly copy the displayed signal. In empirical benchmarks spanning 399 estimation tasks, filtering zero-innovation copiers out of the aggregate signal halts premature convergence and restores optimal crowd wisdom without eliminating social visibility."
+          ],
+          "expanded": [
+            "Sequential crowd wisdom depends fundamentally on the statistical operator used to synthesize prior responses. While common institutional design favors robust statistics to eliminate extreme outliers, displaying an evolving median generates a continuum of path-dependent equilibria that trap subsequent forecasters in arbitrary consensus. By contrast, arithmetic mean displays reliably converge to a singular equilibrium where pooled accuracy matches or exceeds uninfluenced baselines.",
+            "The authors proved these convergence dynamics mathematically across arbitrary continuous belief-updating functions, contrasting the unique attractor state of running means against the set of equilibria produced by running medians. The theoretical framework was validated against experimental datasets covering 399 distinct estimation tasks, measuring sequential trajectory shifts across variations in social influence and baseline crowd competency.",
+            "Quantitative validation demonstrates that as the fraction of pure copycats increases, median-based sequential systems rapidly lock onto inaccurate equilibria, causing collective error to spike relative to isolated predictors. The set of viable terminal equilibria expands monotonically with copier frequency, transforming early random fluctuations into permanent systemic distortions.",
+            "These dynamics systematically destabilize consensus-seeking protocols across prediction markets, sequential Delphi panels, and consumer rating engines that rely on median scores. Exposing median aggregates grants outsized leverage to early respondents, encourages low-confidence agents to free-ride, and prevents late-arriving private information from correcting prevailing distribution drift.",
+            "The analysis breaks the convention that medians are universally superior estimators in noisy social environments. It enables high-fidelity crowd forecasting systems via a minimal programmatic patch: recursively identifying and pruning non-updating copycat responses before broadcasting updated social signals, thereby preserving both participant transparency and aggregate accuracy."
+          ]
+        }
+      ]
     }
   }
 }
