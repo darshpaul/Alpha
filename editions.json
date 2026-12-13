@@ -2970,6 +2970,91 @@
           ]
         }
       ]
+    },
+    "12 13 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.17162",
+          "headline": "Unified State Diffusion Synchronizes Multi View World Models",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Guian Fang, Dongyue Lu, Shengju Qian",
+          "url": "https://arxiv.org/abs/2612.17162",
+          "motif": "clockwork mechanism engraving",
+          "brief": [
+            "Multiplayer generative world models suffer from spatial desynchronization and physics drift across viewpoints when relying on implicit latent features or decoupled physics engines. DONK resolves this divergence by integrating multi-view video synthesis with explicit entity states into a unified diffusion network, representing discrete game objects as dedicated tokens within a shared state sequence.",
+            "By combining shared-state diffusion with flow-map distillation and on-policy distribution matching, the architecture achieves single-step, real-time rollout generation. The tightly coupled formulation maintains cross-view spatial coherence across four simultaneous viewpoints over extended trajectories, while enabling runtime readout and deterministic modification of physical entities across all visual feeds."
+          ],
+          "expanded": [
+            "Multi-agent interactive simulation breaks down when generative models attempt to synthesize decoupled visual views without an explicit ground-truth state anchor. Traditional approaches either leave physical mechanics implicit within convolutional and attention layers\u2014inducing hallucinations during physical interactions\u2014or patch external physics engines alongside video models, which rapidly decouples rendering from underlying dynamics. DONK eliminates this bifurcation by encoding both the visual frames and explicit physical coordinates into a single denoising network.",
+            "The architecture maps each discrete game entity into dedicated tokens aligned along a shared state row, which are denoised simultaneously with the multi-perspective video tokens. To bypass the latency constraints of iterative diffusion, the authors implement shared-state distillation via flow-map learning paired with on-policy distribution matching. This maps the generative process to single-step inference without decoupling visual rendering from the shared state layer, evaluated across competitive multiplayer datasets in Rocket League and Counter-Strike 2.",
+            "Empirical testing on four-player Rocket League confirms state-of-the-art visual fidelity, zero-drift multi-view consistency, and strict action-consequence adherence over continuous one-minute rollouts. The one-step distilled model delivers real-time frame rates, surpassing decoupled state-video baselines in camera tracking accuracy and control responsiveness. Extracted coordinate states remain synchronized with corresponding rendered pixels across all four active frustums.",
+            "The coupling of explicit tokens with diffusion representations converts generative world models into inspectable and editable sandboxes. Because physical states exist as discrete addressable vectors rather than diffuse latent weights, external operators can directly manipulate object positions, velocities, and game variables in real time. Any parameter modification injected into the state row instantly propagates through the network to re-render consistent geometry across every player viewport without re-initialization.",
+            "This unified formulation deprecates the architectural divide between conventional game physics engines and generative video backbones. It enables the creation of real-time interactive training grounds for multi-agent reinforcement learning, providing scalable synthetic environments where agents interact with both explicit telemetry data and multi-angle camera feeds produced entirely by a single neural network."
+          ]
+        },
+        {
+          "id": "bis:0480e255be",
+          "headline": "Global Economic Convergence Overcomes Shifting Growth Targets",
+          "domain": "Econ",
+          "source": "BIS",
+          "authors": "Giovanni Lombardo",
+          "url": "https://www.bis.org/publications/working-paper-1396-eppur-si-muove-convergence-within-and-between-countries",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Cross-country convergence regressions fail to capture genuine catch-up dynamics when empirical models assume static, homogeneous steady states. Giovanni Lombardo demonstrates that once heterogeneous, moving technological frontiers are accounted for, developing economies exhibit measurable structural catch-up toward advanced-economy output levels rather than diverging into permanent productivity traps.",
+            "The mechanism isolates country-specific trend components from cyclical noise, resolving the statistical dispute between unconditional convergence claims and heterogeneous panel critiques. Correcting for shifting destination paths confirms that within-country capital deepening and between-country technology spillovers drive real income compression, counteracting long-run divergence narratives."
+          ],
+          "expanded": [
+            "Global income convergence remains empirically robust once econometric specifications account for time-varying and nation-specific steady states. Standard cross-sectional growth regressions suffer from structural bias because they evaluate lagging economies against a stationary destination rather than a dynamic technological frontier. Lombardo shows that developing economies are closing productivity gaps relative to their own balanced growth trajectories, verifying that global convergence forces operate persistently beneath aggregate volatility.",
+            "The methodology constructs a state-space framework capable of distinguishing common global technology trends from domestic capital accumulation paths. Utilizing multi-decade panel data across advanced and emerging economies, the model addresses econometric objections raised against static cross-country growth regressions. By formalizing moving targets through heterogeneous balanced-growth paths, the framework isolates idiosyncratic domestic distortions from generalized structural catch-up.",
+            "Empirical estimation indicates that the historical growth premium long enjoyed by high-income countries has effectively dissolved over the last six decades. When controlling for moving targets, the rate of convergence remains positive and statistically significant, refuting claims that apparent catch-up was merely a product of temporary post-war shocks or sample selection. Residual productivity growth in lower-income cohorts matches or exceeds the technological frontier growth rate, yielding genuine compression in normalized income variance.",
+            "The finding alters macroeconomic risk assessment across long-duration sovereign exposures and capital allocation. Persistent structural catch-up implies that emerging market total factor productivity gains are anchored by systemic cross-border diffusion mechanisms rather than purely domestic policy windfalls. Consequently, nominal divergence episodes largely stem from domestic institutional frictions, currency debasement, and terms-of-trade volatility rather than an intrinsic failure of economic integration.",
+            "This framework invalidates static regression models that assert unconditional divergence based purely on dispersion metrics. For international financial institutions and global allocators, it establishes that growth convergence is an active baseline condition that only fails when country-specific governance failures overpower cross-border technology transfers. Policy initiatives must shift focus from broad capital transfers toward removing idiosyncratic domestic barriers that sever local production networks from moving global frontiers."
+          ]
+        },
+        {
+          "id": "hf:2611.40844",
+          "headline": "Real User Daily Traces Reveal Frontier Personalization Deficits",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang",
+          "url": "https://arxiv.org/abs/2611.40844",
+          "motif": "hourglass stone etching",
+          "brief": [
+            "Frontier large language models fail to sustain coherent personalization across authentic human routines, breaking down when evaluated against longitudinal real-world telemetry rather than static benchmarks. Evaluating agent architectures against month-long multimodal traces proves that current prompt-based and retrieval-augmented context handling cannot accurately anticipate unstated behavioral patterns.",
+            "JARVIS-Bench establishes this deficit by tracking 54 models across 28 to 44 days of daily personal logs combined with 100-question implicit preference profiles. While expanding context from memoryless baselines to full lifelong memory yields marginal gains, leading models from OpenAI, Anthropic, and Google still struggle to execute cross-domain inference and proactive assistance without explicit prompting."
+          ],
+          "expanded": [
+            "Conventional evaluations reduce personalization to isolated retrieval or static recommendation, masking critical architectural failures in continuous agentic support. True personal intelligence demands that an agent infer unstated preferences, time proactive interventions, track emotional drift, and generalize behavioral models across disjoint life domains. Real-world testing across extended human routines reveals that existing foundational models lack the memory consolidation and causal reasoning required for long-horizon personal autonomy.",
+            "The JARVIS-Bench dataset compiles 28 to 44 consecutive days of multimodal self-tracking logs, explicit persona profiles, and a 100-question implicit-preference survey spanning eight operational domains. The dataset scales through synthetic trajectory expansions anchored strictly to observed user behavior and verified survey telemetry. Evaluation occurs over four discrete target vectors: implicit preference reasoning, proactive intervention timing, emotion-aware modeling, and cross-domain behavioral transfer, processed via an event iterator that supplies five sequential context conditions ranging from zero history to complete lifelong memory.",
+            "Testing across 54 large language models representing 11 major model families\u2014including GPT-4, Claude 3.5, Gemini 1.5, Grok, and Qwen\u2014demonstrates that memory expansion reliably correlates with performance gains but plateaus rapidly. While lifelong memory regimes outperform zero-shot baselines across all families, absolute accuracy on implicit preference and proactive prediction tasks remains low. Frontier reasoning systems systematically fail to infer latent habits unless directly referenced in proximal memory windows, exposing sharp inefficiencies in long-context attention over chronological event streams.",
+            "The empirical gap between retrieval performance and latent preference synthesis highlights structural limitations in current agent architectures. Simply scaling raw context window length or offloading history to vector databases fails to resolve temporal decay, noisy daily telemetry, and conflicting multi-domain signals. Autonomous assistants deployed on raw foundation model backbones will continually over-rely on explicit user intervention, generating high interaction friction and false-positive proactive alerts.",
+            "These findings invalidate the assumption that expanding context windows or standard RAG pipelines natively solves long-term agent personalization. Moving forward, production systems require dedicated temporal state-tracking abstractions, latent preference graph synthesis, and active suppression mechanisms for unprompted execution. JARVIS-Bench establishes the empirical baseline necessary to benchmark neuro-symbolic memory architectures and specialized personal reasoning layers against genuine human behavioral data."
+          ]
+        },
+        {
+          "id": "arxiv:2612.09652v1",
+          "headline": "Cardinality Constraints Shatter Continuous ESG Efficient Frontiers",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Przemys\u0142aw Juszczuk, Ignacy Kaliszewski, Janusz Miroforidis",
+          "url": "https://arxiv.org/abs/2612.09652v1",
+          "motif": "fractured bronze scale",
+          "brief": [
+            "Standard Markowitz-style tri-objective models balancing risk, return, and environmental, social, and governance (ESG) scores assume smooth efficient frontiers by treating asset allocations as purely continuous. Incorporating real-world operational constraints\u2014specifically portfolio cardinality limits and minimum allocation floors\u2014transforms the optimization landscape into a non-convex, discontinuous set where continuous frontier assumptions fail.",
+            "Introducing discrete binary selection variables alongside risk-free asset allocations produces fragmented, disjoint Pareto-optimal clusters rather than a uniform hyper-surface. Institutional portfolios subject to strict asset-count ceilings must abandon quadratic approximations for mixed-integer multi-objective frameworks, eliminating phantom diversification benefits that exist only in unconstrained models."
+          ],
+          "expanded": [
+            "Unconstrained continuous formulations of environmental, social, and governance (ESG) multi-objective portfolios yield theoretical, smooth three-dimensional efficient surfaces that fail under execution reality. By enforcing realistic institutional mandates\u2014specifically limiting portfolio cardinality to a fixed count of holdings and establishing non-zero lower and upper asset allocation bounds\u2014the Pareto-optimal frontier fractures into discrete, disconnected subsets.",
+            "The authors model portfolio selection as a tri-objective mixed-integer optimization problem maximizing expected return, minimizing portfolio variance, and maximizing a composite ESG metric, subject to holding an exact subset of assets with weights bounded within fixed intervals. The formulation integrates a risk-free asset option, which alters the standard Capital Allocation Line into a discontinuous set of segmented rays dictated by combinatorial asset selections.",
+            "The presence of discrete cardinality constraints eliminates the smooth marginal substitution rates between risk, return, and ESG scores that define classical continuous frontiers. Minor shifts in target ESG thresholds trigger discrete jumps in optimal basket composition rather than continuous reallocations, inducing sharp volatility and score discontinuities. Incorporating the risk-free rate does not restore frontier continuity, but instead projects disjoint rays from the risk-free intercept through localized cardinality-constrained sub-frontiers.",
+            "Institutional funds constrained by operational limits on holding counts face structural tracking errors when attempting to track continuous ESG benchmarks. As cardinality limits tighten to curb custodial and transaction costs, the achievable ESG rating exhibits severe non-linear penalties, forcing asset managers to absorb disproportionate variance spikes or hold larger cash buffers to fulfill non-financial mandates.",
+            "This analysis invalidates standard quadratic programming routines commonly deployed in ESG index replication, demonstrating that off-the-shelf continuous solvers generate unexecutable or sub-optimal allocations under discrete constraints. The proposed scheme establishes a rigorous combinatorial baseline that enables algorithmic desks to compute exact, feasible multi-objective trade-offs under rigid portfolio size limits without relying on flawed continuous relaxations."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
