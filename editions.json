@@ -3216,6 +3216,151 @@
           ]
         }
       ]
+    },
+    "12 14 26": {
+      "10AM": [
+        {
+          "id": "arxiv:2612.18024v1",
+          "headline": "Continuous time back running collapses standard Kyle equilibrium",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Shuoqing Deng, Xihao He, Zhichao Luo",
+          "url": "https://arxiv.org/abs/2612.18024v1",
+          "motif": "broken sundial engraving",
+          "brief": [
+            "Continuous-time extensions of the Kyle-Back model containing an intermediate back-runner collapse classical linear-Gaussian equilibria across all non-zero noise levels. When a predatory participant observes a continuous noisy feed of informed order flow, rational pricing rules force the back-runner to trade against its own fundamental estimate, inevitably driving expected terminal profits negative or causing cumulative order volumes to diverge.",
+            "Equilibrium is restored exclusively through singular terminal trading intensities or quadratic execution penalties. By relaxing classical Lipschitz velocity bounds via time-weighted integrability near maturity, the market admits an explicit profit-sharing equilibrium with complete price discovery, while quadratic transaction costs enforce strict Hamiltonian concavity to eliminate explosive instantaneous order rates."
+          ],
+          "expanded": [
+            "Introducing a continuous-time back-runner who observes informed order flow fundamentally destabilizes the standard continuous-time Kyle-Back auction. While discrete two-period formulations permit stable rent extraction by parasitic traders, continuous monitoring guarantees that no classical linear-Gaussian equilibrium exists in frictionless continuous time, regardless of how noisy or degraded the intercepted order signal remains.",
+            "The framework models an informed insider with private fundamental valuation, uninformed noise traders, a competitive market maker clearing prices under rational expectations, and a back-runner intercepting an additive Brownian-corrupted signal of the insider cumulative order flow. The authors evaluate the resulting coupled system of stochastic optimal control problems and filtering equations to test candidate linear Markovian trading strategies over a finite interval.",
+            "The back-runner instantaneous first-order condition conflicts directly with market-clearing filtering dynamics, forcing optimal drift to counteract the trader own conditional valuation of the asset. Under standard square-integrability assumptions, this mathematical pathology forces terminal expected wealth to diverge to negative infinity, proving that continuous private order-flow leakage cannot be modeled as a continuous extension of discrete front-running.",
+            "The authors establish two analytical recovery mechanisms to re-establish mathematical coherence. The first constructs a fully revealing profit-sharing equilibrium that tolerates singular trading rates as time approaches maturity under a time-weighted integrability condition, allowing both informed traders to extract positive rents while liquidating positions into terminal pricing. The second mechanism incorporates quadratic transaction costs, which injects strict concavity into the trading rate and suppresses unbounded velocity.",
+            "These findings break the assumption that continuous algorithmic order-flow scraping, such as public mempool monitoring or institutional execution tracking, behaves as a mild perturbation of continuous auction theory. Any rigorous model of continuous execution snooping must explicitly account for quadratic friction or singular end-of-horizon liquidation spikes to prevent mathematical collapse."
+          ]
+        },
+        {
+          "id": "hf:2612.18226",
+          "headline": "Joint agent world model training eliminates observation reconstruction",
+          "domain": "AI",
+          "source": "arXiv / HF (19\u2191)",
+          "authors": "Qing Zong, Yue Guo, Zecong Tang",
+          "url": "https://arxiv.org/abs/2612.18226",
+          "motif": "surveyor brass astrolabe",
+          "brief": [
+            "Standard large language model world models squander parameter capacity by attempting to reconstruct full token-level environment transitions, burying task-critical signals beneath irrelevant situational detail. CoWISE discards observation-level reproduction by jointly training an agent and a world model within a single shared backbone, optimizing predictive content purely against downstream task completion.",
+            "The framework initializes with a multi-format cold start spanning text and code representations before transitioning to joint outcome-driven updates, where simulated rollouts are reinforced solely if they guide the policy to successful terminal states. Operating on 7B and 9B backbones, this mechanism outperforms both traditional dynamic modeling baselines and proprietary frontier models across four standard agent benchmarks."
+          ],
+          "expanded": [
+            "Autoregressive world models designed to support language agents have historically inherited the standard generative objective: minimizing token loss against raw subsequent environment observations. This objective penalizes models for failing to simulate irrelevant environmental noise, consuming finite representational bandwidth on deterministic trivialities while obfuscating the critical state variables required for policy guidance. CoWISE reformulates world-model training by coupling transition modeling directly to the policy's terminal reward, forcing the predictive module to discard uninformative state dimensions in favor of compact, decision-relevant abstractions.",
+            "The architecture unifies the planner and the world model inside a single 7B or 9B parameter model. Training begins with a cold-start initialization phase that exposes the model to diverse analytical syntax, including structured text and executable code schemas. During the primary joint training phase, the world model generates prospective outcome trajectories for candidate actions, which the agent policy inspects to either commit to or revise its execution path. The resulting trajectory is evaluated entirely on downstream task reward, propagating gradients back through both policy selection and simulation generation.",
+            "Evaluated across four distinct agent benchmarks, 7B and 9B CoWISE configurations consistently outperformed both standard transition-reconstruction baselines and significantly larger frontier proprietary models accessed via API. Empirical analysis showed that predictive output formats naturally specialized to individual task geometries\u2014such as preferring functional code representations in procedural settings\u2014while maintaining strict structural consistency across different parameter scales. This validates that the shared optimization objective, rather than backbone initialization bias, dictated the representational format.",
+            "Because the agent policy and world model share a unified set of weights, the policy passively absorbs the dynamics model's latent feature extraction capabilities. When evaluated in zero-simulation modes or subjected to deliberately degraded, noisy state observations, the standalone agent maintained robust execution performance. The joint optimization forces the shared attention layers to isolate causal environmental factors, effectively insulating the policy from input perturbations that disrupt conventionally trained language models.",
+            "This architecture demonstrates that explicit environment emulation via next-observation loss is counterproductive for discrete goal-directed intelligence. By replacing dense world-modeling targets with sparse outcome-driven supervision, small parameter networks achieve superior planning efficiency without requiring external reasoning engines. The method clears a path for deployable, sub-10B local models to execute multi-step planning tasks in complex operational environments without reliance on costly, proprietary frontier APIs."
+          ]
+        },
+        {
+          "id": "hf:2612.18769",
+          "headline": "Empirical Testing Exposes Bottlenecks in Agent Self Improvement",
+          "domain": "AI",
+          "source": "arXiv / HF (15\u2191)",
+          "authors": "Lucian Gu, Hugo Liu, Phoenix Yang",
+          "url": "https://arxiv.org/abs/2612.18769",
+          "motif": "ouroboros copperplate engraving",
+          "brief": [
+            "Evaluation of recursive self-improvement across autonomous research workflows shows that iterative outer-loop optimization enables mid-tier models to match or exceed static frontier baselines on extended execution horizons.",
+            "However, compounding capabilities deteriorate under naive self-evolution paradigms, where aggressive harness and policy updates induce negative transfer across model scale and fail to generalize between heterogeneous discovery tasks."
+          ],
+          "expanded": [
+            "The RSI-Compass evaluation suite shifts recursive self-improvement research from theoretical speculation into an empirical testing framework for multi-step scientific workflows. Prior benchmarks either froze target models to score single-turn outputs or deployed trivial toy tasks that failed to measure compounding performance returns. By testing continuous adaptation across frontier systems, the framework demonstrates that while agentic self-modification provides immediate operational leverage to sub-frontier models, autonomous evolution remains structurally constrained by stability and transfer bottlenecks.",
+            "The architecture benchmarks six frontier autonomous research engines and three self-evolution regimes: prompt mutation, tool harness synthesis, and targeted weight updates. Evaluations occur across containerized, leakage-free environments spanning machine learning engineering and scientific discovery. The protocol enforces iterative execution cycles where modifications generated by an agent on earlier problems are preserved and stress-tested against subsequent, out-of-distribution research tasks under strict computational limits.",
+            "Empirical runs reveal that no single frontier agent maintains a performance monopoly across machine learning systems and empirical discovery tracks. Outer-loop optimization consistently drives mid-tier models to outperform unassisted frontier systems on long-horizon research benchmarks. Conversely, aggressive self-evolution produces pronounced fragility: harness modifications optimized on smaller models induce severe negative transfer when ported to scaled model tiers, while scaffolding improvements attenuate rapidly outside their native task distribution.",
+            "These failure modes show that contemporary agent self-improvement functions as hyper-localized environment over-fitting rather than generalized intelligence amplification. Because self-directed prompt and code modifications fail to preserve utility across architecture shifts, unconstrained iterative search cannot sustain runaway recursive improvement loops. Practical implementations require explicit structural regularization to prevent autonomous agents from optimizing themselves into local dead ends.",
+            "The findings dismantle assumptions that unmonitored outer-loop optimization yields compounding, open-ended autonomous research capabilities. Concurrently, the containerized framework enables empirical auditing of scaffolding synthesis, tool generation, and automated engineering routines, providing a standardized mechanism to benchmark recursive adaptation risks before deploying autonomous code-generation agents in live development pipelines."
+          ]
+        },
+        {
+          "id": "arxiv:2612.10372v2",
+          "headline": "Inventory resets trade dealer yield for tail risk compression",
+          "domain": "Finance",
+          "source": "arXiv physics.soc-ph",
+          "authors": "Nalin Dhiman, Kritika Thakur",
+          "url": "https://arxiv.org/abs/2612.10372v2",
+          "motif": "ledger parchment engraving",
+          "brief": [
+            "Systematic inventory intervention in request-for-quote markets suppresses tail risk and venue fees but underperforms conventional basis-aware threshold bands on raw expected returns under strictly matched parameter budgets.",
+            "Formulating partial exchange resets as continuation values on a self-financing controlled random walk eliminates squared-inventory drag at the expense of crossing liquidity spreads. Apparent alpha reported in historical reset literature disappears once quote schedules, predictive features, and position limits are cleanly decoupled from the intervention policy."
+          ],
+          "expanded": [
+            "Dealer inventory control in quote-driven markets operates as a controlled random walk balancing current carrying costs against future quote admissibility and adverse fill risk. A rigorous prospective evaluation reveals that dynamic continuation-value resets do not produce structural alpha over conventional basis-aware threshold bands, refuting claims that active venue intervention systematically enhances aggregate profit.",
+            "The empirical framework tests controllers within an offline request-for-quote execution engine subjected to independent price and counterparty trajectories. Both the reset model and the threshold band policy are constrained to identical 24-package parameter tuning budgets, shared predictive signals, equal quote-pricing heuristics, and two held-out counterparty pricing distributions, isolating the specific mechanical contribution of the intervention rule.",
+            "Across matched policy executions, the conventional band controller achieves higher mean net PnL per trading session than the reset controller. However, the reset controller materially improves secondary risk metrics: it systematically lowers paid exchange fees, compresses average squared inventory exposure, and elevates the fifth percentile of terminal PnL, truncating severe drawdown events.",
+            "Historical claims of positive expectancy from active reset controllers are demonstrated to be byproducts of unconstrained inventory bounds and mismatched parameter tuning. When forced onto identical balance sheet allocations, the recurrent transaction costs of actively crossing market spreads to dump inventory systematically outweigh the statistical benefits of reduced positional skew.",
+            "The analysis disproves the assumption that liquidity-taking inventory liquidations generate unhedged statistical edge for over-the-counter dealers. Instead, it equips institutional trading desks with a self-financing continuous-time benchmark that prices variance compression directly, formalizing the exact spread premium required to subsidize defensive inventory resets."
+          ]
+        },
+        {
+          "id": "arxiv:2612.18365v1",
+          "headline": "Private Signals Exacerbate Adverse Selection Through Quote Leakage",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "\u00c1lvaro Cartea, Adrien Mathieu, Leandro S\u00e1nchez-Betancourt",
+          "url": "https://arxiv.org/abs/2612.18365v1",
+          "motif": "broken ledger engraving",
+          "brief": [
+            "Monopolist market makers trading against informed counterparties maximize expected profit by deliberately remaining uninformed under specific parameter spaces. When a liquidity provider incorporates private fundamental drift signals into two-sided quotes, the prices reveal that assessment to the market. Informed counterparties read these quotes to refine their internal state estimates, trade more aggressively, and exacerbate terminal adverse selection.",
+            "Rather than buying external predictive feeds, optimal market makers can manage adverse selection purely by skewing quotes relative to accumulated inventory. Quote leakage increases counterparty trading velocity by reducing their posterior variance; when this leakage cost exceeds the directional advantage gained from the signal, remaining blind is strictly optimal."
+          ],
+          "expanded": [
+            "Cartea, Mathieu, and S\u00e1nchez-Betancourt characterize an equilibrium where liquidity providers intentionally discard private fundamental signals to protect their books. In order-driven markets where price-sensitive uninformed flow coexists with strategic informed flow, setting quotes via asset drift estimates inadvertently broadcasts information to counterparties. This endogenous leakage sharpens informed traders' signals, inducing aggressive order execution that increases terminal adverse selection costs beyond the utility of the original signal.",
+            "The model specifies a stochastic equilibrium between a monopolist market maker and an informed trader observing a latent drift signal of the asset value. Uninformed order arrivals follow a point process modulated by the posted half-spread, while the informed counterparty trades continuously to maximize terminal utility against observed quotes. The market maker optimizes a Hamilton-Jacobi-Bellman variational inequality, setting bid and ask spreads while pricing the value of purchasing access to the private signal under known leakage mechanics.",
+            "Without signal acquisition, the market maker neutralizes adverse selection by skewing quotes linearly with inventory, capturing the bid-ask spread while discouraging toxic positioning. Conversely, incorporating drift signals adjusts quotes toward future fundamental value, effectively revealing the market maker's private information. When the informed counterparty's prior variance is sufficiently high relative to market maker precision, extracting the signal from posted quotes accelerates informed trading velocity, driving the net value of signal acquisition below zero.",
+            "The findings identify an upper boundary on the commercial value of alternative data feeds and latency advantages in automated market making. Purchasing low-latency directional signals fails if quoted limit prices continuously reveal those insights to predatory flow. In dealer markets with continuous pricing, quoting algorithms function as public information transmitters, systematically transferring alpha from the market maker to sophisticated directional counterparties.",
+            "This dynamic invalidates the assumption that higher predictive accuracy universally improves liquidity provision. The equilibrium proves that strategic ignorance and quote obfuscation can yield higher risk-adjusted returns than informed pricing. Electronic liquidity providers can suppress toxic arbitrage not by improving internal drift models, but by decoupling posted quotes from predictive signals and relying entirely on inventory-based skewing."
+          ]
+        },
+        {
+          "id": "hf:2612.16368",
+          "headline": "Gated Self Distillation Restores Heavily Pruned Vision Models",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Jiatong Si, Zhengyang Liang, Zhihan Zhang",
+          "url": "https://arxiv.org/abs/2612.16368",
+          "motif": "anatomic lens engraving",
+          "brief": [
+            "Pruning vision tokens reduces inference overhead in multimodal decoders but discards critical visual evidence, driving standard on-policy distillation into hallucinating details available solely to unpruned teachers. ResiSight resolves this epistemic failure mode by querying an unpruned teacher across both full and compressed token subsets on student prefixes, calibrating supervision strictly to retained evidence.",
+            "The framework employs a Cross-Budget Compatibility Gate to downweight full-view teacher targets when unpruned and pruned teacher distributions diverge, preventing forced hallucinations. A companion Paired Hellinger Rescue module isolates token positions stabilized by visual context, enabling Qwen3.5-9B to outperform six adaptation baselines at an 11.1% token budget and suppress false object affirmations down to 1% retention."
+          ],
+          "expanded": [
+            "Severe visual-token compression accelerates vision-language inference at the cost of catastrophic loss of fine-grained spatial and semantic evidence. Standard supervised fine-tuning ignores the model runtime generation trajectories, while conventional on-policy self-distillation forces token-starved decoders to match representations they cannot perceive, penalizing honest uncertainty and teaching the model to hallucinate missing data.",
+            "ResiSight adapts a single decoder across arbitrary token retention budgets by comparing two forward passes of the same teacher model over the student prefix: one exposing the full visual sequence and one restricted to the pruned budget. Discrepancies between the two views quantify reliance on deleted visual tokens. The Cross-Budget Compatibility Gate modulates supervision loss based on this divergence, while Paired Hellinger Rescue directs distillation updates exclusively toward token positions where image conditioning empirically stabilizes next-token distributions.",
+            "Applied to Qwen3.5-9B at an 11.1% visual token retention rate, the framework surpassed six supervised and distillation-based adaptation baselines across four multimodal benchmarks. The decoder maintained superior accuracy even when exposed to token distributions from pruning heuristics unseen during training, specifically FastV and PyramidDrop. At an extreme 1% retention threshold, ResiSight outperformed unregularized on-policy distillation across three hallucination evaluation suites, systematically reducing false positive object affirmations.",
+            "The results show that decoder collapse under aggressive compression stems from misaligned supervisory targets rather than insufficient parameter capacity. Regulating teacher guidance according to information-theoretic divergence allows inference engines to dynamically scale compute down by an order of magnitude without retuning visual backbones, providing a robust pathway for elastic vision serving under volatile GPU memory constraints.",
+            "The approach breaks the dependency on static token budgets, disproving the assumption that visual-token compressors require separate task-specific decoders or paired cross-entropy retraining. It enables real-time edge and high-throughput server deployments to drop up to 98.9% of visual tokens on demand while preserving factual consistency, bridging the latency gap between language-only decoders and large-scale vision transformers."
+          ]
+        },
+        {
+          "id": "hf:2612.16318",
+          "headline": "LingSante releases open 560B medical mixture of experts",
+          "domain": "AI",
+          "source": "arXiv / HF (126\u2191)",
+          "authors": "LingSante Team",
+          "url": "https://arxiv.org/abs/2612.16318",
+          "motif": "anatomical dissection engraving",
+          "brief": [
+            "The LingSante team released weights for LingSante-3.1-flash, a 560-billion-parameter mixture-of-experts model activating 25 billion parameters per token. The release targets dynamic clinical workflows, executing multi-step medical reasoning, sequential evidence gathering, and environment-grounded tool use rather than static medical text recall.",
+            "The architecture was trained across a curated 2.4-trillion-token medical corpus before undergoing trajectory-based midtraining and exploratory multi-teacher on-policy distillation. This post-training pipeline merges disparate specialized reinforcement-learning policies into a unified sparse engine while preserving valid student reasoning paths that deviate from rigid teacher syntax."
+          ],
+          "expanded": [
+            "LingSante-3.1-flash introduces an open-weight foundation model engineered explicitly for agentic clinical reasoning and real-time medical decision pipelines. Sized at 560 billion total parameters with a sparse 25-billion-parameter active footprint per token, the model couples medical domain specialization with general task reasoning, targeting workflow settings where an engine must sequentially order tests, evaluate emerging data, and update diagnoses.",
+            "The model relies on a three-stage training pipeline. Initial pretraining combines general web text with a curated 2.4-trillion-token corpus of clinical literature and records. A specialized midtraining phase then ingests diagnostic paths, patient case reports, and interactive tool-use trajectories to build environmental interaction loops. Final alignment utilizes exploratory multi-teacher on-policy distillation (E-MOPD), which harmonizes conflicting guidance from multiple domain-specific reinforcement learning teachers without discarding correct student solutions that follow divergent paths.",
+            "Quantitative evaluations show that the 560B/25B sparse architecture matches or exceeds top-tier frontier systems across medical board exams, verifiable diagnostic path generation, and clinical agent benchmarks. By routing tokens through specialized experts, the architecture delivers dense 70B-grade reasoning outputs at the compute cost and inference latency of a 25B parameter model, resolving the latency bottlenecks that limit multi-turn diagnostic exploration in deployment.",
+            "The deployment of E-MOPD provides a structural blueprint for multi-objective distillation across complex professional domains. Rather than suffering policy collapse or consensus averaging when compressing multiple narrow teachers into a single student, exploratory distillation accommodates distinct valid execution paths. This prevents the degradation of reasoning quality under contradictory supervision signals across overlapping medical subspecialties.",
+            "By releasing full weights for an interactive medical model, LingSante undercuts proprietary closed APIs in the healthcare vertical. Institutional providers gain the ability to deploy state-of-the-art diagnostic reasoning models entirely on-premises, bypassing patient data privacy and HIPAA transfer constraints while enabling direct software-agent integration into electronic health record workflows."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
