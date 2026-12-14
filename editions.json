@@ -3054,7 +3054,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "hf:2612.18627",
+          "headline": "Minimal interfaces enable real-time open robot control",
+          "domain": "AI",
+          "source": "arXiv / HF (44\u2191)",
+          "authors": "Yixian Zhang, Yi Nie, Zuojun Li",
+          "url": "https://arxiv.org/abs/2612.18627",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Generalist robot-use agents built on vision-language models typically depend on verbose code generation and remote proprietary APIs, inducing latencies that preclude real-time closed-loop control. Open-weight alternative Lento 1.0 eliminates explicit chain-of-thought code generation by structuring the action-and-feedback layer into a minimal-complete interface near expressivity saturation.",
+            "Fine-tuned exclusively on 6,600 synthetic simulation trajectories using Qwen3.8-27B without reinforcement learning or real-world data, the model internalizes spatial grounding and relative 3D motion. Paired with a specialized cloud-edge runtime engine, the architecture achieves a 0.89-second real-world latency while matching proprietary frontier models across manipulation tasks."
+          ],
+          "expanded": [
+            "Robot-use agents face an operational trade-off between semantic expressivity and execution latency. Unconstrained code generation and remote proprietary models achieve task generalization at the expense of multi-second delays, while small open-weight models fail to ground relative spatial movements under noise. Lento 1.0 resolves this tension by framing the agent-robot interface as a bias-variance trade-off, demonstrating that a minimal-complete set of primitives removes approximation bias without introducing the sample variance associated with unconstrained coding.",
+            "The model bypasses physical data collection and reinforcement learning entirely, relying on supervised fine-tuning over 6,600 closed-loop simulation trajectories using a Qwen3.8-27B backbone. The operational action space restricts model inputs and outputs to structured 3D relative motions, semantic-spatial grounding points, and closed-loop feedback tokens. This approach forces the network to internalize reactive self-correction within its weights rather than generating token-heavy reasoning steps at runtime, supported by a hybrid cloud-edge engine designed to minimize turn-to-turn inference delays.",
+            "Across eight simulation suites spanning four seen and six unseen benchmark distributions, Lento 1.0 approaches the task completion performance of GPT-6 Astra while preserving baseline capabilities across six multimodal benchmarks. In hardware evaluations using three robotic platforms, the system executed disturbance recovery, cluttered manipulation, and zero-shot novel tasks such as physical Sudoku at a network-excluded end-to-end latency of 0.89 seconds, operating more than ten times faster than leading proprietary baselines.",
+            "The experimental results dispute the premise that generalist physical autonomy requires massive real-world teleoperation datasets or compute-heavy reinforcement learning. Because high-capacity visual backbones already contain the spatial abstractions necessary for task planning, projecting these representations onto a constrained, complete physical action grammar allows direct zero-shot transfer from pure simulation to diverse physical hardware.",
+            "This architecture deprecates high-latency code-generation pipelines for interactive robotics, shifting real-world viability toward compact, open-weight edge models. Proving that closed-loop error correction can be natively internalized over standardized manipulation primitives establishes a scalable framework for deploying generalist vision-language agents in dynamic physical environments without specialized downstream policies."
+          ]
+        },
+        {
+          "id": "hf:2612.13193",
+          "headline": "Frozen Robotic Agents Self Improve Through Harness Optimization",
+          "domain": "AI",
+          "source": "arXiv / HF (10\u2191)",
+          "authors": "Yunze Liu, Jing Wang, Jin Cao",
+          "url": "https://arxiv.org/abs/2612.13193",
+          "motif": "clockwork automaton engraving",
+          "brief": [
+            "Robota-RSI establishes recursive self-improvement for robotic control entirely within the software harness, bypassing weight fine-tuning. By orchestrating coding agents to iteratively rewrite harness prompt instructions and executable Python tool libraries against execution trace feedback, the framework extracts latent capability from frozen frontier models across diverse manipulation environments.",
+            "The pipeline executes multi-task pre-training, algorithmic consolidation of composed subroutines into native tools, and task-specific post-training. This architecture lifts Opus 5.5 success rates from 9.1% to 49.4% on RoboDojo while slashing inference expenditure by 45.5%, demonstrating that harness code evolution delivers compounding performance gains that transfer zero-shot across model families and physical embodiments."
+          ],
+          "expanded": [
+            "Foundation model robotics has shifted optimization pressure from gradient-based weight updates to dynamic execution scaffolding. Robota-RSI demonstrates that recursive self-improvement operating exclusively over instructions, error-handling routines, and executable toolkits yields substantial manipulation capability leaps without modifying underlying transformer weights. The resulting artifact, Robota-Harness, formalizes harness development into a standardized three-stage lifecycle: pre-training across source tasks, tool consolidation, and branch-specific post-training.",
+            "The system employs coding agents that observe closed-loop environment feedback, trace exceptions, and iteratively mutate Python API wrappers and high-level behavioral strategies. During pre-training, the agent distills a generalized execution library across heterogeneous layouts. The consolidation phase hardens successful multi-step tool compositions, visual verification routines, and recovery procedures into immutable primitive functions exposed as native tools. A subsequent post-training phase initializes isolated task agents with this consolidated library, allowing rapid branch-specific strategy adaptation across simulated tasks and real-to-sim reconstructed physical setups.",
+            "Empirical evaluation demonstrates systematic efficiency and performance compounding across standard benchmarks. On 34 RoboDojo environments, Robota-Harness elevates Opus 5.5 task completion from 9.1% to 49.4%, accelerates runtime by 1.49 times, and curtails model costs by 45.5% on overlapping successful runs. Transferred directly without modification to alternate model architectures, the harness secures 24.4% success on PEAR and 65.3% on GPT-6.2 Astra. On LIBERO-Long benchmarks, platform-adapted tooling lifts Opus 5.5 out-of-distribution success from 56% to 80%, while RoboWild trials show mean progress converging at 0.488 versus 0.293 for cold-start baselines over 30 revision cycles.",
+            "The decoupled harness paradigm challenges the assumption that robotic generalization necessitates continuous vision-language-action parameter updates. Because consolidated toolkits encode physical common sense, trajectory verification, and recovery primitives as deterministic code, capabilities transfer across distinct model architectures with zero parameter retargeting. Furthermore, executing real-to-sim digital twin post-training enables direct transfer to dual-arm physical workcells, completing precise multi-object assembly tasks without exposing hardware to damaging exploratory rollouts.",
+            "Robota-RSI eliminates the dependency on end-to-end policy distillation and proprietary model fine-tuning for complex physical manipulation. Hardware integrators can deploy frozen, closed-weights frontier models behind an evolving, deterministic software runtime that iteratively hardens against edge-case failures. This enables continuous production self-optimization in physical manufacturing, transforming prompt and tool synthesis into an automated, version-controlled capital asset."
+          ]
+        },
+        {
+          "id": "arxiv:2612.18443v1",
+          "headline": "Supply Shortfalls Drive European Electric Vehicle Flexibility Value",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Katherine Shaw, Andy Hackett, Ian Goddard",
+          "url": "https://arxiv.org/abs/2612.18443v1",
+          "motif": "iron furnace engraving",
+          "brief": [
+            "European power decarbonization models consistently assume timely deployment of cross-border transmission, hydrogen-peaker generation, and carbon removal. If these supply-side assets face concurrent execution bottlenecks, system reliance on electric vehicle demand flexibility shifts from an optimization tool to a baseline structural necessity.",
+            "Under unconstrained baseline expansion, unidirectional smart charging reduces 2050 total system costs by up to 3.7%, yielding marginal additional value from bidirectional vehicle-to-grid systems. When cross-border lines, hydrogen turbines, and carbon capture fail simultaneously, smart charging cost reductions jump to 5.7%, while the marginal value of vehicle-to-grid scales more than fivefold to replace stranded stationary storage requirements."
+          ],
+          "expanded": [
+            "Flaws in European decarbonization planning stem from an assumption of friction-free infrastructure buildouts across transmission grids, carbon removal pipelines, and hydrogen generation. Simulating structural execution failures proves that mobile consumer batteries absorb the capital expenditure burden otherwise required for dedicated stationary storage, transmission overbuilding, and peaker plants.",
+            "Shaw, Hackett, and Goddard apply a sector-coupled European dispatch and capacity-expansion model through 2050. The framework contrasts a standard central pathway against stress-tested scenarios featuring hard limits on cross-border interconnection buildout, hydrogen-fueled thermal capacity, and engineered carbon dioxide removal deployment, isolating the net economic yield of smart charging and vehicle-to-grid integration across rising consumer adoption cohorts.",
+            "In the base case, managed unidirectional EV charging captures up to 3.7% in total system cost savings by 2050, shifting from lowering near-term gas operating expenses to eliminating greenfield storage and transmission outlays. Concurrently restricting transmission expansion, hydrogen peakers, and carbon capture increases smart charging savings to 5.7%. While vehicle-to-grid integration provides negligible incremental value over smart charging under baseline conditions, compounding supply constraints escalate vehicle-to-grid economic returns by more than 500% at universal adoption.",
+            "The findings alter stationary battery storage economics and grid interconnect arbitrage. Unlocking bi-directional EV discharge during structural supply deficits displaces multi-gigawatt utility-scale battery deployments, cannibalizing pure-play merchant storage revenue models. Transmission constraints fragment locational marginal prices, making localized vehicle fleet orchestration disproportionately lucrative relative to wide-area wheeling agreements.",
+            "The paper breaks deterministic grid planning assumptions that treat demand-side flexibility as a discretionary fringe optimization rather than an infrastructure backstop. It establishes vehicle-to-grid technology not as a redundant luxury for standard decarbonization paths, but as an indispensable hedge against systemic capital project delivery failures."
+          ]
+        },
+        {
+          "id": "hf:2612.18985",
+          "headline": "Action conditioned video models scale robotic training data",
+          "domain": "AI",
+          "source": "arXiv / HF (24\u2191)",
+          "authors": "Weiyang Jin, Haoyu Wu, Songchun Zhang",
+          "url": "https://arxiv.org/abs/2612.18985",
+          "motif": "clockwork automaton engraving",
+          "brief": [
+            "Echo-RoboWorld deploys an action-conditioned video diffusion model to synthesize audited robotic manipulation trajectories, decoupling data scaling from physical teleoperation. The platform projects synchronized end-effector coordinate targets directly into ego-centric head-camera perspectives, generating counterfactual visual futures paired with ground-truth commanded control vectors rather than inferred reward labels.",
+            "Substituting 20 percent of simulator visual streams with synthetic rollouts produces a +52 Elo gain in downstream dual-arm control policies, while expanding the synthetic corpus from 10k to 982k trajectory windows cuts held-out action prediction loss by 69.5 percent. However, generative data replacement ratios beyond 20 percent degrade nominal policy precision, revealing strict saturation thresholds for synthetic manipulation data."
+          ],
+          "expanded": [
+            "Echo-RoboWorld establishes that action-conditioned video world models can substitute for physical execution logs during both policy pretraining and task fine-tuning. The framework resolves the supervisory vacuum of web video by projecting synchronized dual-arm end-effector coordinates directly into synthetic egocentric perspectives, generating physically grounded visual rollouts bound to explicit action vectors without relying on manual task-completion verification.",
+            "The architecture outputs audited data packages termed H-packs, which bind synthetic pixel streams to deterministic kinematic commands and generative source provenance. Visual fidelity and dynamic action adherence are maintained through counterfactual probing, generating divergence branches from static initial states by either holding or reversing commanded paths. The underlying Mixture-H training set scales across controlled increments from 10k to 982k distinct temporal observation windows.",
+            "In kinematic benchmarking on ERWBench, the system logged an overall motion fidelity score of 75.32 compared to 58.79 for DreamDojo, alongside lower Fr\u00e9chet Inception Distance and Fr\u00e9chet Video Distance scores than open conditioning baselines. Scaling Mixture-H from 10k to 982k windows under fixed pretraining compute monotonically contracted held-out action loss from 0.02561 to 0.00781. In RoboTwin downstream evaluation, replacing exactly 20 percent of native simulator frames with synthetic generations boosted clean Elo by +52 over pure simulator baselines.",
+            "The empirical gains demonstrate strict limits regarding synthetic data saturation in physical environments. Exceeding the 20 percent synthetic data quota degraded baseline policy Elo despite marginal gains under visual domain randomization, confirming that generative video introduces high-frequency visual artifacts that degrade millimetric spatial precision if synthetic-to-real ratios are not strictly bounded.",
+            "The platform shifts robotics from teleoperation-constrained data collection toward programmatic counterfactual trajectory synthesis, establishing video generation as a direct data compiler for embodied models. This mechanism obsoletes downstream reliance on sparse reward annotations for foundation pretraining, demonstrating that verifiable kinematic tracking can be derived entirely through conditioned pixel rollouts."
+          ]
+        },
+        {
+          "id": "hf:2612.16349",
+          "headline": "Static Head Templates Accelerate Video Diffusion Transformers",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Jusen Du, Yuyang Zhao, Yu Cheng",
+          "url": "https://arxiv.org/abs/2612.16349",
+          "motif": "engraved optical prism",
+          "brief": [
+            "Video diffusion transformers expend excessive compute evaluating redundant spatial attention weights across temporal key frames. Frame Attention resolves this bottleneck by exploiting the empirical reality that per-head spatial attention patterns remain stationary across inputs and frames, allowing unrouted blocks to be reconstructed from pre-calibrated static templates rather than recomputed from scratch.",
+            "By allocating exact attention to roughly 10 percent of routed key blocks and synthesizing the remaining 90 percent using offline head templates weighted by pooled query-key masses, the architecture achieves a 5.3x kernel speedup over FlashAttention and a 1.7x end-to-end inference acceleration while matching dense baseline fidelity on models scaling up to 33 billion parameters."
+          ],
+          "expanded": [
+            "Video diffusion transformers suffer from severe quadratic complexity along extended spatiotemporal sequences, forcing conventional sparse methods to either discard unselected key blocks or incur overhead through coarse dynamic approximations. Frame Attention reframes self-attention as a mixture of regional distributions, exploiting the finding that spatial attention within individual key frames exhibits high structural regularity that is head-specific and largely input-invariant.",
+            "The mechanism isolates regional attention mass from intra-frame distribution. Frame Attention estimates frame-level attention mass via mean-pooled queries and keys, calculates exact full-rank attention exclusively on high-priority routed blocks, and reconstructs remaining blocks using offline-calibrated spatial templates. Calibrating these static head templates reduces conditional Kullback-Leibler divergence by 66.3 percent relative to uniform baselines, preserving distributional integrity at minimal computational cost.",
+            "Evaluations across Wan2.1-1.3B, LTX-Video, and the 33-billion-parameter MiniMax-H3 demonstrate that computing approximately 10 percent exact attention matches dense generation quality. The method achieves the highest overall VBench scores among evaluated sparse attention architectures, executing 5.3 times faster than FlashAttention at the kernel level and yielding a 1.7-fold end-to-end inference speedup.",
+            "The persistence of static attention geometry across diverse video inputs indicates that spatial routing in diffusion transformers is largely static across temporal layers rather than dynamically determined by unique token interactions. This reveals that full-rank matrix multiplication across non-salient spatial tokens functions primarily as uniform regional energy scaling rather than feature-specific routing.",
+            "The finding breaks reliance on fully dynamic sparse routing mechanisms that exhaust compute budgets recalculating invariant spatial affinities at every diffusion step. Functionally, it enables continuous real-time video synthesis on large-scale models exceeding 30 billion parameters without requiring model distillation or structural weight pruning."
+          ]
+        },
+        {
+          "id": "arxiv:2612.16755v1",
+          "headline": "Shopping Agents Force Platforms To Raise Universal Fees",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Peter Achim",
+          "url": "https://arxiv.org/abs/2612.16755v1",
+          "motif": "iron scale engraving",
+          "brief": [
+            "Autonomous shopping agents designed to bypass sponsored marketplace placements inadvertently trigger platform-wide retail price increases. When agents strip out platform ad auction revenue, the marketplace responds by raising baseline transaction commissions on all merchants, creating an inescapable cost pass-through that harms both adopting and non-adopting consumers.",
+            "The welfare loss is acute when adoption carries friction and product comparisons remain imperfect. Platforms actively block moderately effective shopping bots to preserve advertising yields, yet tolerate ultra-effective bots because elevated transaction commissions recoup the shortfall, while regulatory fee caps backfire by incentivizing platforms to ban shopping agents entirely."
+          ],
+          "expanded": [
+            "Independent shopping agents that eliminate sponsored listings erode the dual-monetization architecture of digital marketplaces. When search arbitrage removes merchant incentives to bid for sponsored placements, platforms substitute lost ad revenue by raising uniform ad-valorem transaction commissions. This structural pivot converts marketing overhead into marginal production costs for sellers, pushing wholesale and retail prices higher across the entire merchant catalog.",
+            "The paper models a platform balancing ad-auction revenues against transaction fees under endogenous search behavior, imperfect merchant substitution, and agent adoption costs. The equilibrium analysis maps platform optimization across variable agent search efficiencies, characterizing how fee adjustments and agent gatekeeping maximize platform surplus relative to consumer search frictions.",
+            "The model demonstrates that incomplete comparison under costly agent adoption yields a strict negative-sum outcome where every consumer is worse off. Because intermediate-efficacy agents erode high-margin ad bids without maximizing transaction velocity, platforms rationally ban them via technical access controls. However, once agents reach a threshold of near-complete market coverage, the platform accommodates them, successfully replacing ad income with increased gross merchandise commissions.",
+            "This mechanism alters marketplace merchant dynamics by disincentivizing marketing spend while compressing baseline unit margins. Deprived of sponsored placement visibility, small merchants face identical elevated platform commissions without organic discovery advantages. The structural outcome favors massive, low-margin catalog sellers capable of absorbing platform toll increases while surviving algorithmic price-matching sweeps.",
+            "These findings break the standard policy assumption that consumer-facing algorithmic comparison tools inherently compress monopoly rents. Furthermore, standard competition remedies backfire: capping marketplace transaction commissions prevents the platform from monetizing agent-driven volume, compelling marketplaces to defensively implement hard technological exclusions against all independent shopping agents."
+          ]
+        },
+        {
+          "id": "hf:2612.17541",
+          "headline": "Robot Policies Fail Timing Shifts From Action Chunking Leakage",
+          "domain": "AI",
+          "source": "arXiv / HF (30\u2191)",
+          "authors": "Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong",
+          "url": "https://arxiv.org/abs/2612.17541",
+          "motif": "pendulum clock etching",
+          "brief": [
+            "Imitation-learned robot policies fail to synchronize with uncontrolled external partners because action chunking architectures leak post-delay movement into waiting intervals. Rather than conditioning execution on partner state, chunked models default to pre-recorded temporal trajectories, executing premature actions when partners pause or vary operational speed.",
+            "Under the CollaParte benchmark, partner pauses collapse baseline policy success from 46% to 10%. The Fermata remediation framework corrects this by suppressing departure trajectory leakage through loss masking, static pose replacement, or wait detectors, recovering physical robot success under an eight-second pause from 22% to 50%."
+          ],
+          "expanded": [
+            "Current imitation learning algorithms in robotics internalize sequence duration rather than reactive synchronization. When deployed alongside external agents, such as human collaborators or independently actuated secondary arms, action chunking architectures consistently fail if partner timing deviates from teleoperated demonstrations. The failure stems not from spatial miscalculation, but from open-loop action chunks that leak subsequent execution steps into idle waiting states.",
+            "Lee et al. benchmark this breakdown using CollaParte, a suite decoupling bimanual manipulation demonstrations into an uncontrolled partner arm and an autonomous policy arm. The partner arm executes nominal spatial trajectories while introducing temporal shifts, including pauses and speed scale alterations. Evaluated models, notably pi-0.5, predict multi-step action trajectories across cooperative handovers, exposing how fixed-horizon chunking constructs an internal timer decoupled from environmental feedback.",
+            "When partner arms execute nominal schedules, the baseline pi-0.5 policy achieves a 46% task success rate. Introducing a partner pause during coordinated handovers drops this rate to 10%. If the policy is externally held stationary until the partner reaches its rendezvous point, the success rate immediately returns to 46%, proving spatial competency remains intact. Deploying the authors' Fermata interventions\u2014replacing leaked post-wait actions with static holding poses, masking them during training loss computation, or adding an auxiliary wait classifier\u2014elevates paused simulation success to between 27% and 34%. In real-world bimanual hardware deployments, pose replacement elevates performance from 22% to 50% under an 8-second pause.",
+            "The vulnerability isolates a structural defect in how chunk-based policies handle state-action boundaries. Because chunked horizons cross critical synchronization thresholds, the optimization objective inadvertently penalizes continuous state verification in favor of smooth, time-indexed rollout completion. Consequently, expanding context windows or token counts in transformer-based control models amplifies temporal rigidity rather than operational resilience unless action chunks are dynamically truncated at reactive decision boundaries.",
+            "The findings dismantle the assumption that scale and higher-frequency temporal ensembling solve collaborative multi-agent execution. Systems deployed in unstructured human-robot environments will predictably fail unless architectures enforce explicit causal gating over chunked trajectories. Fermata establishes that eliminating leakage across waiting states requires minimal computational overhead, offering an immediate patch for shared-workspace industrial manipulators without retraining foundational representation layers."
+          ]
+        },
+        {
+          "id": "hf:2612.17072",
+          "headline": "Coding Agents Transfer Robotic Skills Without Weight Retraining",
+          "domain": "AI",
+          "source": "arXiv / HF (28\u2191)",
+          "authors": "Peiyan Li, Tianyi Xia, Yunfan Lou",
+          "url": "https://arxiv.org/abs/2612.17072",
+          "motif": "clockwork diagram woodcut",
+          "brief": [
+            "Robot adaptation across varying embodiments, cameras, and scenes routinely requires new demonstration datasets and GPU-heavy policy retraining. OpenSauce replaces parameter fine-tuning with code-level skill distillation, enabling coding agents to port task-execution logic across heterogeneous hardware targets without modifying underlying model weights or collecting downstream data.",
+            "The framework decouples platform-agnostic procedural code from platform-specific Model Context Protocol (MCP) execution interfaces. By feeding target-platform interface definitions to an agent executing distilled task code, the system increases transfer success to 89.4\u201394.4% across real and simulated robots while cutting adaptation costs over 99% compared to vision-language-action baselines."
+          ],
+          "expanded": [
+            "Robotic cross-embodiment generalization has historically relied on end-to-end retraining of vision-language-action (VLA) models or world models, requiring intensive demonstration pipelines for every hardware alteration. OpenSauce shifts transferability from implicit neural weights to explicit programmatic task routines. By isolating task logic from hardware-specific API implementations, coding agents transfer operational experience across distinct kinematic designs and sensory configurations without retraining or demonstration capture.",
+            "The architecture operates by separating platform-agnostic procedural code from platform-bound environment interfaces mediated by Model Context Protocol (MCP) servers. The framework was evaluated across eight simulation suites and two physical robot embodiments under sim-to-sim, sim-to-real, and real-to-real transfer conditions. Distillation dynamics mirrored continuous optimization concepts, validating that early-stopping thresholds, task curriculum ordering, and joint skill distillation directly govern agent inference overhead and downstream compilation fidelity.",
+            "Distilled skill reuse cut adaptation runtime by 33.5% to 46.5% and token consumption by 29.8% to 47.7% relative to unassisted de novo synthesis. Mean test success advanced from 41.1% to 93.3% in sim-to-sim, 30.0% to 89.4% in sim-to-real, and 30.0% to 94.4% in real-to-real deployments. Compared to prevailing VLA and world-action models, the framework achieved 100% cross-platform transfer against a 61.3% baseline ceiling, retained 83.3% success under perturbation versus 70.7%, and compressed task adaptation costs from $192 to $0.88.",
+            "The paradigm demonstrates that symbolic, inspectable code provides superior compositional modularity relative to parameter-space representations for robot kinematics. Distilled programmatic structures evade the covariate shifts and morphology-mismatch pitfalls typical of monolithic control networks. Additionally, the abstraction layer permits low-cost open-weight models to adapt distilled tasks at a 73.9% lower operational cost while preserving execution rates, moving the deployment burden from GPU cluster fine-tuning to lightweight API calls.",
+            "This mechanism undermines the assumption that fleet diversification requires unified kinematic spaces or continuous real-world teleoperation collection. Hardware developers can deploy unstandardized robotic arms and camera topologies by provisioning local MCP drivers for standardized programmatic skill repositories. The framework effectively reduces multi-embodiment deployment from an empirical data-scaling problem to an automated, sub-dollar code refactoring routine."
+          ]
+        }
+      ]
     }
   }
 }
