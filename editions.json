@@ -3361,6 +3361,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 15 26": {
+      "10AM": [
+        {
+          "id": "arxiv:2612.19340v1",
+          "headline": "Reasoning Models Overtrade by Misjudging Market Price Impact",
+          "domain": "Finance",
+          "source": "arXiv econ.GN",
+          "authors": "Victoria Ruojie Li",
+          "url": "https://arxiv.org/abs/2612.19340v1",
+          "motif": "mercantile scale woodcut",
+          "brief": [
+            "Reasoning language models deployed as informed traders in Kyle market settings fail to deduce endogenous price impact. Despite possessing complete private information, models default to the assumption that their own orders will not alter clearing prices, treating market makers as passive liquidity pools rather than Bayesian inference engines.",
+            "This blind spot induces severe execution errors: between 20% and 33% of submitted orders exceed five times the trader informational advantage, transforming private value rents into realized capital losses. The deficit is entirely conceptual rather than arithmetic, as supplying a single descriptive sentence explaining counterparty inference instantly restores optimal execution sizing."
+          ],
+          "expanded": [
+            "Frontier reasoning models acting as informed market insiders fail the fundamental equilibrium condition of market microstructure: deducing that counterparty quotes adjust dynamically to aggregate order flow. Under classic Kyle (1985) market design, language models leverage informational advantages to determine trade direction but systematically fail to project how market makers extract signals from order volume.",
+            "The experimental protocol separated the insider decision process across five pre-registered settings into three explicit phases: recognizing counterparty belief updating, deriving the resulting price impact parameter, and executing an optimal multi-round order schedule. Prompts exposed reasoning models to four-round trading games varying only in whether the counterparty response rule was implicit, theoretically described, or supplied as an explicit coefficient.",
+            "When provided explicit impact coefficients, models solved the dynamic multi-round optimization problem exactly or adhered to strict myopic rules. Absent the explicit rule, models informed only that a Bayesian market maker set prices predicted zero price impact for their own flow; 20% to 33% of submitted trades exceeded five times the informed trader advantage. Supplying a single sentence detailing how market makers adjust quotes to expected insider behavior restored theoretical impact estimates and eliminated extreme volume anomalies.",
+            "This failure mode is mathematically distinct from classical behavioral distortions such as cursedness or information projection, which leave insider order sizing unaltered in Kyle markets. An agent assuming zero counterparty inference treats liquidity as infinite; once mechanical trading frictions or finite balance sheets are introduced, such agents over-trade catastrophically and reliably lose money despite possessing perfect valuation foresight.",
+            "The findings demonstrate that autonomous reasoning agents cannot safely navigate illiquid, quote-driven, or strategic order-matching environments via raw game-theoretic prompts. Deploying agentic execution algorithms without hardcoded price impact functions or explicit structural counterparty models guarantees severe adverse execution, transferring alpha directly to liquidity providers through massive volume overshoots."
+          ]
+        },
+        {
+          "id": "hf:2612.20551",
+          "headline": "Autonomous Needs Driven Synthesis Sustains Recursive Model Evolution",
+          "domain": "AI",
+          "source": "arXiv / HF (26\u2191)",
+          "authors": "Yanfei Zhang, Xu Lin, Gengsheng Li",
+          "url": "https://arxiv.org/abs/2612.20551",
+          "motif": "astrolabe copper engraving",
+          "brief": [
+            "Language model capability scaling can proceed autonomously without external problem corpora after a minimal 1,024-sample cold start. By measuring token-level Kullback-Leibler divergence between a base student model and a post-reinforcement-learning teacher, systems can generate targeted training problems that specifically stress capability gaps.",
+            "Implementing this architecture via on-policy distillation, outcome-advantage problem filtering, and Group Relative Policy Optimization over nine iterations on Qwen3-4B improves six-benchmark mathematical accuracy by 24.28 percentage points to 68.05%, while driving AIME2024 performance from 28.96% to 60.42% and transferring zero-shot to programming."
+          ],
+          "expanded": [
+            "Sustained reasoning capability expansion in large language models does not require continuously curated external problem sets or brute-force prompt engineering. The SENS framework establishes that an internal feedback loop\u2014forking an identical architecture into a student and an RL-trained teacher\u2014can sustain performance compounding by isolating policy divergence and generating targeted synthetic challenges against an execution verifier.",
+            "The protocol initializes with a single cold-start update on 1,024 external math tasks, after which external data ingestion terminates entirely. In each generation round, an internal synthesizer produces candidate problems designed to maximize conditional teacher-student token divergence; student policies absorb teacher distributions via on-policy distillation, candidates are filtered by verifiable outcome advantage under a finite-integer interpreter, and the student executes GRPO to instantiate the subsequent cycle's teacher.",
+            "Applied across nine autonomous rounds using Qwen3-4B, SENS elevated aggregate accuracy across six standard mathematics benchmarks from 43.77% to 68.05%, representing an absolute gain of 24.28 percentage points over the initial post-cold-start baseline. Performance on AIME2024 expanded from 28.96% to 60.42%, with 45.33% of the net margin deriving from out-of-distribution geometry and continuous mathematics domains absent from the generative prompt vocabulary.",
+            "The mechanism confirms that policy distillation across identical model architectures bypasses capacity-mismatch degradation, allowing micro-budget synthetic transfers to encode dense reasoning traces without policy collapse. Because problem selection filters directly for teacher-over-student accuracy deltas alongside divergence, the optimization trajectory continuously discovers novel orthogonal gradient directions rather than repeatedly reinforcing solved extrapolation trajectories.",
+            "The results undermine the assumption that post-training reasoning scaling hits immediate asymptotic ceilings without massive, diverse human-labeled problem repositories. By coupling programmatic verification with internal divergence mining, practitioners can bootstrap autonomous post-training pipelines that cross-transfer into orthogonal tasks like software synthesis without domain-specific data generation tooling."
+          ]
+        },
+        {
+          "id": "hf:2612.22942",
+          "headline": "Repurposed 3D Point Trackers Yield Zero Shot Manipulation",
+          "domain": "AI",
+          "source": "arXiv / HF (21\u2191)",
+          "authors": "Jini Yang, Chenglin Cui, Seungryong Kim",
+          "url": "https://arxiv.org/abs/2612.22942",
+          "motif": "surveyor caliper engraving",
+          "brief": [
+            "The Track Action Model repurposes video-diffusion 3D point tracking into an operational manipulation policy, generating continuous robotic trajectories from a single RGB-D observation and a language prompt. Instead of synthesizing raw video frames or routing decisions through semantic tokens, the system forecasts dense 3D point motion anchored to the source scene and decodes end-effector actions directly from point-level latent representations.",
+            "Trained exclusively on synthetic trajectories, the architecture achieves zero-shot real-world transfer across tasks involving liquid pouring, visual distractors, and target occlusions. Retaining dense tracking supervision during action-head training preserves spatial priors, allowing the model to adapt to out-of-distribution spatial layouts and novel manipulation objectives using ten demonstrations where generative video and vision-language baselines fail."
+          ],
+          "expanded": [
+            "The Track Action Model (TAM) repurposes pretrained video-diffusion point trackers into continuous manipulation controllers. Conditioned on a single initial RGB-D observation and a natural language instruction, the architecture forecasts scene-anchored 3D motion fields. An integrated action head queries these motion latents at task-salient coordinates, regressing full trajectories of 6-DoF robot poses alongside discrete gripper actuation signals without intermediate step-by-step re-planning.",
+            "The training pipeline relies entirely on synthetic datasets, sidestepping the overhead of manual real-world teleoperation. Rather than predicting high-dimensional RGB future frames or learning end-to-end vision-language-action tokens, TAM abstracts manipulation into geometric point dynamics. The architecture preserves auxiliary dense tracking losses while optimizing the action head, enforcing spatial coherence across latent trajectories and preventing catastrophic forgetting of foundational physical priors.",
+            "Across physical evaluation regimes, the model demonstrates robust zero-shot sim-to-real transfer, navigating visual clutter, dynamic obstacles, and continuous fluid-pouring sequences. TAM consistently exceeds the task completion rates of both video-generation pipelines and simulation-trained vision-language models. With ten real-world demonstrations, the policy adapts to entirely new task geometries and extreme spatial layout shifts that induce catastrophic failure across standard baseline architectures.",
+            "The operational viability of TAM suggests that generative point tracking offers a superior inductive bias for robotics compared to full-frame video synthesis or large language tokenization. Directly querying 3D point latents removes the computational overhead of pixel-level decoding while maintaining high spatial fidelity. Pretrained video diffusion networks inherently encode sufficient 3D physical and temporal dynamics to guide real-world actuators when filtered through point-tracking representations.",
+            "This methodology challenges the necessity of gathering tens of thousands of real-world teleoperated demonstrations to achieve domain generalization in robotics. By demonstrating that synthetic point tracks translate directly to physical execution, it removes reliance on photorealistic domain randomization. Roboticists can bypass brute-force data collection pipelines in favor of fine-tuning low-parameter action heads over pretrained geometric motion priors."
+          ]
+        },
+        {
+          "id": "hf:2612.20507",
+          "headline": "LoopServe Schedules Looped Language Models at Step Granularity",
+          "domain": "AI",
+          "source": "arXiv / HF (10\u2191)",
+          "authors": "Sukmin Cho, Jihoon Kim, Seungjae Moon",
+          "url": "https://arxiv.org/abs/2612.20507",
+          "motif": "clockwork gear engraving",
+          "brief": [
+            "Looped language models execute a weight-shared Transformer layer iteratively across variable steps per token, but modern serving frameworks schedule strictly at inter-token boundaries. This structural mismatch induces coupled control, execution, and memory bubbles that leave 36% to 76% of GPU execution time unutilized when handling variable recurrence depths or early-exit decoding.",
+            "LoopServe eliminates this inefficiency by embedding an intra-token step layer beneath the standard token scheduler, using a declarative loop specification governed by a host-side state manager. Coupled with bucketed wave dispatch, an isolated CPU control core, and zero-copy 2D key-value cache indexing, the runtime drives active GPU compute to 77-90% and doubles serving throughput over existing engines under equivalent latencies."
+          ],
+          "expanded": [
+            "Production language model serving engines treat autoregressive generation as an atomic, token-by-token black box. Looped language models (LoopLMs) invalidate this assumption by routing activations through a shared block across dynamic step counts per token. When existing runtimes handle adaptive-depth routing, step-indexed 2D key-value states, or early-exit logic, coarse token-level batching introduces severe intra-batch stragglers and causes hardware utilization to collapse.",
+            "LoopServe reconstructs the serving architecture by inserting an intra-token Step Layer beneath an unmodified Token Layer. Recurrence semantics are bound through a declarative specification that isolates model variations into a single-writer, host-owned Step State. This architecture uses a dedicated CPU Control Core for asynchronous scheduling, executes bucketed wave dispatch to group uniform step computations, and relies on zero-copy address translation to index non-contiguous 2D key-value cache blocks without memory fragmentation.",
+            "Evaluated across four distinct LoopLMs, LoopServe expands active-kernel GPU time from a baseline range of 24-64% up to 77-90%. Under per-request variable depth policies, it delivers a 1.69x geometric mean capacity gain over unmodified fixed-depth vLLM. Under iso-accuracy early-exit decoding on dense checkpoints, capacity expands by 1.38x to 1.80x, proving that dynamic depth benefits survive production concurrency constraints.",
+            "Under matched latency thresholds, LoopServe supports 2.0x higher request rates than loop-adapted SGLang and 2.7x higher rates than patched vLLM forks. The architecture also integrates exact adaptive self-speculative decoding via a 15-line loop specification, yielding a 1.55x geometric mean serving capacity over baseline deployments and outperforming static self-speculation saturation throughput by up to 23.8%.",
+            "This runtime invalidates the conventional coupling between model architecture and token-bound scheduling primitives. By isolating recurrence from token emission, LoopServe demonstrates that parameter-efficient, weight-tied architectures can be served at full GPU saturation, eliminating the historical throughput penalty that favored feed-forward over recursive transformer topologies."
+          ]
+        },
+        {
+          "id": "hf:2612.06439",
+          "headline": "Discrete Flow Matching Unifies Multimodal Diffusion Transformers",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Onkar Susladkar, Tushar Prakash, Kiet A. Nguyen",
+          "url": "https://arxiv.org/abs/2612.06439",
+          "motif": "copperplate scribe engraving",
+          "brief": [
+            "Multimodal Diffusion Transformers (MM-DiTs) inherently attend across image and text tokens, yet their deployment has been largely confined to pixel synthesis and localized editing rather than extended linguistic deliberation. UniFlux adapts the open-weight Flux foundation model into a unified understanding and generation system, executing coherent long-sequence multimodal reasoning while preserving native text-to-image synthesis fidelity within a single parameter envelope.",
+            "The architecture discards full-sequence continuous text denoising in favor of block-wise discrete flow matching, eliminating autoregressive decay and compounding errors across multi-step visual reasoning tasks. Alignment is achieved via X-GRPO, an asymmetric cross-modal reinforcement learning framework that couples independently normalized text-reasoning and image-reconstruction advantages through a positive-gated multiplicative objective, allocating policy credit only when a rollout improves both modalities simultaneously."
+          ],
+          "expanded": [
+            "Standard multimodal systems rely on bifurcated pipelines that graft autoregressive large language models onto visual encoders and diffusion decoders, generating substantial inference latency, cross-modal synchronization overhead, and interface representation bottlenecks. While Multimodal Diffusion Transformers (MM-DiTs) natively support bidirectional attention across vision and language vectors, using them for open-ended textual reasoning has historically failed due to the instability of full-sequence text denoising and weak cross-modal feedback mechanisms. UniFlux refactors the pretrained Flux architecture into a single model capable of interleaved multimodal generation and deliberation without architectural bifurcations.",
+            "UniFlux implements block-wise discrete flow matching to generate textual rationales, processing tokens in structured sub-sequence blocks governed by directional vector fields that preserve dense bi-directional attention to visual latents. To fine-tune the combined space, the authors introduce X-GRPO (Cross-modal Group Relative Policy Optimization). X-GRPO computes relative advantages for language reasoning quality and visual reconstruction fidelity against intra-group baselines, then calculates the joint rollout reward through positive-gated multiplication. Under this constraint, gradients update only when an inference rollout exceeds baselines across both reasoning accuracy and visual fidelity simultaneously.",
+            "Empirical evaluation across eleven multimodal understanding and image generation benchmarks shows UniFlux matching or exceeding specialized standalone models. The system establishes leading performance figures among unified models on visual question answering and grounded reasoning benchmarks, eliminating the textual incoherence typically observed in diffusion-based text outputs. Simultaneously, downstream image generation evaluations confirm that reasoning fine-tuning causes zero degradation in base image synthesis quality, prompt adherence, or structural output metrics.",
+            "The success of X-GRPO indicates that multimodal alignment cannot be maintained through simple linear or additive scalar reward combinations, which consistently allow models to over-optimize language reasoning at the expense of generative visual quality. Multiplicative advantage gating eliminates this cross-modal reward hacking by treating linguistic rationale and image generation as strictly co-dependent tasks. Consequently, intermediate textual steps act as explicit geometric and compositional planning stages for subsequent pixel synthesis.",
+            "This work challenges the convention that autoregressive transformers are mandatory for complex chain-of-thought reasoning. By proving that discrete flow matching within continuous diffusion transformers scales to multi-step reasoning, UniFlux clears a path toward single-model multimodal systems where perception, deduction, and generative rendering share a unified, non-autoregressive latent space."
+          ]
+        },
+        {
+          "id": "arxiv:2612.21867v1",
+          "headline": "Smile Curvature Quantifies Volatility Swap Strike Bias",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PR",
+          "authors": "Frido Rolloos",
+          "url": "https://arxiv.org/abs/2612.21867v1",
+          "motif": "brass astrolabe woodcut",
+          "brief": [
+            "The fair strike of short-dated volatility swaps under local volatility can be resolved analytically from observable vanilla option smiles, bypassing numerical inversion of the Dupire local volatility surface. To first order in maturity, the spread between the zero-vanna implied volatility and the exact swap strike depends exclusively on at-the-money volatility level, slope, and curvature.",
+            "Monte Carlo testing across quadratic equity skews confirms that adding this smile-derived correction eliminates prevailing approximation errors at one- and three-month tenors. The formulation simultaneously establishes that pure local volatility surfaces define a strict upper bound for fair strikes generated by local-stochastic volatility engines calibrated to identical vanilla option books."
+          ],
+          "expanded": [
+            "Fair strike pricing for short-tenor volatility swaps reduces to an analytical expression governed directly by vanilla implied volatility metrics, eliminating the operational necessity of reconstructing underlying local volatility functions.",
+            "The framework refines the Rolloos-Arslan zero-vanna implied volatility benchmark via an asymptotic expansion to first order in maturity. The required parameter set is strictly limited to at-the-money implied volatility, its first derivative with respect to log-strike, and its second derivative. Validation was executed via Monte Carlo simulations over synthetic quadratic local volatility curves configured to replicate standard equity index downside skews at one-month and three-month expiries.",
+            "Applying the first-order analytical correction to the zero-vanna strike removes nearly all residual pricing discrepancy across both tested maturities. The formulation matches numerical path simulations without necessitating numerical integration across continuous strike domains or PDE grid solves for the local volatility surface.",
+            "To first order in maturity, the analytical local volatility strike constitutes an absolute mathematical upper ceiling for any local-stochastic volatility model calibrated to the identical vanilla implied volatility surface. Introducing an independent stochastic volatility component systematically deflates short-dated expected realized volatility relative to the pure local volatility framework.",
+            "This dynamic removes the reliance on compute-intensive calibration engines for intraday short-tenor volatility swap market making. Trading desks can price, quote, and hedge near-dated volatility exposures directly off observable vanilla skew metrics while deploying deterministic theoretical bounds to detect mispriced quotes from hybrid local-stochastic volatility models."
+          ]
+        },
+        {
+          "id": "arxiv:2612.21695v1",
+          "headline": "Relative order books decouple midprice activity calibration",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Peiguang Zhang, Heping Fang, Peng Yang",
+          "url": "https://arxiv.org/abs/2612.21695v1",
+          "motif": "monochrome ledger engraving",
+          "brief": [
+            "Standard limit order book normalization collapses spread geometry and introduces unit mismatch across heterogeneous equities. The Relative-state Limit Order Book predictor resolves this distortion by encoding order books into relative spatial coordinates paired with window attention and decoupled bid-ask branches, isolating execution activity from directional drift.",
+            "Empirical evaluation over 33 trading days on the Shanghai Stock Exchange confirms that predictive gains stem almost entirely from calibrating movement occurrence rather than directional accuracy. In contrast, comparative NASDAQ runs reveal that tight, one-tick markets favor basic linear logit models, defining hard boundary conditions for complex neural architectures in market microstructure."
+          ],
+          "expanded": [
+            "High-frequency limit order book forecasting regularly fails to generalize across equities because tick sizes, queue depths, and static quote frequencies vary across assets. Conventional adaptive scaling and z-score normalizations compress meaningful spread variations or leak lookahead data into feature pipelines. The Relative-state Limit Order Book framework replaces fixed price grids with scale-invariant relative coordinates, decoupling structural book depth from absolute price levels.",
+            "The model combines relative-state spatial vectors with windowed temporal attention and distinct bid-ask processing branches. Testing was conducted across six equity panels over 33 consecutive trading sessions on the Shanghai Stock Exchange, accompanied by out-of-market benchmarking against ultra-dense NASDAQ order books. Models were evaluated using scoring rules partitioned strictly into directional accuracy and movement-activity components.",
+            "Across the Shanghai panels, relative order book representations outperformed standard z-score methods, with performance gains heavily localized in the accurate calibration of price changes rather than directional prediction. Depth-share imbalances remained highly predictive during static-quote phases. The dual-branch bid-ask separation proved most advantageous during lower-activity periods and for assets included in the training distribution.",
+            "Comparative tests between Shanghai and NASDAQ datasets reveal that underlying market microstructure dictates model utility. Ultra-liquid, single-tick NASDAQ books rendered deep attention networks redundant, with simple linear logit models matching or exceeding deep networks on raw execution speed. In wider-spread, event-clock regimes, advanced architectures operate effectively as activity-calibrated volatility estimators rather than directional alpha engines.",
+            "These results undermine the premise that deep sequence networks extract reliable directional alpha from limit order books in dense market regimes. By isolating activity calibration from directional noise, relative coordinate representations allow market makers to deploy standardized liquidity risk monitors across multi-asset universes without re-estimating scale-dependent price models."
+          ]
+        },
+        {
+          "id": "arxiv:2612.21309v1",
+          "headline": "Multidimensional Transaction Costs Yield Analytic Trading Boundaries",
+          "domain": "Finance",
+          "source": "arXiv math.OC",
+          "authors": "Junkee Jeon, Takwon Kim, Jehan Oh",
+          "url": "https://arxiv.org/abs/2612.21309v1",
+          "motif": "brass dividers engraving",
+          "brief": [
+            "The infinite-horizon CRRA portfolio choice problem across two correlated assets with proportional bid-ask spreads resolves into a planar free-boundary problem with guaranteed existence and uniqueness. By bounding the gradient of an auxiliary convex function within a bid-ask price rectangle, the Bellman variational inequality eliminates heuristic smoothing assumptions and establishes that a shadow price market fully supports the optimal policy under a sharp discount rate condition.",
+            "Multi-asset market frictions generate a closed no-trade polygon where the value function attains optimal local C2,1 regularity and globally Lipschitz thresholds. Boundary arcs governed by a single rebalancing constraint are real analytic, while corner vertices where both assets rebalance simultaneously exhibit H\u00f6lder continuous derivatives verified via exact integer arithmetic, proving that transaction costs in one asset exert direct, asymmetric distortions on the rebalancing boundaries of the other."
+          ],
+          "expanded": [
+            "Solving the infinite-horizon Merton consumption-investment problem across multiple correlated risky assets under proportional transaction costs requires resolving a Hamilton-Jacobi-Bellman variational inequality governed by four gradient constraints. The authors reduce this planar allocation model to a convex free-boundary system where trading thresholds delineate a closed no-trade domain. Under a sharp discount condition, the formulation guarantees the existence and uniqueness of an optimal consumption-investment trajectory without requiring prior assumptions regarding value function differentiability.",
+            "The analytical architecture maps the system into a two-dimensional state space of normalized wealth positions. Away from zero-position singularities, the reduced differential operator is uniformly elliptic, enabling the rigorous construction of a dual shadow price market that clears transactions at frictionless rates within the bid-ask corridor. Boundary regularity is established piecewise: free-boundary arcs governed by a single active trading constraint are proven to be real analytic, whereas corner vertices with two simultaneously active constraints are evaluated via a cubic rescaling that converges to the sum of two one-dimensional cubic equations.",
+            "Threshold differentiability at no-trade vertices requires the strict positivity of two cubic coefficients, verified through a Brownian stopping test and a deterministic polynomial check executed in exact integer arithmetic. The resulting value function achieves the optimal theoretical smoothness of locally Lipschitz second derivatives, paired with globally Lipschitz trading boundaries. Numerical solutions confirm that cross-asset spread shifts generate non-linear externalities: increasing the transaction spread on one stock directly distorts the trading boundaries of the companion stock and depresses total utility.",
+            "The structural coupling demonstrates that multi-asset execution cannot be decomposed into independent single-asset inventory bands. Rebalancing decisions for liquid equities are fundamentally constrained by the transaction costs, correlation, and volatility of less liquid portfolio constituents through cross-asset risk aversion. Consequently, institutional execution algorithms that optimize transaction costs additively across individual asset legs systematically miscalculate holding-period risk and trigger premature, yield-destructive rebalancing trades.",
+            "The derivation disproves heuristic smooth-pasting assumptions that impose uniform C2 regularity across no-trade corners without verifying boundary scaling criteria. Mathematically, it establishes the maximum regularity attainable for multidimensional singular control problems with non-smooth obstacle geometries. Computationally, it provides a deterministic foundation for algorithmic execution desks to calculate exact, non-linear no-trade zones and optimal liquidity buffers across correlated equities subject to asymmetric broker spreads."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
