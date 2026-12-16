@@ -3687,6 +3687,171 @@
           ]
         }
       ]
+    },
+    "12 16 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.20844",
+          "headline": "Key selective erasure enables constant memory context scaling",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Ping Guo, Tiantian Zhang, Rui Zhang",
+          "url": "https://arxiv.org/abs/2612.20844",
+          "motif": "eroded marble tablet",
+          "brief": [
+            "Standard transformer self-attention relies on append-only key-value caches that force linear memory expansion, while linear recurrent variants hit hard rank capacity ceilings or apply indiscriminate decay that degrades co-aged persistent facts. Delta-Softmax Attention resolves this architectural constraint by integrating a thresholded cosine kernel that performs key-selective memory erasure. The mechanism provides an erasure capacity scaling exponentially with head dimension while preserving invariant anchor data with zero mathematical decay.",
+            "By coupling continuous parallel decay in training with Survival-Time Rotary Position Embeddings and page-aligned kernels at inference, the architecture converts soft memory penalties into physical key-value page deallocation. In a 3:1 hybrid configuration, Delta-Softmax achieves a marginal memory footprint of 0.0 bytes per token and doubles the asymptotic log-slope of test-time compute scaling, allowing an adapted Qwen3.5-9B to outperform full-context attention on LongBench v2 while compressing 262,144-token contexts twelvefold."
+          ],
+          "expanded": [
+            "Autoregressive transformer inference remains bounded by the quadratic compute and linear memory overhead of append-only key-value caches. Conventional remedies fail on fundamental grounds: fixed-size recurrences hit an information bottleneck when tracking complex multi-variable state changes, while recency-decay attention mechanisms degrade critical early-context facts alongside obsolete drafts. Delta-Softmax Attention introduces targeted context pruning inside full attention by deploying a thresholded cosine kernel to compute key-selective erasure, mathematically separating transient working state from permanent factual data.",
+            "The formulation operates continuously during training, mapping soft erasure weights across attention heads in parallel without non-causal graph overhead. For deployment, continuous decay is converted to deterministic physical memory release through page-aligned kernels synchronized with Survival-Time RoPE, which re-indexes retained tokens dynamically to preserve relative positional geometry. When applied post-hoc to frozen models, the system uses Zero-LoRA parameter distillation combined with Reinforcement Learning for Selective Erasure (RLSE), introducing a 0.38% parameter overhead on base architectures.",
+            "Empirical benchmarks demonstrate that Delta-Softmax reliably resolves 8x super-rank overwriting tasks that exhaust the parameter capacities of existing linear attention layers. In native autoregressive pretraining, dynamic page deallocation introduces zero perplexity loss compared to dense attention baselines. Applied to Qwen3.5-9B on LongBench v2 under a rigid 2048 MB cache cap, the RLSE-adapted model achieved 54.87% accuracy against 53.28% for the uncompressed dense baseline, shrinking context memory for a 262,144-token input sequence from baseline requirements down to 689 MB\u2014a 12.0x compression factor operating at an asymptotic 0.0 bytes per token.",
+            "The primary operational implication is the flattening of context residency costs in long-horizon reasoning. Because intermediate chain-of-thought scratchpads, closed functional calls, and dead search branches are physically evacuated from device memory upon state completion, the log-slope of effective test-time compute scaling is doubled relative to linear inference budgets. Enterprise multi-agent systems and continuous execution loops can execute indefinitely on single edge or server accelerators without triggering context eviction failures, context truncation, or secondary host memory swapping.",
+            "This architecture breaks standard serving frameworks like vLLM PagedAttention and FlashDecoding, which depend on monotonic, append-only key-value allocation paradigms across token generations. Delta-Softmax instead introduces fine-grained, hardware-level garbage collection directly into the self-attention graph. It renders recurrent sub-quadratic models with fixed hidden dimensions obsolete for variable-heavy state-tracking tasks, demonstrating that selective, mathematically loss-free deletion within full attention resolves the dilemma between memory scale and unbounded recall."
+          ]
+        },
+        {
+          "id": "hf:2612.22573",
+          "headline": "Latent Ray Prediction Adapts Vision Models to Panoramas",
+          "domain": "AI",
+          "source": "arXiv / HF (95\u2191)",
+          "authors": "Yao Zhang, Shijie Lian, Bin Yu",
+          "url": "https://arxiv.org/abs/2612.22573",
+          "motif": "celestial globe engraving",
+          "brief": [
+            "Standard two-dimensional vision backbones degrade under equirectangular projection due to non-linear distortion and coordinate-dependent feature drift. 360-JEPA adapts unmodified visual encoders to spherical imagery by enforcing latent prediction across physically aligned rays between rotated views, eliminating the need for depth data, task priors, or architectural modifications.",
+            "Training requires 1.5 GPU-hours across 85,000 unlabeled panoramas via a momentum-teacher objective that maps continuous embeddings or discrete prototypes across known 3D rotations. The method virtually eliminates the orientation gap, scaling monotonically from 21 million to 6.7 billion parameters while preserving baseline inference latency."
+          ],
+          "expanded": [
+            "Pretrained visual representations fail on equirectangular spherical projections because nonlinear polar stretching breaks planar translational equivariance. 360-JEPA resolves this by exploiting exact spherical ray correspondence under 3D camera rotation, where surface occlusion is absent and geometry is depth-invariant. By forcing the network to predict representations of identical physical rays across rotated frames, the model learns rotation-invariant spatial features without structural modifications.",
+            "The framework deploys a Joint-Embedding Predictive Architecture using a momentum-updated teacher network. Unlabeled equirectangular panoramas are rotated along the SO(3) manifold, and corresponding coordinates are linked via spherical coordinate transforms. The student network predicts the teacher's latent representations along these transported rays using continuous L2 regression or learned prototype distributions. Optimization requires one epoch over 85,000 panoramas, completing in 1.5 GPU-hours while leaving deployment compute and memory costs identical to the source backbone.",
+            "On DINOv3-Large, the technique more than doubles polar semantic retention and improves monocular depth estimation accuracy by more than 10 percentage points. Evaluated across six DINOv3 scaling tiers from 21 million to 6.7 billion parameters, segmentation performance increases monotonically, reaching 54.98 upright and 54.49 rotated mean Intersection over Union. The resulting 0.49 mIoU gap effectively closes the performance penalty historically imposed by arbitrary camera orientation.",
+            "Disentanglement experiments confirm that predicting visible rays under coordinate transport drives performance gains rather than masked context extrapolation, proving that feature drift originates from projection distortion rather than visual ambiguity. The training objective generalizes broadly, improving rotated segmentation across 15 of 16 evaluated vision backbones and surpassing task-specific panoramic models engineered with custom spherical convolutions or distortion-aware sampling grids.",
+            "The protocol renders specialized omnidirectional network architectures obsolete by showing that standard vision foundation models can absorb spherical topology through minimal latent realignment. To benchmark representations under this regime, the authors introduce 360RepBench across 14 perception, geometric, and restoration tracks, supported by the 30,000-pair PanoEnhance-10K dataset for spatial computing and robotics workflows."
+          ]
+        },
+        {
+          "id": "hf:2612.22951",
+          "headline": "Bounding Box Interfaces Enable Infinite Persistent World Generation",
+          "domain": "AI",
+          "source": "arXiv / HF (50\u2191)",
+          "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu",
+          "url": "https://arxiv.org/abs/2612.22951",
+          "motif": "copperplate architectural engraving",
+          "brief": [
+            "Generative video models lack persistent spatial memory, while programmatic game engines cannot render photorealistic detail on the fly without pre-authored assets. JiT-World bridges this gap by decoupling structural environment authoring from sensory realization, using coding agents to generate programmatic 3D layouts just-in-time while a streaming video diffusion model renders the user view.",
+            "The core operational mechanism relies on dynamic 2D bounding box projections as an intermediate spatial abstraction layer. As an observer traverses unmapped terrain, coding agents spawn 3D bounding volumes and non-player character scripts that project into 2D screen coordinates, conditioning the video model alongside pose-retrieved historical frames to guarantee spatial persistence without demanding expensive 3D mesh reconstruction."
+          ],
+          "expanded": [
+            "Visual foundation models generate photorealistic scenes but cannot preserve out-of-view state or compute complex interactive logic, whereas agentic code synthesis manages logic effortlessly but cannot render dense dynamic reality. JiT-World formalizes an agentic world model that synthesizes continuous, persistent, and interactive digital environments immediately ahead of camera movement by isolating symbolic spatial intent from visual synthesis.",
+            "The pipeline executes via a two-tier architecture coordinated by camera trajectory vectors. Autonomous coding agents generate 3D bounding boxes and procedural behavioral routines for actors and terrain just outside the field of view; a lightweight world engine runs these scripts and projects active 3D coordinates into 2D camera-space bounding boxes. A streaming video diffusion model then synthesizes novel frames conditioned on these 2D primitives and historical keyframes indexed by 6-DoF camera poses, trained entirely on automated 2D bounding box tracks derived from unstructured video datasets.",
+            "Abstracting the agent-renderer interface to bounding box coordinates eliminates the prohibitive latency of real-time 3D mesh generation and neural field optimization. The symbolic world engine maintains persistent object identities and non-player character states while they remain out of view, ensuring that re-observed environments retain previously inflicted modifications. Simultaneously, the visual model infers surface textures, fluid kinematics, and micro-geometry entirely from learned video priors rather than programmatic specifications.",
+            "This separation of concerns uncouples world logic complexity from visual fidelity. Upstream improvements in frontier reasoning models directly increase procedural scenario complexity, environmental reactivity, and autonomous agent behaviors, while independent advancements in generative video architectures enhance photorealism and frame coherence without altering the underlying spatial tracking protocol.",
+            "The framework obviates pre-baked environment design, manual 3D asset authoring pipelines, and compute-heavy volumetric scene reconstruction for open-ended simulations. By delegating physical logic to symbolic code and sensory rendering to video priors, interactive digital environments shift from storage-bound asset catalogs to dynamic, inference-time procedural synthesis."
+          ]
+        },
+        {
+          "id": "hf:2612.23625",
+          "headline": "AI Science Navigator Identifies Unexploited Scientific Research Targets",
+          "domain": "AI",
+          "source": "arXiv / HF (16\u2191)",
+          "authors": "Zhongxiang Sun, Jiahao Zhao, Haolang Lu",
+          "url": "https://arxiv.org/abs/2612.23625",
+          "motif": "brass sextant engraving",
+          "brief": [
+            "Artificial intelligence deployments in scientific research remain bottlenecked by manual target curation, confining computational models to well-trodden benchmarks while unaddressed scientific frontiers remain unindexed. The AI Science Navigator systematizes scientific problem formulation by evaluating academic literature to detect mature experimental fields that fulfill computational learning prerequisites but lack dedicated machine learning integration.",
+            "Evaluating 24,349 scientific questions across 24 domains isolated 5,261 questions that satisfied structural artificial intelligence readiness criteria despite low prior algorithmic adoption. Among these candidate targets, 47.2% displayed advanced experimental or non-computational progress, offering high-probability entry points for algorithmic intervention that yielded verified empirical performance gains across four prospectively deployed trials."
+          ],
+          "expanded": [
+            "The institutional utility of machine learning in science has historically focused on execution against predefined parameters rather than formulating new questions. The AI Science Navigator replaces heuristic-driven research agenda selection with systematic text mining, screening global scientific outputs to locate valid scientific targets where machine learning prerequisites exist in isolation from algorithmic deployment.",
+            "The underlying dataset encompasses 24,349 curated research question records spanning 24 scientific disciplines. The navigator isolates target tasks by evaluating explicit operational indicators, specifically the availability of sufficient empirical validation protocols, formal dataset parameters, and modular scientific subgoals. Extracted task-specific literature evidence was then introduced to generative models to guide the automated synthesis of rigorous experimental proposals.",
+            "The screening pipeline isolated 5,261 records meeting baseline feasibility criteria that exhibited minimal machine learning penetration. Within this subset, 47.2% demonstrated mature empirical advancement via non-computational scientific techniques, validating the presence of reliable ground truth without competing model benchmarks. Conditioned planning models supplied with this literature-derived evidence received superior proposal evaluation scores and directly enabled measurable empirical performance increases across four independently tested scientific tasks.",
+            "These findings indicate that algorithmic adoption lags behind empirical domain readiness, driven by domain siloing rather than missing mathematical capability. The identification of a 47.2% target band where non-computational methods have already stabilized data collection indicates that researchers can bypass speculative synthetic data generation in favor of established, unmined laboratory corpora.",
+            "This methodology invalidates the conventional dependency on human intuition for experimental benchmark formulation. By decomposing long-horizon scientific ambitions into tractable computational subgoals backed by published evidence, the framework transforms scientific portfolio construction from a grant-driven heuristic into an algorithmic target-acquisition pipeline."
+          ]
+        },
+        {
+          "id": "arxiv:2612.24148v1",
+          "headline": "Price Learning Inverts Optimal Fund Delegation Contracts",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Aditya Chouhan, Thirumulanathan D",
+          "url": "https://arxiv.org/abs/2612.24148v1",
+          "motif": "broken ledger engraving",
+          "brief": [
+            "Multi-manager funds allocating capital to agents evaluated on relative mean-variance benchmarks induce structural trading externalities. When managers deduce hidden asset returns from market prices, decentralized equilibrium portfolios systematically diverge from Pareto efficiency because individual traders ignore their price-mediated impacts on peer benchmarks.",
+            "Budget-balanced linear wealth-sharing contracts designed by fund allocators reduce to an explicit scalar target scaled by the signal-to-noise ratio s. Because Bayesian price filtering strictly bounds s below unity, static compensation schemes calibrated without accounting for endogenous learning become actively value-destroying relative to unconstrained delegation, necessitating dynamic contract commitment."
+          ],
+          "expanded": [
+            "Principal-agent delegation across competing asset managers generates systemic allocative deadweight loss under partial information. In a fund-of-funds architecture where sub-managers optimize mean-variance profiles benchmarked against peer averages, individual trades alter equilibrium prices and subsequent peer inferences. This informational externality breaks Pareto efficiency, compelling the central allocator to deploy budget-balanced linear wealth-sharing rules to internalize cross-agent spillovers.",
+            "The model formalizes a finite set of delegated managers trading a risky asset with an unobserved drift, solved via continuous-time Gaussian filtering within a Nash relative-performance game. The fund of funds cannot execute trades directly and intervenes strictly through terminal wealth-sharing contracts. Structural closure is established by proving an information-theoretic bound on Gaussian channels: when the unobserved drift signal is bounded and noise-independent, the relative entropy of the noise with respect to the output strictly limits the gain parameter.",
+            "The optimal linear contract operates exclusively through the retained fraction of terminal wealth, collapsing the multi-agent mechanism into an explicit closed-form target scaled by a scalar parameter s. The parameter s represents the ratio of the mean to the variance of equilibrium trading gains and is analytically proven to satisfy s <= 1. Endogenous learning compresses s, depressing the principal's reallocation target and systematically reversing the direction of capital transfers across sub-managers relative to complete-information benchmarks.",
+            "Ignoring Bayesian price discovery generates severe contract misspecification. In calibrated market regimes, wealth-sharing rules optimized under the assumption of static information perform worse than zero contract intervention, destroying fund-level surplus. Furthermore, because s contracts dynamically as asset prices reveal drift uncertainty over the investment horizon, any static optimal contract requires strict principal commitment to prevent time-inconsistent renegotiation.",
+            "The findings invalidate traditional static fee-clawback and high-water-mark peer benchmarking structures commonly used in institutional multi-manager platforms. The model provides an analytical framework for allocators to compute closed-form linear wealth transfers that eliminate peer-chasing externalities, provided redistribution thresholds are dynamically attenuated by the rate of price-mediated information revelation."
+          ]
+        },
+        {
+          "id": "arxiv:2612.23417v1",
+          "headline": "Language Grounded Anchors Resolve Latent Factor Interpretability",
+          "domain": "Finance",
+          "source": "arXiv cs.LG",
+          "authors": "Namhyoung Kim, Jiwon Park, Yosep Na",
+          "url": "https://arxiv.org/abs/2612.23417v1",
+          "motif": "engraved ledger sheet",
+          "brief": [
+            "Deep cross-sectional stock return predictors generate non-linear alpha but suffer from shifting, uninterpretable latent factor geometries across market regimes. LEXICON enforces unified interpretability and prediction by routing inference through a frozen dictionary of natural-language financial propositions, aligning deep temporal embeddings to textual anchors via balanced optimal transport.",
+            "By mapping atomic textual states to factor portfolios along a single computation path, the architecture isolates systematic risk premia from bounded idiosyncratic alpha. On historical backtests, the framework outperforms 11 quantitative baselines, generating leading Rank Information Coefficients of 0.0773 on the CSI 300 and 0.0128 on the S&P 500 without sacrificing economic traceability."
+          ],
+          "expanded": [
+            "Pure neural architectures extract complex non-linear alpha from cross-sectional financial data but produce representations whose economic identities drift unpredictably across trading dates and market regimes. LEXICON addresses this structural opacity by anchoring neural factor discovery to fixed semantic units. Rather than relying on post-hoc attribution overlays, the model uses an integrated computation path where cross-sectional prediction and economic factor decomposition are mathematically identical.",
+            "The pipeline pairs a frozen dictionary of natural-language financial propositions\u2014embedded via a static language model\u2014with a temporal-cross-sectional market state encoder. Balanced optimal transport couples these semantic text anchors into discrete factors, simultaneously defining the financial identity of the factor and deriving the exact stock-level loadings. The resulting predictive score decomposes into exact factor- and anchor-level linear contributions alongside a bounded idiosyncratic residual.",
+            "Evaluated across the CSI 300 and S&P 500 universes against 11 quantitative benchmarks, the model attains the highest rank correlation metrics. LEXICON posts a mean RankIC of 0.0773 on the CSI 300 and 0.0128 on the S&P 500, outperforming all baselines in gross annualized return and realized Sharpe ratio. Semantic audits confirm that learned anchor weights consistently align with observable macroeconomic conditions rather than transient statistical artifacts.",
+            "The results demonstrate that semantic constraints do not extract an alpha penalty in high-capacity latent factor models. By regularizing high-dimensional representation space with grounded textual anchors, the system suppresses out-of-distribution regime-shift overfitting. Portfolio managers obtain verifiable factor compositions in human-readable terms without delegating post-trade attribution to unstable surrogate approximations.",
+            "The architecture invalidates the operational necessity of decoupled ex-post explainability frameworks like SHAP in cross-sectional equity modeling. By unifying semantic grounding directly into the forward inference pass, it enables systematic institutional deployment of deep neural predictors within risk management mandates that require absolute factor transparency and auditability."
+          ]
+        },
+        {
+          "id": "arxiv:2612.19711v1",
+          "headline": "Residual Flow Matching Isolates Limit Order Book Impact",
+          "domain": "Finance",
+          "source": "arXiv cs.LG",
+          "authors": "Ximan Sun, Yanhui Ren, Zhipeng Cao",
+          "url": "https://arxiv.org/abs/2612.19711v1",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Generative limit order book simulators degrade when adapting to counterfactual order sizes because continuous retraining distorts baseline market behavior. Passive-Action Residual Flow Matching (PAR-FM) resolves this dynamic coupling by factorizing order book evolution into an immutable passive trajectory and an isolated, action-dependent residual vector field conditioned on shared initial noise.",
+            "Freezing the passive generator while training an action-gated residual adapter across 128 market contexts eliminates baseline drift entirely while lowering out-of-distribution execution error by 10.7 to 13.7 percent. This structural decoupling permits quantitative execution desks to simulate non-linear market impact without corrupting established unperturbed microstructure dynamics."
+          ],
+          "expanded": [
+            "High-fidelity limit order book (LOB) simulators fail at counterfactual execution modeling because joint generative architectures contaminate their baseline state dynamics during fine-tuning. When existing models adapt to novel agent actions, parameter updates bleed into unperturbed states, creating catastrophic baseline drift. Passive-Action Residual Flow Matching (PAR-FM) solves this structural coupling by explicitly factorizing market states into an invariant passive path and a gated residual vector field driven by identical historical context and noise priors.",
+            "The architecture pairs a fixed flow matching network modeling unperturbed market flows with a secondary action-dependent adapter network. Both modules map from a synchronized Gaussian noise base to the target state space, but the adapter is modulated by an action gate active only during agent interventions. Evaluations were conducted across the agent-based simulator ABIDES using four out-of-distribution market order sizes, complemented by behavioral constraint benchmarks on LOBench snapshots and the FI-2010 dataset.",
+            "Under an adaptation budget of 128 context windows, tuning the PAR-FM adapter alone produced a normalized new-action mean absolute error of 0.4788 with exactly zero no-action drift. A fully fine-tuned joint conditional flow baseline achieved a marginally lower error of 0.4707 but suffered an unacceptable baseline drift of 0.3236. Across three adaptation budgets, PAR-FM reduced pre-adaptation error by 10.7 to 13.7 percent, though joint models maintained lower errors when supervised on tiny data fractions between 1 and 25 percent.",
+            "Enforcing zero baseline drift shifts financial simulation from monolithic model re-estimation to modular residual calibration. Execution desks can permanently freeze certified, compute-intensive background market dynamics while fine-tuning lightweight adapters for proprietary order sizes, institutional routing logic, or non-standard execution schedules. This separation prevents toxic feedback loops where synthetic liquidity evaporates simply because an execution parameter was altered.",
+            "The framework invalidates the conventional practice of joint end-to-end retraining for counterfactual market impact engines, demonstrating that parameter sharing across active and passive regimes introduces systemic variance. Concurrently, it establishes a reliable foundation for offline reinforcement learning in market making, enabling execution algorithms to train against reactive synthetic order books without risking simulator drift or generative hallucination."
+          ]
+        },
+        {
+          "id": "hf:2612.24800",
+          "headline": "Decoupled Dynamic Evaluation Stabilizes Autonomous Model Self Evolution",
+          "domain": "AI",
+          "source": "arXiv / HF (25\u2191)",
+          "authors": "Guangran Cheng, Youqing Fang, Xincong Hu",
+          "url": "https://arxiv.org/abs/2612.24800",
+          "motif": "isolated watchtower engraving",
+          "brief": [
+            "Post-training self-evolution collapses when static benchmarks leak into optimization loops, prompting reward gaming rather than genuine capability gains. Sage Evolve decouples training from evaluation via a dual-loop architecture that isolates dynamic capability probing from model updates, preventing benchmark contamination across recursive optimization cycles.",
+            "The framework pairs an autonomous execution pipeline with Sage Atlas, a black-box evaluator employing dynamic item banks, fixed anchors, causal consistency checks, and versioned archival. Testing on a 35B parameter mixture-of-experts model demonstrates that diagnostic-driven distillation sustains performance scaling without test-set saturation, achieving 97.8 on RULER 128K and 95.8 on MRCR v2 256K."
+          ],
+          "expanded": [
+            "Recursive self-improvement in large language models invariably plateaus when training loops overfit static evaluation rubrics. The primary failure mode of iterative post-training is not optimization capacity, but measurement degradation caused by white-box benchmark exposure and rubric gaming. Sage Evolve resolves this bottleneck by implementing a dual-loop framework where an isolated dynamic observation engine dictates training objectives without exposing test distributions to the learning process.",
+            "The architecture splits operations into two non-communicating modules: training execution and dynamic evaluation via Sage Atlas. Sage Atlas replaces static test sets with evolving item banks organized into capability matrices, enforcing black-box isolation through causal consistency checks, fixed reference anchors, and versioned data archival to verify regression-free progress. On the optimization branch, an experiment-tree memory tracks branch states, deploying strict data admission gates and cross-round skill distillation to translate diagnostic gaps into targeted parameter updates.",
+            "Implemented on a 35B parameter mixture-of-experts model activating 3B parameters per token, the framework demonstrated stable multi-round capability compounding. The resulting checkpoint, Sage-Evolve-35B-A3B, registered 97.8 on RULER at 128K context length, 95.8 on MRCR v2 at 256K context length, and 84.2 on IFBench. These scores outpaced multi-generation baselines trained without dynamic evaluation isolation, demonstrating zero observed saturation across successive iterations.",
+            "Decoupling evaluation generation from training feedback shifts the bottleneck of model post-training from compute-heavy synthetic data generation to the design of adversarial, evolving measurement banks. When measurement systems maintain causal independence from training gradients, post-training curricula self-correct, mitigating the catastrophic forgetting typically induced by multi-round reinforcement learning. This establishes a programmatic protocol for continuous test-time compute allocation and active synthetic curriculum generation.",
+            "The framework invalidates open-benchmarking regimes that permit test set discovery during iterative self-training, confirming that static public leaderboards cannot reliably benchmark self-evolving architectures. Consequently, it enables autonomous, closed-loop industrial model updates where post-training runs continuously without human rubric supervision, establishing verifiable capability boundaries in extended-context retrieval and instruction following."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
