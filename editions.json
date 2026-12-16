@@ -3851,7 +3851,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "nber:465fde0001",
+          "headline": "Chinese Refiners Weaponize Limit Pricing Against Western Subsidies",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36117#fromrss",
+          "motif": "smelting furnace engraving",
+          "brief": [
+            "China preserves global control over critical rare earth supply chains via strategic overproduction and limit-pricing at the refining tier rather than through upstream extraction monopolies. Downstream advanced manufacturing exhibits near-zero short-run input substitutability, allowing the incumbent Chinese refining cartel to suppress international competitor entry by calibrating price drops against foreign industrial subsidies.",
+            "Optimal non-Chinese industrial strategy faces a stark trade-off: Western economies capture the largest consumer-surplus windfalls when state subsidies remain set marginally below the market entry threshold, which forces Chinese refiners to dump output aggressively to defend market share. Achieving structural geopolitical security, however, requires subsidizing dedicated midstream refining capacity, as upstream mining diversification does not dilute Chinese price-setting leverage."
+          ],
+          "expanded": [
+            "China sustains global dominance in rare earth supply chains by deploying strategic limit-pricing in the intermediate chemical refining stage. By exploiting high fixed entry costs and rapid marginal scalability, incumbent Chinese refiners strategically overproduce to depress global market prices whenever foreign capital attempts to commercialize competing separation infrastructure.",
+            "The authors construct a quantitative multi-country general equilibrium model linking three vertical tiers: raw mining, chemical refining, and advanced manufacturing. Utilizing confidential United States establishment-level microdata and an instrumental variable strategy anchored to China's 2011 export restriction shock, the study empirically identifies the low elasticity of substitution that governs intermediate rare earth demand in high-technology manufacturing.",
+            "Calibrated moments establish that downstream demand inelasticity confers extraordinary market power to incumbent refiners. As foreign governments deploy capital subsidies, the incumbent firm minimizes entry probability by lowering global prices toward marginal cost; the United States captures peak welfare when subsidies sit immediately beneath the threshold of commercial entry, extracting maximal Chinese limit-pricing discounts without incurring industrial operating deficits.",
+            "Policy interventions focused exclusively on upstream mining fail to insulate supply chains, as unrefined ores inevitably route back to Chinese chemical facilities for separation. Diversification of intermediate refining capacity is strictly superior to mining diversification, shifting market structure from entry deterrence to contested oligopoly and insulating advanced manufacturing sectors from export tax retaliation.",
+            "The analysis invalidates Western critical-mineral programs that rely on modest matching grants or focus primarily on mine permitting. Countering predatory limit-pricing requires either public capital guarantees structured to withstand prolonged Chinese below-cost pricing or targeted external tariffs that insulate domestic refining margins from foreign dumping."
+          ]
+        },
+        {
+          "id": "nber:e3ad9ac154",
+          "headline": "Agentic AI Forecasts Expand Empirical Sample Efficiency",
+          "domain": "AI",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36129#fromrss",
+          "motif": "engraved brass calipers",
+          "brief": [
+            "Traditional experimental measurement in product development relies on resource-intensive randomized controlled trials that leave substantial residual variance. Economists Ryan Kessler and Dmitry Taubinsky establish a mathematical framework that incorporates auxiliary forecasts from agentic artificial intelligence directly into empirical measurement pipelines, treating model output as formal prior data rather than speculative heuristics.",
+            "The architecture introduces forecast information\u2014the fraction of auxiliary forecast variance explained by latent ground truth\u2014as a sufficient statistic for downstream predictive accuracy and decision quality. Validated across more than 1,500 randomized experiments at Amazon, augmenting empirical trials with in-context AI predictions yields the statistical precision equivalent of expanding live sample sizes by 38 percent."
+          ],
+          "expanded": [
+            "Randomized experimentation remains the standard benchmark for causal evaluation across digital interfaces, yet physical testing incurs severe latency, user exposure costs, and persistent margins of error. Kessler and Taubinsky bridge the divide between non-experimental synthetic forecasting and rigorous causal inference, proving that auxiliary model estimates can be optimally combined with observed trial metrics without inducing systematic bias into final empirical evaluations.",
+            "The authors formulate the concept of forecast information, defining it as the proportion of variance across model predictions that traces strictly to true treatment effects. Estimated from a minimal set of empirical population moments, this metric proves to be a sufficient statistic for decision-making under joint normality, establishing an objective criterion to evaluate and rank generative models solely by their marginal informational utility in empirical workflows.",
+            "The framework was deployed on a dataset exceeding 1,500 production A/B tests conducted at Amazon. Empirical results demonstrate that forecast information scales directly with base model capability and the provision of relevant historical experiments as in-context examples. Conditioning higher-tier models on past experimental readouts generated forecast augmentations that matched the predictive precision of expanding physical test samples by 38 percent and improved policy selection efficiency by 37 percent.",
+            "The underlying mechanism relies on optimal statistical shrinkage: by measuring the exact covariance between AI predictions and historical true effects, the framework automatically downweights synthetic noise and hallucinations while retaining directional signal. This eliminates the operational risk of automated model bias, ensuring that low-confidence or ungrounded machine forecasts decay gracefully without corrupting empirical decision thresholds.",
+            "This methodology disrupts the structural tradeoff between sample size, experimental velocity, and inferential confidence. Large-scale engineering organizations can leverage synthetic priors to terminate underpowered tests early, decrease sample allocation to negative-yielding experiments, and evaluate low-traffic interventions that were previously economically non-viable due to statistical power requirements."
+          ]
+        },
+        {
+          "id": "nber:c15f01d2d4",
+          "headline": "Fractional Vaccine Dosing Reduces Pandemic Mortality By Twenty-Eight Percent",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36111#fromrss",
+          "motif": "apothecary scale engraving",
+          "brief": [
+            "Public health adherence to standard vaccine dosing protocols during acute supply bottlenecks maximizes individual efficacy at the direct expense of aggregate population survival. Under severe production constraints, rationing fixed active pharmaceutical ingredients into fractional doses trades marginal per-recipient protection for rapid baseline coverage, blunting epidemic transmission velocity before peak community spread occurs.",
+            "Calibrating non-linear dose-response curves against dynamic age-stratified transmission models reveals that optimal dose stretching cuts cumulative pandemic mortality by up to 28 percent relative to standard regimens. Optimal dose volume functions endogenously as a mathematical trade-off among current antigen inventory, logistical throughput, reactogenicity costs, and age-weighted infection fatality ratios, establishing fractional administration as an immediate supply multiplier."
+          ],
+          "expanded": [
+            "Fixed-dose clinical protocols during emergent epidemics misallocate scarce biological capacity by treating dosage volume as an invariant clinical constant rather than an allocative economic parameter. When manufacturing pipelines cannot match transmission speed, administering maximal doses to a minority leaves the broader population entirely unhedged, accelerating viral propagation and aggregate excess mortality across vulnerable cohorts.",
+            "The authors formalize this trade-off using a microeconomic optimization model integrated with an age-stratified dynamic epidemiological framework calibrated to empirical Covid-19 infection and fatality data. The framework models immunogenicity via non-linear dose-response functions, balancing diminishing marginal antibody returns and reactogenicity burdens against supply arrival curves and administration frictions to derive time-variant optimal dose volumes.",
+            "Numerical results establish that fractionating available supplies reduces total epidemic mortality by up to 28 percent compared to standard dosing protocols under benchmark supply scarcity. Because immune responses exhibit strong concavity\u2014where fractional quantities generate a disproportionately large share of maximal biological protection\u2014stretching active ingredients achieves community-wide dampening effects that far outweigh the slight reduction in individual clinical efficacy.",
+            "The optimal dosing schedule depends directly on the ratio between production expansion lead times and local viral doubling rates. Rapid fractional distribution effectively compresses the time required to cross critical herd-immunity thresholds, shortening the requisite duration of economic lockdowns, reducing acute care hospital utilization, and limiting individual adverse events caused by high-reactogenicity formulations.",
+            "These findings challenge current regulatory paradigms that restrict emergency approvals strictly to binary, pre-specified trial dosages during public health crises. Treating vaccine volume as an elastic variable permits public health agencies to synthetically multiply effective global supply by factors of two to four without requiring additional bioreactor infrastructure, fundamentally shifting procurement strategy from individual antibody maximization to aggregate loss minimization."
+          ]
+        },
+        {
+          "id": "nber:aa2bfdbf11",
+          "headline": "Dealer bank risk limits transmit cross-asset liquidity shocks",
+          "domain": "Finance",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36125#fromrss",
+          "motif": "iron balance engraving",
+          "brief": [
+            "Global dealer banks allocate risk capacity across distinct asset classes via internal, competitive desk limit ceilings rather than unconstrained aggregate balance sheets. When exogenous shocks widen intermediation margins in one asset class, internal treasury desks reallocate value-at-risk limits toward the newly profitable sector at the direct expense of other markets.",
+            "This zero-sum internal rationing mechanism turns bank-internal capital budgeting into a mechanical transmission channel for cross-asset contagion. Uncorrelated asset classes experience sudden liquidity withdrawals and widening bid-ask spreads not from direct cash-flow shocks or shared macro fundamentals, but because competing desks within the same primary dealers capture their allocated inventory limits."
+          ],
+          "expanded": [
+            "Large dealer banks govern multi-asset intermediation via decentralized trading desks constrained by centralized balance sheet and Value-at-Risk (VaR) allocations. Cross-asset capital allocation operates endogenously: internal risk limits adjust upward to capture higher risk-adjusted trading margins, directly siphoning finite capacity away from lower-yielding trading operations across unrelated markets.",
+            "Br\u00e4uning, Du, and Stein construct a causal identification framework leveraging idiosyncratic trading desk closures across major global dealer networks. These exogenous closures instantaneously destroy specialized market-making capacity in isolated asset classes, forcing surviving competitors to process higher order flow, widen local bid-ask spreads, and bid internally for incremental balance sheet headroom.",
+            "Following a rival desk's closure, surviving desks in the affected market capture elevated intermediation spreads and successfully secure higher internal risk limits. Concurrently, other desks within those same surviving banks face deterministic limit reductions, which mechanically drives up spreads and drives down liquidity in previously tranquil, unrelated product spaces.",
+            "Regulatory frameworks like Basel III's Leverage Ratio and the Fundamental Review of the Trading Book (FRTB) hard-cap bank-wide exposures, exacerbating this internal zero-sum friction. As aggregate risk-bearing capacity becomes inelastic at the parent holding company level, profitable localized dislocations aggressively cannibalize risk limits from secondary fixed income, foreign exchange, and equity derivative operations.",
+            "The findings invalidate classical models that treat individual asset class liquidity as independent or driven exclusively by macro sentiment and external capital inflows. Quantitative liquidity strategies and central bank interventions must account for dealer internal capital markets; liquidity injections targeting a single stressed sector can paradoxically starve adjacent markets if dealers reallocate VaR limits toward subsidized spreads."
+          ]
+        },
+        {
+          "id": "nber:69af5dd91b",
+          "headline": "Bank Credit Shocks Magnify Across Aggregate Output",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36122#fromrss",
+          "motif": "iron vault etching",
+          "brief": [
+            "Cross-sectional micro regressions systematically underestimate the macroeconomic impact of bank lending supply contractions by differencing out general equilibrium mechanisms. Aggregating firm-level loan disruptions across regional networks reveals that output losses compound at the national level rather than dissipating through competitor reallocation.",
+            "Local credit contractions depress regional aggregate demand and trade linkages, creating negative spillovers that drag down unexposed firms. Structurally aggregating micro elasticities with regional spillover constraints shows that the macroeconomic elasticity of aggregate output to bank lending supply is substantially larger than micro-level estimates suggest."
+          ],
+          "expanded": [
+            "Standard empirical designs measure credit supply shocks by comparing borrowing firms against unaffected peers, implicitly treating non-shocked firms as an invariant baseline. Juan Herre\u00f1o demonstrates that aggregating these microeconomic shocks into aggregate output yields invalid conclusions without formal general equilibrium modeling, as cross-sectional differencing eliminates the aggregate demand and factor price adjustments that determine macro elasticity.",
+            "The analytical framework integrates a multi-region, multi-sector trade model with firm-level working capital constraints and localized banking relationships. The structural equations link firm credit, employment, and regional factor markets, using empirical regional spillovers and cross-sectional elasticities to pin down the magnitude of general equilibrium feedback and input-output transmission.",
+            "The model shows that unaffected firms fail to absorb the market share of credit-constrained competitors because local aggregate demand contracts in tandem with credit supply. Accounting for inter-firm demand linkages and regional wage adjustments produces an aggregate output-to-credit supply elasticity that significantly exceeds cross-sectional employment and borrowing estimates.",
+            "Credit retrenchment operates as an endogenous productivity and demand shock simultaneously. As distressed lenders pull capital, affected firms scale back orders to intermediate input suppliers, propagating liquidity strains into businesses that maintain pristine balance sheets and relationships with liquid banks.",
+            "These findings break the standard practice of using micro-econometric lending elasticities as direct inputs for macroeconomic stress testing and macroprudential policy design. Regulators calibrating bank capital surcharges or liquidity rules risk underpredicting output collapses during credit crunches by ignoring regional spillover multipliers."
+          ]
+        },
+        {
+          "id": "arxiv:2612.24388v1",
+          "headline": "Uncertainty Over AI Factor Shares Guarantees Asset Bubbles",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Tomohiro Hirano, Keiichi Kishi",
+          "url": "https://arxiv.org/abs/2612.24388v1",
+          "motif": "engraved balance scale",
+          "brief": [
+            "Structural uncertainty over whether artificial intelligence complements or replaces labor ensures equity valuations contain a rational asset bubble. Under endogenous technological innovation, as long as market participants cannot verify whether capital or labor captures ultimate productivity dividends, equity prices fundamentally decouple from baseline cash-flow fundamentals to clear the dynamic market.",
+            "The speculative wedge cannot rotate entirely out of equities into risk-free stores of value without choking off technological financing and collapsing the growth regime required to sustain valuation premiums. Furthermore, if artificial intelligence ultimately replaces labor entirely and concentrates returns into capital, the bubble does not dissolve; it mechanically shifts into non-reproducible collateral such as land."
+          ],
+          "expanded": [
+            "Dynamic general-equilibrium modeling demonstrates that persistent ambiguity regarding factor share distribution under general-purpose technology mathematically requires equity markets to sustain speculative bubbles. Rather than acting as an aberration of irrational exuberance, the valuation premium is a structural equilibrium property generated whenever forward uncertainty over labor displacement versus capital augmentation remains unresolved alongside ongoing innovation.",
+            "The analytical framework deploys an endogenous growth model with overlapping generations, credit-constrained entrepreneurs, and stochastic productivity shifts between aggregate wage pools and corporate profit shares. The system isolates the conditions under which unique, globally stable trajectories emerge, explicitly testing asset pricing bounds against regimes where innovation depends directly on firm market capitalizations.",
+            "The model proves that the equity bubble is globally unique and structurally irremovable as long as growth and distribution ambiguity persist concurrently. Total migration of this bubble into external alternative assets is mathematically precluded: draining liquidity entirely from equity collapses the entrepreneurial credit collateral necessary to fund research, arresting economic growth and eliminating the macro environment required to maintain any bubble.",
+            "Resolving technological uncertainty in favor of capital does not yield a bubble-free steady state. If artificial intelligence permanently displaces labor and maximizes profits, the aggregate savings glut generated by high-income capital owners exceeds corporate financing capacity, redirecting speculative capital into fixed, non-reproducible collateral and creating self-fulfilling land bubbles.",
+            "The findings invalidate traditional central bank diagnostics that treat post-shock collapse as the sole proof of an asset bubble, showing that ambiguity itself creates structural mispricing. Monetary or regulatory interventions engineered to deflate technology equity premiums risk severing the credit-innovation loop entirely, while structural automation inevitably pushes speculative pressure upstream into physical real estate."
+          ]
+        },
+        {
+          "id": "nber:284d692d73",
+          "headline": "Global Economic Center Returns To The Eurasian Heartland",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36105#fromrss",
+          "motif": "surveyor map engraving",
+          "brief": [
+            "Measuring global economic output on a spherical geodesic median places the 2026 purchasing-power-parity center on the Russia-Kazakhstan border at 54\u00b0N, 63\u00b0E. The westward transatlantic pull of the nineteenth and twentieth centuries has reversed, returning global output gravity toward Eurasia before a projected drift toward the Persian Gulf by 2100.",
+            "Optimal freight routing collapses Mackinder's Heartland and Mahan's maritime doctrine into a single friction variable: the ratio of overland to maritime carriage costs. When overland transport exceeds 1.4 times ocean shipping, the global freight minimization point shifts abruptly from the Eurasian interior to the Suez maritime corridor; incorporating time costs places modern multi-modal logistics directly on this critical 1.4 margin."
+          ],
+          "expanded": [
+            "Global purchasing-power-parity economic mass has completed a full geographic cycle, shifting out of the North Atlantic basin and resettling into the Eurasian interior. Based on spherical geodesic optimization, the contemporary economic center of the world occupies the borderland between Troitsk, Russia, and Kostanay, Kazakhstan, with secular emerging-market growth steering the projected center toward the Persian Gulf by the end of the century.",
+            "The study resolves spherical distortion by contrasting Euclidean centers of mass, Fr\u00e9chet means, and geodesic medians across gridded global output, demographic distributions, and physical landmasses. It pairs spherical coordinates with a global land-sea Weber transport network containing operational maritime choke points, international container ports, and variable Arctic sea-ice lanes to compute the physical cost-minimizing global clearing point.",
+            "Historical trajectory calculations place the global economic median within South Asia prior to 1750, shifting northeast to the Tarim Basin by 1820, and migrating to the North Sea by 1950 under rapid Atlantic industrialization. By 2026, the geodesic median forms a broad Eurasian plateau around 54\u00b0N, 63\u00b0E, while the Fr\u00e9chet mean exhibits an artificial northward skew produced purely by the squaring of spherical distances rather than genuine economic clustering.",
+            "The spatial tension between Eurasian land power and Anglo-American sea power reduces strictly to the transport price parameter. If overland transit costs exceed ocean shipping by more than 40 percent, optimal economic accessibility pivots from the continental core to the Suez maritime chokepoint. Because accounting for transit velocity and inventory holding costs brings the current effective overland-to-sea ratio near this 1.4 threshold, small changes in rail infrastructure or maritime tolls cause discontinuous shifts in global logistical centrality.",
+            "The findings undermine transatlantic-centric supply chain architectures, demonstrating that high-income Western economies occupy an increasingly peripheral spatial footprint relative to global aggregate demand. As long-term economic convergence drives the median toward the Persian Gulf by 2100, infrastructure returns will concentrate across Middle Eastern and Central Asian transit corridors, penalizing oceanic-only shipping loops that fail to match the transit speed of overland Eurasian rail."
+          ]
+        },
+        {
+          "id": "nber:3f377a8be8",
+          "headline": "Agricultural Productivity Gains Increased Net French Carbon Emissions",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36119#fromrss",
+          "motif": "cleared forest etching",
+          "brief": [
+            "Aggregate agricultural productivity growth contracts aggregate farmland while expanding both rural forests and urban peripheries. Calibrated across seven decades of French regional reallocation, the carbon footprint of this structural transformation is positive: emissions generated by sprawling cities consistently surpass the carbon sequestered by newly generated forests.",
+            "Cross-sectional productivity gains attract local farmland, but general equilibrium price adjustments depress aggregate agricultural land demand nationwide. Distortionary agricultural subsidies systematically arrested this transition by artificially sustaining uncompetitive acreage, while unchecked metropolitan spatial expansion flipped the aggregate carbon balance into net degradation."
+          ],
+          "expanded": [
+            "Structural transformation is conventionally analyzed as an industrial labor migration, but its primary biophysical footprint is the spatial reallocation of land among agriculture, urban settlement, and forestry. In general equilibrium, agricultural productivity growth releases farmland into either carbon-sequestering biomass or carbon-emitting urban sprawl. In post-war France, the emissions generated by urban expansion dominated forest uptake, converting macroeconomic structural modernization into a net carbon source.",
+            "The authors construct a quantitative spatial equilibrium framework wherein agricultural, municipal, and forestry sectors bid for land under clearing goods and factor markets. The model is calibrated to a newly compiled empirical dataset covering approximately 1,500 French regions across the 1950 to 2020 period. The specification accounts for location-specific agronomic yields, transportation networks, housing demand elasticity, and the explicit carbon accounting of biomass accumulation versus urban commuting and construction footprints.",
+            "The general equilibrium response diverges sharply from cross-sectional intuition: while productive regions claim more local acreage, nationwide productivity gains suppress food prices and cause an aggregate collapse in cultivated area. Reforestation naturally reclaimed abandoned rural land, yet post-war urbanization expanded spatial footprints faster than forest carbon capture could compensate. Simultaneously, state agricultural subsidies concentrated capital in low-productivity margins, retaining sub-marginal acreage that market forces would have otherwise retired into wild carbon sinks.",
+            "Spatial policy interventions that preserve low-yield farming create a dual ecological friction. By preventing rural land from reverting to high-density forest ecosystems, agrarian retention policies suppress passive carbon sequestration while failing to arrest peripheral metropolitan land consumption. Uncoordinated land zoning in urban perimeters converts retired farmland into low-density, vehicle-dependent nodes, ensuring that agricultural efficiency improvements paradoxically exacerbate the aggregate carbon balance.",
+            "The findings invalidate the assumption that technological intensification in agriculture automatically yields environmental dividends through land sparing. Decoupling aggregate productivity growth from net emissions requires coupling agricultural modernization with strict urban containment and the targeted dismantling of marginal agricultural subsidies. Absent zoning restrictions on urban peripheries, efficiency shocks in the food system simply subsidize metropolitan land conversion, permanently canceling out rural sequestration potential."
+          ]
+        }
+      ]
     }
   }
 }
