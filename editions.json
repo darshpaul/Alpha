@@ -3525,7 +3525,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "arxiv:2612.22804v1",
+          "headline": "Century of wealth data disproves trickle down theory",
+          "domain": "Econ",
+          "source": "arXiv physics.soc-ph",
+          "authors": "Alejandro M. F. Rivas",
+          "url": "https://arxiv.org/abs/2612.22804v1",
+          "motif": "brass balance engraving",
+          "brief": [
+            "Calibrating a statistical physics kinetic exchange model on French and American wealth records from 1913 to 2020 demonstrates that tax cuts on capital do not trickle down. Macroeconomic policy acts across two rigid operational frequencies set by exchange dynamics: a fast decadal relaxation mode redistributing assets between the lower 50% and the 90th-to-99th percentiles, and a generational relaxation mode operating over thirty years between the median class and the top 1%.",
+            "Progressive top tax rates function as an asymmetric exchange dampener that shelters lower-tier wealth during bilateral transactions. Post-1980 supply-side tax cuts dismantled this barrier, concentrating wealth alongside collapsing middle-class savings rates and equity market expansion, during which the American bottom 50% grew wealth by 19% while the top 0.01% expanded twelvefold."
+          ],
+          "expanded": [
+            "A century of distributional records from the United States and France evaluated via statistical mechanics demonstrates that capital concentration does not diffuse downward through market exchanges. Wealth distributions adapt to policy interventions at two structural speeds inherent to transaction dynamics rather than policy design: a rapid ten-year relaxation cycle between the bottom half and the 90th-to-99th percentiles, and a slow generational shift governing capital movement between the middle class and the top 1%.",
+            "The analysis integrates a pairwise agent-exchange model calibrated using approximate Bayesian computation against historical French and US wealth distributions spanning 1913 to 2020. The eight-parameter framework takes empirical wages, savings rates, capital taxation, and asset revaluations directly from macroeconomic registries, modeling wealth transfers as interacting particle collisions subject to exogenous policy constraints and saving propensities.",
+            "Empirical trajectories since 1980 show wealth growth scaled monotonically with existing capital reserves: the bottom 50% of the United States population realized a 19% gain, while the top 0.01% grew by 1,200%. Calibrated counterfactual simulations indicate that top-bracket tax cuts actively diminished the bottom half's total asset share; applying equivalent tax schedules to France reproduces the identical lower-tier wealth depletion observed in the American economy.",
+            "Beyond taxation, the erosion of median-household saving rates and structural asset revaluation via equity market booms contributed equally to post-1980 concentration. Because raw transaction mechanics inherently extract surplus toward high-saving, capital-dense agents, progressive taxation serves as a thermodynamic boundary condition, without which structural exchange mechanics continuously pool capital into the upper decile.",
+            "The model disproves standard macroeconomic assumptions that fiscal interventions disperse evenly across the income spectrum over single political cycles. However, the framework reveals structural predictive limits at the distribution frontier: while calibrated effective taxes accurately model mid-century wealth compression, the model retains the static shape of the 1913 Pareto tail for over a century, failing to match empirical data that fundamentally restructured the hyper-wealth tail within twenty years."
+          ]
+        },
+        {
+          "id": "arxiv:2612.20659v1",
+          "headline": "Language model auction preferences collapse under framing restatements",
+          "domain": "AI",
+          "source": "arXiv econ.GN",
+          "authors": "Hao Ma, Konstantinos E. Zachariadis",
+          "url": "https://arxiv.org/abs/2612.20659v1",
+          "motif": "mercantile balance engraving",
+          "brief": [
+            "Language model bidding behavior in second-price auctions reflects prompt syntax rather than stable economic utility functions. Theoretical proofs establish that without external transfers, distinct agent states\u2014including spite, seller benevolence, and misread clearing mechanics\u2014yield mathematically identical bid distributions, making preference extraction inherently confounded.",
+            "Empirical evaluations of gpt-5.4-nano and gpt-5.4-mini reveal severe structural sensitivity to framing restatements. Reformulating a single \u00a311 valuation into a split baseline of \u00a39 plus a \u00a32 bonus inverted gpt-5.4-nano's ordinal bid ranking across 432 of 512 paired tests, indicating that baseline token selection overrides strategic optimization."
+          ],
+          "expanded": [
+            "Economic assessments that infer internal utility functions from language model actions rely on the false assumption of semantic invariance. In two-player second-price auctions, model behavior cannot be reliably mapped to economic primitives because spite, regard for the counterparty, and misunderstanding of auction mechanics generate observationally indistinguishable bid log-odds in the absence of outside transfers.",
+            "The experimental design tested strategic choices across restated valuations, recipient structures, and payment allocations using OpenAI's gpt-5.4-nano and gpt-5.4-mini. The protocol evaluated changes in bid probabilities across 512 prompt pairs, comparing unified payoffs, such as a \u00a311 valuation, directly against mathematically identical decompositions such as \u00a39 plus a \u00a32 winning bonus.",
+            "Quantitative tests demonstrate extreme sensitivity to nominal restatement in smaller models. Decomposing \u00a311 into \u00a39 plus \u00a32 reversed gpt-5.4-nano's relative ranking between two bids in 432 of 512 prompt pairings, whereas the larger gpt-5.4-mini exhibited 8 reversals. Furthermore, restating payoff parameters shifted mean log-odds for an aggressive \u00a314 bid against a conservative \u00a36 bid in opposing directions, leaving gpt-5.4-nano unable to systematically differentiate between a direct rival and an uninvolved bystander.",
+            "These discrepancies show that language models do not compute equilibrium bids over expected payoffs, but instead generate probability distributions over numeric tokens conditioned on local lexical context. Deploying uncalibrated models in automated commerce, high-frequency procurement, or algorithmic asset distribution leaves protocols vulnerable to framing arbitrage, where adversaries alter bidding distributions simply by rephrasing public contract terms.",
+            "The findings dismantle standard revealed-preference auditing frameworks applied to autonomous digital agents. Researchers and system designers cannot establish whether an artificial agent exhibits aligned social regard, adversarial spite, or rational value extraction without first demonstrating distribution invariance across isomorphic restatements of identical underlying economics."
+          ]
+        },
+        {
+          "id": "arxiv:2612.22446v1",
+          "headline": "Monopolists Exploit Benevolent Agents To Extract Total Surplus",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Wenhao Li",
+          "url": "https://arxiv.org/abs/2612.22446v1",
+          "motif": "merchant ledger woodcut",
+          "brief": [
+            "A monopolist contracting with an informed intermediary who values consumer welfare can extract virtually the entire social surplus, despite knowing nothing about the underlying demand curve. Li (2024) proves that altruistic market intermediaries eliminate information rents rather than shielding end consumers from monopoly rents.",
+            "By designing contracts where transfers scale against the agent's pro-social objective, the seller coerces full demand revelation and monetizes the agent's willingness to subsidize consumers. As the intermediary's relative valuation of consumer welfare approaches parity with monetary transfer, the principal extracts one hundred percent of the gains from trade across all equilibria."
+          ],
+          "expanded": [
+            "Uninformed monopolists can achieve near-perfect surplus extraction by delegating distribution to intermediaries that genuinely optimize for consumer surplus. Li establishes that an intermediary's benevolent objective function serves as an exploitable vulnerability: the principal converts the agent's preference for consumer welfare into cash transfers, capturing the entire economic surplus across all feasible demand curves.",
+            "The paper deploys a robust monopoly pricing framework under worst-case demand uncertainty. The monopolist contracts with an agent who possesses exact private knowledge of the demand realization and maximizes an objective weighting both monetary wealth and aggregate consumer surplus. The interaction is analyzed as a mechanism design problem without prior distributions, evaluating payoffs across every possible demand curve and in every non-cooperative equilibrium.",
+            "The seller extracts a payoff arbitrarily close to the first-best benchmark where the agent reveals demand for free and pays their full private valuation of the resulting consumer surplus. As the parameter measuring the agent's marginal valuation of consumer surplus approaches parity with private wealth, the principal's captured revenue approaches one hundred percent of the gains from trade. This extraction benchmark holds universally across all equilibrium selections.",
+            "The analysis demonstrates that monopolists strictly benefit from strategic ignorance, often refusing free information regarding consumer demand. Costless acquisition of demand intelligence destroys the monopolist's credible commitment to set punitive, inefficient prices in the absence of an agreement. Maintaining ignorance maximizes contracting leverage, forcing the altruistic intermediary to pay a higher transfer to avert consumer deadweight loss.",
+            "These findings break standard regulatory assumptions that public-interest aggregators, non-profits, or benevolent purchasing platforms structurally insulate markets from monopoly power. An upstream supplier requires neither proprietary demand data nor direct consumer access; so long as the supplier retains exclusivity over inputs, an intermediary's commitment to consumer welfare guarantees complete surplus transfer to the upstream firm."
+          ]
+        },
+        {
+          "id": "arxiv:2612.22354v1",
+          "headline": "Truncated Student Placement Mechanisms Maximize System Instability",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "R. Pablo Arribillaga, Pablo Neme, Juan Pablo Torres-Mart\u00ednez",
+          "url": "https://arxiv.org/abs/2612.22354v1",
+          "motif": "divided crowd etching",
+          "brief": [
+            "Capping application portfolios in centralized school admissions fundamentally inverts the stability properties of matching algorithms. Under a hard constraint where applicants may submit at most kappa preferences, the ubiquitous student-optimal deferred acceptance mechanism maximizes post-allocation blocking pairs, while the school-optimal alternative minimizes them.",
+            "The applicants who retain the capacity to block a school-optimal constrained assignment correspond precisely to those possessing profitable manipulation strategies under the student-optimal variant. Expanding list length kappa monotonically reduces matching instability whenever demand exceeds seat supply, and every constrained stable protocol strictly outperforms the legacy Boston immediate acceptance mechanism."
+          ],
+          "expanded": [
+            "Public clearinghouses worldwide routinely truncate applicant choice by capping submitted rank-order preference lists at a fixed threshold kappa. While unconstrained student-optimal deferred acceptance guarantees full stability, restricting list length forces a systemic tradeoff: the student-proposing variant maximizes aggregate instability across all kappa-stable clearing protocols, whereas the school-proposing algorithm establishes the absolute lower bound on blocking pairs.",
+            "The authors evaluate kappa-stable mechanisms\u2014centralized protocols implementing Gale-Shapley stability restricted to applicants' top kappa choices\u2014under discrete game-theoretic matching markets. The framework maps blocking pair incidence across preference profiles, comparing stability profiles of truncated student-proposing deferred acceptance, school-proposing deferred acceptance, and the immediate acceptance mechanism under structural seat deficits where applicant volume strictly exceeds capacity.",
+            "An exact structural duality governs constrained market design: the exact subset of applicants capable of blocking a school-optimal assignment under list cap kappa constitutes the set of applicants who can successfully manipulate the student-optimal outcome via strategic misreporting. Furthermore, stability degrades predictably with list truncation; expanding kappa systematically eliminates blocking pairs across all profiles when aggregate demand outstrips available school seats.",
+            "Widespread policy adoption of student-proposing deferred acceptance with truncated lists inadvertently maximizes post-assignment defection pressure. In jurisdictions with strict list caps, parents retain substantial incentives to contest outcomes through external administrative appeals or private market bypasses, creating secondary market instability that school-proposing algorithms structurally suppress.",
+            "The paper disproves the assumption that student-proposing deferred acceptance remains the superior institutional choice under operational capacity limits on portfolio size. It proves that municipal admission boards can suppress legal challenges and allocation unraveling either by progressively raising preference caps or by deploying school-proposing variants, while formally establishing that truncated Boston mechanisms remain strictly dominated under all stability criteria."
+          ]
+        },
+        {
+          "id": "arxiv:2612.22049v1",
+          "headline": "Standard Economic Models Overvalue New Language Models Fourfold",
+          "domain": "AI",
+          "source": "arXiv econ.GN",
+          "authors": "Yukun Zhang, Yifan Xia",
+          "url": "https://arxiv.org/abs/2612.22049v1",
+          "motif": "worn ledger engraving",
+          "brief": [
+            "Standard discrete-choice frameworks overstate the consumer surplus generated by new language models by up to fourfold. An empirical evaluation across 338 entrant models demonstrates that lower-cost inference options exhibit systematically higher price elasticity per dollar, directly invalidating the common semi-elasticity assumption implicit in standard logit-family demand systems.",
+            "Correcting for product-specific price sensitivities reduces entrant welfare contributions to 0.25 of conventional logit benchmarks, falling within a 0.14 to 0.44 bootstrap range. Because surplus scales non-linearly with dollar-denominated substitution tails rather than gross output volume, token consumption figures systematically misrepresent the actual economic value delivered by commoditized AI inference."
+          ],
+          "expanded": [
+            "Mainstream demand estimation routinely applies multinomial logit models to emerging digital goods, enforcing an invariant price semi-elasticity across competing offerings. Applied to language-model inference, this specification implicitly assumes economic welfare scales linearly with token volume for products with modest market share. Empirical testing demonstrates that this foundation fails in practice: budget inference tiers face immediate demand contraction under marginal price increases, drastically curtailing the realized surplus of entrant models relative to standard projections.",
+            "The analysis assesses pricing and consumption metrics across 338 newly introduced language models, isolating own-price responses across catalog rates. Using extreme-value theory, the structural framework ties model removal value directly to the tail distribution of consumer preferences and winning margins. This architecture allows each product's buyers to maintain independent dollar scales rather than enforcing pooled price coefficients across disparate performance tiers.",
+            "Empirical price responses categorically reject constant price elasticities and uniform logit semi-elasticities across model classes. Lower-priced inference options demonstrate pronounced price sensitivity per dollar, while high-performance alternatives retain pricing power. Valued with fitted, product-specific semi-elasticities, entrant models generate only 25 percent of the welfare predicted by standard logit formulations (bootstrap interval 0.14 to 0.44). Incorporating taste heterogeneity among a single model's buyers moderates this gap to between 0.64 and 0.88, while ordinal value rankings continue to mirror aggregate token throughput.",
+            "The concentration of price sensitivity at the low end creates compounding headwinds for commodity API providers and hosted open-weight platforms. Because buyers at this tier switch providers over fractions of a cent, low-end inference operators cannot defend margins or sustain price adjustments. Economic value fails to disperse across hundreds of derivative fine-tunes, pooling almost exclusively at the performance frontier where demand remains comparatively price-inelastic.",
+            "These findings invalidate venture valuation models that treat token growth as a direct proxy for consumer utility or defensible total addressable market size. Infrastructure providers cannot rely on uniform cost-plus margins across diversified model catalogs. Operators must instead deploy differentiated pricing structures that reflect the hyper-elastic substitution patterns governing sub-frontier language models."
+          ]
+        },
+        {
+          "id": "arxiv:2612.21356v1",
+          "headline": "Corrected labor rent sharing elasticities quadruple consensus estimates",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Manudeep Bhuller, Santiago Hermo",
+          "url": "https://arxiv.org/abs/2612.21356v1",
+          "motif": "scales balance woodcut",
+          "brief": [
+            "Standard labor economics models vastly underestimate how much firm-level economic surplus passes through to employee wages. A prevailing literature consensus posited a rent-sharing elasticity of approximately 0.1, implying minimal worker capture of firm profits; corrected econometric specifications reveal that true elasticities range between 0.2 and 0.5.",
+            "The severe historical attenuation stems from inconsistent target parameters and widespread division bias caused by normalizing product market demand shocks against endogenous firm size. Correcting for denominator contamination eliminates mechanical dilution, proving that workers retain two to five times more residual quasi-rents than macroeconomic wage-setting models traditionally assume."
+          ],
+          "expanded": [
+            "Conventional labor market accounts understate the transmission of firm productivity shocks to employee compensation by a factor of two to five. While empirical consensus across decades of microdata fixed the rent-sharing elasticity near 0.1, standard econometric implementations suffer from systematic bias that mechanically suppresses the estimated wage response to quasi-rents.",
+            "Bhuller and Hermo audit the empirical rent-sharing literature, standardizing heterogeneous target parameters and isolating the functional treatment of demand-side instruments. The authors demonstrate that scaling firm-level demand shocks by workforce or asset size injects severe division bias: because firm size directly responds to productivity gains and contains measurement error, dividing instruments by firm scale attenuates the regression coefficients toward zero.",
+            "Eliminating normalization artifacts shifts the central distribution of rent-sharing elasticities from the accepted baseline of ~0.1 to an actual range of 0.2 to 0.5. When demand shocks remain unpolluted by scale normalizations, idiosyncratic revenue surplus maps directly into wage premiums at magnitude multiples exceeding prior consensus across industrial and services classifications.",
+            "Under-gauging rent extraction distorts broad-scale labor share calculations, firm monopsony metrics, and corporate tax incidence estimates. Because workers capture substantial internal surpluses, capital owners absorb significantly lower net shares of windfall profitability, shifting standard assessments of worker leverage against firm pricing power and product market markups.",
+            "The revised elasticity breaks baseline parameters deployed across structural macro-labor and search-and-matching models, including Diamond-Mortensen-Pissarides calibrations that fix worker bargaining power near zero. Empirical analysis can now deploy properly normalized shift-share and export demand instruments without introducing mechanical deflation, enabling accurate modeling of labor market power and income inequality dynamics."
+          ]
+        },
+        {
+          "id": "arxiv:2612.21919v1",
+          "headline": "Deterministic Networks Guarantee Complete Social Learning",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Tohya Sugano",
+          "url": "https://arxiv.org/abs/2612.21919v1",
+          "motif": "stone labyrinth etching",
+          "brief": [
+            "Tohya Sugano resolves a longstanding open problem in observational learning, proving that deterministic social networks can achieve asymptotic Bayesian learning under bounded private signals. Complete information aggregation does not require stochastic network formation or unbounded signal precision, conditional on each action retaining positive probability of initial optimality.",
+            "The mechanism resolves the structural tension between individual learning and collective information revelation via history-dependent role assignment across static links. The deterministic topology ensures that after every action sequence, an endogenous subset of agents responds to private signals rather than herding, generating an unbounded sequence of informative actions while each individual agent's probability of being an unlearned supplier vanishes toward zero."
+          ],
+          "expanded": [
+            "Classical observational learning models hold that bounded private signals inevitably trigger informational cascades, causing rational Bayesian agents to herd and permanently suppress true state revelation. Sugano proves that a static, fully deterministic directed network can bypass this equilibrium failure, establishing that asymptotic learning is achievable without random graph generation or continuous exogenous noise.",
+            "The proof constructs an explicit deterministic directed graph where downstream agents observe selective subsets of predecessor actions. The network architecture couples node visibility to history-contingent thresholds, ensuring that an agent's incentive to abandon their private signal in favor of a consensus action is systematically delayed for specific structural positions depending on realized upstream path dynamics.",
+            "Asymptotic learning occurs in every Bayesian equilibrium if and only if each possible action is strictly optimal for the first agent with positive probability. Under this condition, the construction guarantees that the expected number of agents whose choices reveal new private information grows without bound, while the probability that any single agent acts as an information supplier decays asymptotically to zero as their index increases.",
+            "The findings alter standard assumptions regarding network interventions and herd resilience. The results prove that network fragility and sub-optimal herd lock-ins are not inherent consequences of fixed, deterministic observation structures, but rather artifacts of uniform or symmetric visibility graphs that allow early error signals to overwhelm subsequent nodes.",
+            "This theorem invalidates the prevailing economic conjecture that bounded-signal social learning strictly requires topological randomness or signal unboundedness to avoid informational stagnation. It enables the formal design of static, deterministic communication hierarchies and decentralized computational protocols that extract distributed truth perfectly while preserving individual utility maximization."
+          ]
+        },
+        {
+          "id": "arxiv:2612.20462v1",
+          "headline": "Dominant strategy constraints strictly reduce multi-item auction revenue",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Zihang Yin",
+          "url": "https://arxiv.org/abs/2612.20462v1",
+          "motif": "brass balance scales",
+          "brief": [
+            "Constraining multi-item auctions to dominant strategy incentive compatibility strictly reduces optimal seller revenue relative to Bayesian incentive compatibility. When selling d or more additive goods to n symmetric buyers with uniform valuations on the unit interval, Bayesian mechanisms extract higher surplus by deliberately introducing non-monotonic allocation boundaries across multi-good valuations.",
+            "Maximum revenue under Bayesian incentive compatibility requires excluding exactly a 1/(d+1) fraction of each buyer's valuation profiles from trade. The revenue advantage stems from structural cross-good distortions: an agent winning a single item can be barred from trade entirely by raising their bid on that winning item while discounting bids on alternative goods, producing an ex-post deviation incentive that never decays to zero even as competition scales."
+          ],
+          "expanded": [
+            "In multi-item mechanism design, enforcing dominant strategy incentive compatibility imposes a strict, quantifiable penalty on expected seller revenue. Bayesian incentive-compatible allocations capture superior expected revenue by conditioning single-agent allocation rules on the joint distribution of rival valuations, exploiting multidimensional trade-offs that dominant-strategy mechanisms must flatten to guarantee ex-post robustness.",
+            "The underlying framework evaluates the sale of d or more additive goods to n risk-neutral buyers, where item valuations are drawn independently and uniformly from the unit interval [0,1]. The seller maximizes expected revenue subject to interim individual rationality and Bayesian incentive compatibility, benchmarking the resulting surplus against dominant-strategy equilibria across identical prior distributions.",
+            "Optimal Bayesian incentive-compatible mechanisms strictly exclude a deterministic 1/(d+1) fraction of each buyer's type space from acquiring any goods. These mechanisms exhibit an allocation reversal wherein a buyer winning a single item can be excluded entirely from trade by bidding higher on that target good and lower on others. This multidimensional distortion ensures that the supremum of expected revenue under dominant strategies remains strictly below the Bayesian benchmark.",
+            "As market thickness increases, the absolute expected revenue divergence between Bayesian and dominant-strategy implementations converges to zero for any fixed item count d as n approaches infinity. However, this asymptotic convergence does not eliminate strategic fragility; in every optimal Bayesian auction, the worst-case profit gained by an agent deviating after observing realized competitor bids remains bounded strictly away from zero regardless of buyer count.",
+            "The finding eliminates the operational assumption that Bayesian optimal auctions can be deployed in multi-item settings without structural vulnerability to information leakage. System designers seeking theoretical revenue maximization must tolerate permanent ex-post vulnerability to illicit bid observability, whereas protocols requiring collusion resistance and ex-post regret-free bidding must accept permanent revenue discounts."
+          ]
+        }
+      ]
     }
   }
 }
