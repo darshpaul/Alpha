@@ -4013,6 +4013,171 @@
           ]
         }
       ]
+    },
+    "12 17 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.21769",
+          "headline": "Direct Reconstruction Gradients Replace Auxiliary Losses in Quantization",
+          "domain": "AI",
+          "source": "arXiv / HF (35\u2191)",
+          "authors": "Joowon Kim, Jung Hyun Lee, Joonsuk Park",
+          "url": "https://arxiv.org/abs/2612.21769",
+          "motif": "geometric compass engraving",
+          "brief": [
+            "Standard vector-quantized tokenizers rely on heuristic codebook and commitment losses to bridge non-differentiable nearest-neighbor operations, but these auxiliary objectives frequently diverge from or actively oppose true reconstruction gradients. Consequently, existing pipelines expend capacity balancing surrogate latent distances rather than optimizing end-to-end pixel fidelity.",
+            "Pull-Push Vector Quantization (PPVQ) routes reconstruction gradients directly to all codebook entries through a Gaussian kernel over encoder-feature distances. Codes pull toward features when selection reduces total reconstruction loss and push away when it increases error, eliminating auxiliary objectives while preventing codebook collapse across autoregressive visual models."
+          ],
+          "expanded": [
+            "Discrete vector-quantized representations form the primary tokenization layer for autoregressive visual generation, yet standard argmin code selection severs the computational graph. Existing architectures circumvent this barrier by introducing auxiliary codebook and commitment losses that pull latent codes and encoder outputs toward each other in encoder space. However, empirical inspection shows that standard codebook loss gradients correlate poorly with true reconstruction error, while commitment loss gradients exert an update direction opposite to the reconstruction gradient for the majority of encoder features.",
+            "Kim, Lee, and Park resolve this misalignment with Pull-Push Vector Quantization, replacing proxy objectives with continuous gradient broadcasting across the entire dictionary. PPVQ weights gradient flow via a Gaussian kernel applied to Euclidean distances between the encoder feature and every codebook entry. When selecting an alternate code would lower downstream reconstruction loss, the gradient pulls that entry toward the feature; when it degrades fidelity, the gradient pushes the code away. This smooth gradient routing trains the entire codebook using only the terminal reconstruction objective.",
+            "On ImageNet 256x256 benchmarks, replacing the quantization mechanisms of Factorized Vector Quantization and Information-Bottleneck Quantization with PPVQ consistently reduces reconstruction FID across all tested dictionary dimensions. Downstream class-conditional autoregressive transformers trained on PPVQ tokens register systematically lower generative FID scores. When the tokenizer and generative transformer are trained end-to-end under the GEAR co-training scheme, PPVQ cuts gFID by 18% to 30% compared to identical baselines running IBQ.",
+            "Eliminating auxiliary proxy losses removes a primary source of parameter tuning and architectural fragility in visual tokenization. Conventional pipelines require careful hyperparameter balancing to avoid dead codebooks, code collapse, and fuzzy reconstructions caused by over-regularizing commitment penalties. PPVQ enforces 100% codebook utilization purely through contrastive reconstruction forces, yielding higher per-token entropy without requiring codebook restart heuristics or artificial entropy regularization terms.",
+            "The architecture breaks the foundational premise that non-differentiable vector quantization requires surrogate distance penalties to navigate discrete bottlenecks. By aligning codebook updates exclusively with task-level reconstruction objectives, PPVQ enables seamless joint optimization of tokenizers and autoregressive backbones. This permits visual generative pipelines to discard detached, two-stage codebook training in favor of unified, end-to-end representation learning."
+          ]
+        },
+        {
+          "id": "hf:2612.11568",
+          "headline": "Language models fail to anticipate immediate user focus",
+          "domain": "AI",
+          "source": "arXiv / HF (81\u2191)",
+          "authors": "Yang Liu, Bo Wang, Enxi Wang",
+          "url": "https://arxiv.org/abs/2612.11568",
+          "motif": "broken compass engraving",
+          "brief": [
+            "Conversational artificial intelligence systems generate topical responses but fail to pinpoint the exact segments human operators prioritize. In real-world multi-turn dialogues, user focus settles prior to the end of an assistant's response in nearly half of all turns, while post-focus supplementary output registers an uptake rate below one percent.",
+            "State-of-the-art language models fail to exceed a 46 percent top-one hit rate when predicting mid-turn user focus, exposing a capability gap uncorrelated with general model scale. Front-loading verified focal content without altering underlying text reduces dialogue turns and restores task completion rates under constrained human attention."
+          ],
+          "expanded": [
+            "Current conversational architectures suffer from attention misalignment, producing verbose, topic-adjacent output that forces human operators to filter text for operational value. The primary point of failure is structural rather than topical: models cannot identify which specific segment of their output will capture immediate user attention, introducing cumulative operational latency across multi-turn interactions.",
+            "The findings derive from a 40,375-turn benchmark evaluating the User Attention Prediction task across real-world interaction histories. The task measures whether a model can identify the specific portion of its generated response that elicits human engagement, verified directly against the textual focus of the human's immediate follow-up input.",
+            "In 48 percent of analyzed dialogue turns, user focus falls squarely before the end of the model response, rendering trailing text obsolete; subsequent post-focus content demonstrates an uptake rate under one percent. All benchmarked large language models achieve less than a 46 percent top-one hit rate on these mid-response instances, with reasoning capabilities offering no reliable predictive advantage.",
+            "Common scaffolding strategies fail to resolve this predictive ceiling. The integration of long-term episodic memory, static user profiling, and agentic reflection modules yields negligible gains. While supervised fine-tuning captures marginal attention signals, it rapidly deteriorates into position-bias shortcuts and induces catastrophic forgetting across standard conversational capabilities.",
+            "The finding breaks the prevailing design paradigm that relies on exhaustive generative output to maximize multi-turn task success, showing that uncurated token volume degrades collaboration under human bandwidth limits. Conversely, the results validate architectural interventions that rank and front-load predicted focal content, compressing conversational turn counts without altering response substance."
+          ]
+        },
+        {
+          "id": "arxiv:2612.26674v1",
+          "headline": "Whitened Coordinate Geometry Unifies Robust Signal Portfolios",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Louis Jeannerod, Maxime Lapides, Florent Segonne",
+          "url": "https://arxiv.org/abs/2612.26674v1",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Mean-variance allocations constructed from predictive signals concentrate variance on low-predictability modes via inverse-covariance amplification. A geometric reformulation under whitened coordinates proves that disparate robust allocations\u2014including Eigenrisk Parity, the Geometric-Mean allocation, and Principal Portfolios\u2014are coordinate transforms of a single matrix alignment problem.",
+            "In whitened space, portfolio risk equals matrix norm, expected return equals alignment with the normalized predictability matrix, and isotropic allocations collapse to partial isometries. The resulting Isotropic-Mean framework eliminates asset-basis dependence, handles rectangular signal matrices, and yields an explicit one-parameter regularization path governed by independent scalar cubic equations."
+          ],
+          "expanded": [
+            "Linear signal-driven portfolio construction suffers from catastrophic error amplification when inverted asset covariances interact with mis-specified return predictability. Existing heuristics designed to temper this fragility\u2014such as Eigenrisk Parity, Geometric-Mean allocations, and Principal Portfolios\u2014rely on fragmented coordinate systems that obscure their mathematical equivalence. Mapping these strategies into whitened return space reveals that all linear signal allocations occupy a single continuous geometry defined by the alignment between an allocation matrix and the canonical directions of predictability.",
+            "The framework operates at population level under joint Gaussian assumptions with known covariance and predictability matrices. By rotating and scaling assets and signals into orthonormal white bases, a linear strategy becomes an n-by-p matrix whose Frobenius norm maps directly to portfolio risk and whose inner product with the cross-covariance matrix defines expected return. Diversification is decoupled from arbitrary asset bases and measured intrinsically via matrix anisotropy and the effective number of uncorrelated directional bets.",
+            "Within this whitened manifold, maximally diversified or isotropic allocations correspond strictly to partial isometries. The best-aligned isotropic strategy, termed the Isotropic-Mean, directly generalizes Eigenrisk Parity to over-determined signal dimensions while matching Principal Portfolios constrained by a whitened Euclidean ball. The interpolation between unconstrained Mean-Variance and the Isotropic-Mean, designated Isotropy-Regularized Mean-Variance, decomposes along the singular vectors of the predictability matrix, reducing the global matrix optimization to n decoupled scalar cubic polynomials.",
+            "The geometric view demonstrates that Mean-Variance fails out-of-sample not because signals lack power, but because extreme eigenvalues of inverse covariance force disproportionate capital into high-noise canonical modes. By anchoring allocations to partial isometries, capital allocation scales with singular values rather than inverted singular values, bounding drawdowns induced by directional mis-specification while retaining exposure to verified signal subspaces.",
+            "This formulation eliminates the need for ad-hoc heuristic regularizations that depend on arbitrary asset labeling or manual covariance shrinkage targets. It enables systematic, closed-form interpolation between pure Sharpe maximization and invariant directional robustness across arbitrary signal geometries, providing a unified analytical benchmark for multi-asset quantitative execution architectures."
+          ]
+        },
+        {
+          "id": "hf:2612.25958",
+          "headline": "PixVerse Omni Unifies Long Context Video Generation",
+          "domain": "AI",
+          "source": "arXiv / HF (45\u2191)",
+          "authors": "Lionel Deng, Muyuan Lin, Jason Chen",
+          "url": "https://arxiv.org/abs/2612.25958",
+          "motif": "monochrome astrolabe engraving",
+          "brief": [
+            "PixVerse-Omni generates 90-second, 2K resolution video natively through a single multimodal backbone without modular task routing. The system executes generation and editing conditioned simultaneously on up to 30 images, five video clips, and five audio reference tracks across 40 distinct shots with sub-second temporal control.",
+            "Scaling spatiotemporal context beyond one million tokens relies on Flow-Adaptive Sparse Attention and token-level Pix-MoE routing, sustaining 99 percent attention sparsity without coherence degradation. Co-designed inference integrates NVFP4 expert execution with overlapped sequence parallelism to reduce production serving compute by approximately 60 percent relative to full-precision baselines."
+          ],
+          "expanded": [
+            "Contemporary generative video frameworks typically partition generation, editing, and temporal coherence across disjoint pipeline stages. PixVerse-Omni consolidates text-to-video, reference-conditioned editing, multi-shot sequencing, and multilingual audiovisual synchronization into a unified architecture designated PixVerse Omni-One. The model synthesizes continuous 90-second 2K outputs across up to 40 narrative shots from a single set of model weights without routing inputs to domain-specific specialist modules.",
+            "Scalability across sequences exceeding one million spatiotemporal tokens is achieved via Flow-Adaptive Sparse Attention coupled with token-level Pix-MoE expert selection. A dual-branch formulation decouples high-frequency local textures from low-frequency global trajectory tracking, maintaining structural fidelity at up to 99 percent attention sparsity. Training utilizes progressive multimodal conditioning to ingest up to 30 static images, five video clips, and five audio references directly into the sequence generation loop.",
+            "Production serving economics improve via statistically calibrated NVFP4 execution, custom hardware-native sparse kernels, and overlapped sequence parallelism, yielding a 60 percent reduction in compute overhead relative to standard full-precision baselines. On the December 15, 2026 Artificial Analysis benchmark, the system ranked first in both text-to-video categories and placed within the top two across all four video evaluation tracks. In the newly introduced V-Pitfalls benchmark measuring causal progression and physical plausibility, the model led across all six evaluated dimensions under aggregate triple-judge scoring, alongside matching top performance on RBench.",
+            "Achieving 99 percent sparse attention alongside NVFP4 quantization shifts video model capital expenditure from raw floating-point operations to memory bandwidth and interconnect latency. Overcoming dense quadratic attention allows commercial infrastructure to serve multi-minute coherent video natively, eliminating the need for auxiliary frame-interpolation networks, latent stitching, or separate post-hoc temporal upsampling pipelines.",
+            "The architecture deprecates fragmented diffusion stacks engineered strictly for character consistency, style transfer, or multi-shot sequence management. By collapsing multi-reference conditioning, audio generation, and long-horizon temporal control into an end-to-end forward pass, PixVerse-Omni displaces multi-model routing middleware in favor of singular, context-dense generative backbones."
+          ]
+        },
+        {
+          "id": "hf:2612.23913",
+          "headline": "Video Latents Extract Robotic Actions Without Synthesis",
+          "domain": "AI",
+          "source": "arXiv / HF (29\u2191)",
+          "authors": "Ziyu Shan, Xiao Ma, Gaoyuan Wu",
+          "url": "https://arxiv.org/abs/2612.23913",
+          "motif": "dissected automaton etching",
+          "brief": [
+            "Cosmos-Latent-Policy eliminates explicit pixel generation from world-action models by extracting motion priors directly from generative conditioning latent states. Video foundation models structure spatio-temporal dynamics inside their intermediate representations, allowing control policies to tap physical world reasoning without the computational cost of iterative frame synthesis.",
+            "The framework inserts a 1-million-parameter query gateway into a frozen Cosmos3-Nano backbone, optimized via the generator's native denoising loss, before routing the latent states to a dedicated action expert. The resulting 9-billion-parameter system cuts action-chunk latency by up to 5x and post-training FLOPs by 2.7x compared to a 16-billion-parameter baseline, while raising real-world robotic task success from 54.5% to 81.0%."
+          ],
+          "expanded": [
+            "World-action models typically couple physical forecasting to robotic actuation by generating future visual states, incurring severe inference latency and massive computational overhead from multi-step diffusion passes. Cosmos-Latent-Policy proves that explicit future video decoding is functionally redundant for robot control, as the latent representations that condition generative models already encode the requisite trajectory dynamics.",
+            "The method uses a two-stage training strategy built on Cosmos3-Nano. In stage one, a 1-million-parameter learnable query gateway is trained under the video generator's native denoising objective across web, egocentric, and robotic datasets, serving as the sole conditioning path between a frozen vision-language reasoner and the generative core. In stage two, an action expert reads semantic tokens from the query states and spatial detail from visual tokens without text re-attention, trained solely via action supervision across diverse robotic embodiments.",
+            "The architecture matches or surpasses larger generative baselines across standard simulation and hardware benchmarks. It achieved 88.1% success on LIBERO-Plus under initial state perturbations, 99.1% on standard LIBERO, and 90.8% on RoboTwin 2.0. Compared to its 16-billion-parameter base model, the 9-billion-parameter network required 1.9x fewer GPU-hours and 2.7x fewer FLOPs while lowering action-chunk latency by up to 5x. In physical trials across five manipulation tasks, it averaged 81.0% success against 54.5% for the best alternative.",
+            "These findings indicate that generative video models distill high-grade mechanical and spatial reasoning into their conditioning latents, rather than generating them during the pixel-space decoding stage. Stripping the pixel rendering pipeline eliminates high-bandwidth memory bottlenecks and enables the distillation of massive video models directly into high-frequency, low-power robot control loops.",
+            "This work breaks the prevailing design requirement that predictive world models must hallucinate visual futures to make physical decisions. By establishing that a 1-million-parameter gateway can siphon control priors directly out of frozen video models, it unlocks low-latency robotic deployment on embedded hardware without sacrificing foundational generalization."
+          ]
+        },
+        {
+          "id": "hf:2611.09218",
+          "headline": "Self Modifying Agent Harnesses Accelerate Code Optimization",
+          "domain": "AI",
+          "source": "arXiv / HF (24\u2191)",
+          "authors": "Yuhao Tan, Hanyun Jiang, Fangkai Yang",
+          "url": "https://arxiv.org/abs/2611.09218",
+          "motif": "clockwork mechanism engraving",
+          "brief": [
+            "Offline harness optimization fails to resolve emergent bottlenecks in open-ended, long-horizon software engineering tasks. Static execution scaffolding prevents autonomous systems from adapting their tooling, profiling scripts, and evaluation routines as target codebases evolve over multi-hour runs.",
+            "BOXBOX resolves this constraint by introducing runtime harness mutation coupled with kernel-managed hot reloading that preserves working state. Evaluated on the PerfRace software optimization benchmark, the architecture achieves a 1.70x speedup under a four-hour operating budget, surpassing the 1.54x ceiling of offline-evolved baselines while lowering cumulative token overhead."
+          ],
+          "expanded": [
+            "Autonomous agent performance degrades over sustained operational horizons when tool interfaces, context management protocols, and evaluation loops remain static. Standard harness optimization methods train harnesses offline against closed reference answers, generating fixed scaffolds that fail to address unforeseen failure modes during open-ended optimization runs. Dynamic efficiency requires agents to inspect, revise, and execute their own orchestration layers mid-task without resetting environment progress.",
+            "To isolate this capability, the researchers introduce PerfRace, a benchmark targeting long-running code performance engineering across complex software projects under strictly controlled test-time compute budgets. BOXBOX operationalizes in situ self-improvement by separating orchestration logic into mutable harness files governed by an external kernel. When an agent identifies infrastructural inefficiencies, it rewrites harness code and signals the kernel to hot-reload execution modules directly into the running process while retaining memory state, profile artifacts, and build contexts.",
+            "In empirical evaluations against matched four-hour budgets, BOXBOX achieved a Speedup@4h metric of 1.70x across PerfRace tasks. By comparison, static frozen harnesses and offline-evolved scaffolds reached maximum speedup limits of 1.54x. BOXBOX systematically reduced dead-end trial loops and model call consumption, indicating that runtime harness refinement yields steeper performance-per-token curves than standard inference scaling techniques.",
+            "The results shift optimal test-time compute allocation away from unguided sample expansion toward dynamic harness synthesis. Allowing an agent to construct its own telemetry, profiling flags, and search logic replaces brittle generic prompts with task-specific orchestration machinery. The primary systemic risk transitions from task failure to execution harness corruption, making kernel-level rollbacks and memory-isolated state retention necessary primitives for continuous execution.",
+            "This architecture dismantles the operational division between immutable agent frameworks and mutable target code. It establishes that long-horizon agents must possess read-write permissions over their own operational substrates to avoid compounding errors. Future benchmark design must move beyond scoring raw task outputs to measuring an agent's competence in safely refactoring its own control loop under resource constraints."
+          ]
+        },
+        {
+          "id": "hf:2612.23105",
+          "headline": "Unobserved context improves robotic action model execution",
+          "domain": "AI",
+          "source": "arXiv / HF (14\u2191)",
+          "authors": "Shuai Liu, Jiawei Gu, Li Siyao",
+          "url": "https://arxiv.org/abs/2612.23105",
+          "motif": "monochrome marble relief",
+          "brief": [
+            "Hierarchical robotic systems that feed vision-language model planner outputs into vision-language-action policies fail when context reiterates visible scene data. Context conditioning only enhances execution when it supplies unobserved latent state, memory, or prospective subgoals that the actor cannot extract from raw visual inputs.",
+            "Layer-wise probing across six policy architectures confirms that downstream action heads encode all context tokens regardless of utility, creating acute brittleness. Redundant text adds zero baseline execution gain during inference, but altering or stripping trained formatting collapses task success by up to 91 percentage points."
+          ],
+          "expanded": [
+            "Vision-language-action models perform suboptimally when prompted with visual redundancies, functioning effectively only when external planners provide non-visible state information. Controlled evaluations across six model families demonstrate that policy heads do not filter context autonomously, internalizing arbitrary planner tokens directly into motor control trajectories.",
+            "Liu, Gu, and Siyao benchmarked planner-actor interfaces across three robotic testbeds, including seven distinct RoboMME manipulation suites. The study isolated textual context into four discrete tiers consisting of perception, domain knowledge, temporal memory, and predictive subgoals, using 9-billion and 27-billion parameter planners to feed varying prompt structures into six vision-language-action architectures.",
+            "Conditioning policies on full 9B and 27B planner outputs improved RoboMME task completion rates by 15 to 35 percentage points over instruction-only baselines, driven almost entirely by predictive subgoal decomposition. Conversely, prompts describing visible scene geometry yielded zero performance gains. Removing redundant prompt scaffolding post-training induced distribution shift, dropping policy success rates by up to 91 percentage points.",
+            "The persistence of non-functional tokens across all transformer layers indicates that current action decoders lack implicit semantic gating. Because action predictions remain entangled with arbitrary syntactic formatting, modular robotics pipelines cannot decouple high-level reasoning upgrades from low-level policy fine-tuning without incurring severe performance degradation.",
+            "The findings invalidate plug-and-play planner swaps in multi-agent robotics architectures. Deployment requires synchronizing planner outputs strictly to policy training distributions and pruning prompts to strictly unobserved variables, establishing rigorous token budgeting protocols for vision-language-action context windows."
+          ]
+        },
+        {
+          "id": "arxiv:2612.26053v1",
+          "headline": "Thermodynamic free energy determines dual market price equilibria",
+          "domain": "Finance",
+          "source": "arXiv math.DS",
+          "authors": "Carlos Garc\u00eda-Azpeitia",
+          "url": "https://arxiv.org/abs/2612.26053v1",
+          "motif": "iron balance scale",
+          "brief": [
+            "Financial market price formation maps directly onto thermodynamic free energy minimization across heterogeneous agent populations varying in asset holdings, intrinsic valuations, and behavioral strategies. Market clearing acts as a continuous gradient descent on a system-wide potential function balancing aggregate trading utility against population-level entropy.",
+            "Under constant absolute risk aversion and Gaussian shocks, individual portfolio allocations collapse to a Boltzmann distribution, pinning clearing prices to responsiveness-weighted valuations adjusted for asset supply. When collective herd imitation and trend-following parameters exceed individual responsiveness and entropy thresholds, the global potential surface bifurcates, generating coexisting stable bull and bear equilibria."
+          ],
+          "expanded": [
+            "Garcia-Azpeitia establishes a unified statistical mechanics framework for clearing prices in heterogeneous financial markets by defining a single free energy potential. The construct aggregates individual trading utility, information entropy, and three distinct drift vectors: fundamental mean-reversion, chartist momentum, and herd imitation. Market price determination emerges not from ad hoc heuristic matching, but as the dissipative descent of an ensemble toward statistical equilibrium.",
+            "The mathematical architecture decouples and freezes agent degrees of freedom across three nested scales: portfolio holdings, valuation distributions, and behavioral archetype proportions. Under fixed valuations and type allocations, the clearing mechanism acts as a conservative field driving portfolio distributions toward a Gibbs-Boltzmann law. Relaxing the constraint on type fractions allows population allocations to evolve toward logit fixed points governed by relative excess returns and social coupling matrices.",
+            "For agents endowed with constant absolute risk aversion facing Gaussian asset returns, the equilibrium price reduces to the aggregate responsiveness-weighted mean valuation discounted by net supply. If the valuation law is kept static while agent types adjust dynamically, logit equilibria persist across arbitrary herd interaction weights. When herd coupling and chartist feedback coefficients strictly surpass individual responsiveness and thermodynamic entropy, the single potential well undergoes a pitchfork bifurcation, yielding two simultaneously stable attractors corresponding to bull and bear regimes.",
+            "The existence of dual stable equilibria demonstrates that macro market regime shifts do not require exogenous shocks, structural liquidity deficits, or agent irrationality. Transitions between bull and bear regimes reflect stochastic hopping across free energy barriers driven by finite-size entropy fluctuations. Consequently, structural interventions targeting asset supply or transaction friction directly alter the curvature of the potential landscape, either extinguishing multistability or widening the hysteresis loop between market regimes.",
+            "The framework breaks neoclassical representative-agent price uniqueness without resorting to black-box numerical agent simulations. It establishes an analytical closed-form bridge connecting microscopic risk tolerances and momentum weighting to macroscopic phase transitions and market crashes. Systematic desks and market designers gain an exact quantitative criterion to calculate the critical threshold where trend-following leverage tips an orderly clearing mechanism into dual-attractor instability."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
