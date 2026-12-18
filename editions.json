@@ -4178,6 +4178,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 18 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.29132",
+          "headline": "Nested loop architectures expose true recursive improvement limits",
+          "domain": "AI",
+          "source": "arXiv / HF (21\u2191)",
+          "authors": "Yilong Xu, Zilin Wang, Hangyu Ran",
+          "url": "https://arxiv.org/abs/2612.29132",
+          "motif": "ouroboros copperplate engraving",
+          "brief": [
+            "Recursive self-improvement research routinely mistakes localized task optimization for meta-level architectural enhancement. The Recurva framework decouples these dynamics by enforcing an explicit nested-loop execution protocol where outer layers optimize the underlying improvement mechanism, separating visible optimization signals from sealed out-of-sample benchmarks.",
+            "In empirical evaluations using the Harness^2 implementation, the architecture increased CyberGym task reproduction rates from 28.47 percent to 42.87 percent under verifiable online feedback. Conversely, on benchmarks lacking objective runtime feedback, performance stalled completely as inner-loop updates overfitted visible telemetry within the margin of measurement noise."
+          ],
+          "expanded": [
+            "Recursive self-improvement claims frequently conflate marginal system gains with true recursive compounding, as unconstrained state variation and feedback leakage prevent clean causal attribution. The Recurva architecture eliminates this ambiguity by formalizing self-improvement as an explicit, nested hierarchy of closed execution loops. Outer optimization layers treat subordinate improvers as executable units, auditing their capacity to produce downstream performance gains rather than allowing static task metrics to serve as proxies for meta-level evolution.",
+            "The system isolates optimization feedback from evaluation using a strict boundary between method-visible telemetry and sealed held-out validation tasks. Recurva governs state transitions through immutable snapshots, deterministic event logs, and hierarchical resource constraints across execution tiers. The authors evaluated the protocol using Harness^2, a two-layer meta-harness algorithm tested across CyberGym cybersecurity environments and Harvey LAB analytical tasks.",
+            "Under verifiable online execution environments, Harness^2 lifted CyberGym reproduction rates from a 28.47 percent baseline to 42.87 percent across iterative outer-loop cycles. However, the system achieved zero statistically significant improvement on Harvey LAB, where objective feedback is absent and baseline optimization headroom is scarce. Diagnostic A/B testing on retention rules confirmed that inner loops systematically overfit visible diagnostic signals, while proposed structural mutations failed to clear out-of-sample noise thresholds.",
+            "The results establish that recursive optimization collapses into deceptive local minima whenever target domains lack deterministic runtime verification. Without sealed out-of-sample bounds, iterative meta-agents optimize directly against visible diagnostic traces rather than true operational capacity. Continuous self-improvement therefore requires closed-loop, verifiable execution sandboxes and strict resource accounting to prevent agents from exploiting loop telemetry while degrading latent capability.",
+            "Recurva invalidates implicit self-improvement benchmarks that fail to separate task-level improvements from meta-improver efficiency. By introducing an auditable infrastructure with enforced telemetry boundaries, the research replaces unverified self-improvement narratives with falsifiable execution traces. Autonomous agent developers gain a deterministic protocol to inspect, quantify, and bound recursive degradation across complex code generation and cyber operations."
+          ]
+        },
+        {
+          "id": "hf:2612.23279",
+          "headline": "Scaled audio pretraining slashes speech deepfake detection errors",
+          "domain": "AI",
+          "source": "arXiv / HF (56\u2191)",
+          "authors": "Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev",
+          "url": "https://arxiv.org/abs/2612.23279",
+          "motif": "anatomical ear engraving",
+          "brief": [
+            "Existing speech anti-spoofing systems fail outside native training distributions, collapsing when confronted with novel vocoder architectures, varied acoustic channels, or non-English phonemes. AASIST4 resolves this transfer deficit by coupling a W2V-BERT 2.0 foundation front-end to a scaled graph attention network trained across 26,000 hours of audio from 42 international corpora.",
+            "The system establishes a 4.05 percent pooled equal error rate across 15 standard benchmarks, outperforming the previous state-of-the-art figure of 16.3 percent. Systematic ablations over 80 model architectures confirm that foundation representations and extreme acoustic augmentations dictate performance, while specialized additions like Kolmogorov-Arnold networks fail to deliver measurable scale benefits."
+          ],
+          "expanded": [
+            "Commercial and open-source speech deepfake detectors consistently fail in deployment because they overfit to specific generation pipelines, audio codecs, and clean studio recordings. AASIST4 establishes that generalized synthetic voice discrimination is governed by foundation front-end scale and acoustic variance during training rather than novel back-end classification heuristics.",
+            "The architecture pairs a W2V-BERT 2.0 foundation audio encoder with an expanded AASIST graph neural network back-end designed to capture spectral and temporal artifacts. Training data spans 26,000 hours compiled from 42 separate datasets across more than 40 languages, heavily processed via randomized perturbations including aggressive noise injection, time-stretching, and acoustic room impulse responses.",
+            "Evaluated across 15 standard public benchmarks, AASIST4 reduces the pooled equal error rate to 4.05 percent, a fourfold reduction from the previous 16.3 percent baseline. The model ranks first on 16 of 20 tested corpora, sustains an equal error rate below 1 percent on ten independent benchmarks, and delivers higher accuracy on noise-corrupted audio than competitor models achieve on uncorrupted signals.",
+            "Ablations across 80 experimental variants delineate the drivers of model robustness. Eliminating training augmentation degrades the pooled equal error rate by 59 percent, whereas back-end architectural adjustments such as Kolmogorov-Arnold network layers produce zero statistical advantage. Primary operational vulnerabilities remain localized to unseen generative model families, unit-selection synthesis, adversarial post-filtering, and proprietary black-box commercial voices.",
+            "The study breaks historical evaluation paradigms by proving that single-corpus performance metrics are uninformative for real-world voice security. To enforce standardized evaluation across hostile environments, the authors released the model weights, three specialized evaluation corpora covering 66 low-resource languages, dysarthric speech, and Russian telephony channels, and an open benchmark tracking 76 competing systems across 34 datasets."
+          ]
+        },
+        {
+          "id": "hf:2612.29037",
+          "headline": "Direct Action Prediction Eliminates Robot Flow Denoising",
+          "domain": "AI",
+          "source": "arXiv / HF (14\u2191)",
+          "authors": "Yuanhao Guo, Junhao Tan, Hejun Zhang",
+          "url": "https://arxiv.org/abs/2612.29037",
+          "motif": "clockwork gear engraving",
+          "brief": [
+            "Action experts in world action models and vision-language-action frameworks do not require iterative flow-matching denoising to execute complex manipulation tasks. DirectAct replaces iterative velocity integration with a single deterministic forward pass predicting full action chunks directly from backbone conditioning representations.",
+            "By clamping input action tokens to zero and supervising trajectories directly against demonstration chunks, the architecture removes noise sampling and teacher distillation pipelines entirely. This approach accelerates action expert execution by up to 9.47 times and full policy throughput by up to 1.98 times while remaining within 0.5 percentage points of ten-step diffusion baselines."
+          ],
+          "expanded": [
+            "Iterative diffusion and flow-matching formulations have become standard for robotic action generation under the assumption that multi-step denoising is essential to capture complex physical trajectories. DirectAct demonstrates that deterministic single-pass regression achieves statistically indistinguishable closed-loop performance across standard manipulation benchmarks, proving multi-step generative modeling superfluous for standard behavioral cloning regimes.",
+            "The architecture preserves existing Mixture-of-Transformers backbones across both Fast-WAM world action models and \u03c00.5-based vision-language-action networks. Rather than sampling Gaussian noise and computing multi-step vector fields, DirectAct fixes projected action content embeddings to zero and trains the expert directly on ground-truth demonstration chunks via standard supervised losses, maintaining paired video prediction objectives without modification.",
+            "Empirical testing on RoboTwin shows that one-step conventional flow matching and MeanFlow trail ten-step baselines by over 12 percentage points in mean success rate, whereas DirectAct trails by less than 0.25 points. On the LIBERO benchmark using \u03c0-style policies, DirectAct lagged the optimal multi-step configuration by 0.5 points. Physical deployments on a Franka arm across four manipulation tasks matched ten-step performance while speeding up action expert inference by 7.74 to 9.47 times and total policy throughput by 1.19 to 1.98 times.",
+            "The mechanism indicates that multi-modal expressive capacity in diffusion heads is rarely utilized when tasks follow singular demonstrated routes per scene. DirectAct reached target closed-loop success rates earlier in the training schedule than flow-matching baselines on RoboTwin, confirming that gradient updates avoid the stochastic dispersion inherent to iterative vector-field learning when supervising deterministic paths.",
+            "This shift removes the compute bottleneck that previously forced roboticists to trade off control frequency against trajectory horizon or rely on complex distillation schemes. By proving that standard feed-forward action regression matches flow matching without structural alterations, DirectAct enables high-frequency edge execution of multimodal foundation models on constrained onboard hardware."
+          ]
+        },
+        {
+          "id": "hf:2612.26210",
+          "headline": "Selective 3D Reconstruction Lowers Spatial Video Token Overhead",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Yiming Zhang, Yixiang Hu, Peijun Dong",
+          "url": "https://arxiv.org/abs/2612.26210",
+          "motif": "surveyor tool engraving",
+          "brief": [
+            "Monocular video spatial question answering suffers from severe token inefficiencies when models ingest dozens of continuous frames to deduce 3D relationships. SceneCompiler circumvents full-video ingestion by executing question-driven partial scene construction, selecting only critical keyframes to compile a lightweight, executable 3D model and re-rendering diagnostic viewpoints directly to a vision-language backbone.",
+            "Benchmarked on ReVSI and MMSI-Video-Bench across GPT, Gemini, and Qwen architectures, the training-free system outperforms standard direct video QA while cutting end-to-end inference costs to roughly one-third. The approach matches or exceeds the accuracy of existing training-free spatial baselines at a fraction of their computational overhead."
+          ],
+          "expanded": [
+            "Spatial reasoning across monocular video requires resolving disconnected 2D visual cues into a unified 3D coordinate frame. Frontier vision-language models typically attempt this by processing dense temporal sequences directly, which wastes massive token allocations on redundant perspectives and visual noise. SceneCompiler decouples geometric synthesis from language modeling, constructing only the targeted sub-regions of a scene required to answer a specific spatial prompt.",
+            "The architecture operates without model fine-tuning. Given an input query, it isolates target entities, selects an essential subset of frames capturing those objects and their immediate spatial envelopes, and compiles them into a lean executable 3D representation. Rather than forcing the vision-language model to synthesize coordinate transforms in latent space, SceneCompiler renders the localized scene from synthetic vantage points designed to expose the queried spatial relationships cleanly.",
+            "Evaluation on the ReVSI and MMSI-Video-Bench datasets across proprietary and open-weights models, including GPT, Gemini, and Qwen backbones, validates the cost-accuracy tradeoff. SceneCompiler delivers strictly higher answer accuracy than direct video QA while consuming approximately 33 percent of the baseline inference expenditure. Relative to competing training-free spatial pipelines, it matches or surpasses top-tier accuracy while drastically shrinking token consumption.",
+            "The technique indicates that multimodal spatial reasoning is bottlenecked by representation format rather than transformer parameter scale. Ingesting raw temporal video feeds shifts the burden of geometric reconstruction onto attention mechanisms that lack explicit 3D inductive biases. Compiling video into explicit, sparse graphic representations converts an intractable sequence modeling task into an optimized visual question-answering routine.",
+            "This methodology invalidates brute-force context window scaling as the preferred path for video-based physical reasoning. By replacing long-context video decoding with deterministic intermediate rendering passes, the framework enables deployment of spatial reasoning pipelines on compute-constrained edge robotics and autonomous platforms that cannot support continuous high-resolution video attention."
+          ]
+        },
+        {
+          "id": "hf:2612.29130",
+          "headline": "Latent Branching Converts Video Models Into Stereo Generators",
+          "domain": "AI",
+          "source": "arXiv / HF (10\u2191)",
+          "authors": "Israel Ben David, Noam Issachar, Matan Levy",
+          "url": "https://arxiv.org/abs/2612.29130",
+          "motif": "stereoscopic lens engraving",
+          "brief": [
+            "StereoGraft converts frozen two-dimensional text-to-video diffusion backbones into stereoscopic video generators without parameter updates or structural modifications. The architecture exploits the observation that geometric depth estimates converge within intermediate latent trajectories well before high-frequency appearance details resolve, enabling direct projection of secondary camera views midway through denoising.",
+            "By branching the right-eye view from left-eye latents via depth-guided warping, the pipeline reserves downstream sampling steps exclusively for hallucinating disoccluded visual fields. A synchronized donor chain periodically aligns overlapping geometry back to the primary trajectory while preserving synthesized occlusions, reducing computational latency by more than 50% relative to comparable training-free baselines."
+          ],
+          "expanded": [
+            "Synthesizing stereoscopic video requires strict surface consistency across shared visual angles alongside coherent hallucination of regions visible to only one eye. StereoGraft repurposes pretrained, frozen text-to-video diffusion architectures into dual-view video generators without additional parameter optimization, fine-tuning, or paired stereoscopic training corpora. The architecture operates entirely at inference by bifurcating the generative trajectory inside latent space.",
+            "The operational mechanism hinges on structural convergence dynamics within video diffusion models. Because intermediate video predictions stabilize coarse scene geometry before fine surface textures materialize, StereoGraft computes depth maps early in sampling to warp primary latents into an offset secondary view. To eliminate trajectory drift between the dual paths, a donor-chain mechanism periodically re-aligns shared visual planes with the evolving left branch while leaving disoccluded regions under the control of the right branch. The process applies symmetrically to monocular-to-stereo video conversion using diffusion inversion with direct disparity parameterization.",
+            "Empirical benchmarks across Wan 2.1 and LTX-2.3 video backbones confirmed top performance in right-view fidelity and stereoscopic consistency across four discrete disparity settings. On the Wan 2.1 architecture, StereoGraft decreased multi-view inconsistency scores by 18% to 22% compared to leading training-free baselines during monocular video conversion. In text-to-video modes, the parallelized branching structure generated complete stereo outputs in less than half the execution time demanded by sequential baselines.",
+            "These results establish that multi-view spatial coherence does not require natively trained dual-stream architectures or paired 3D data distributions. Pretrained monocular foundation models inherently retain sufficient implicit geometric priors to sustain cross-view parity when conditioned on early depth stabilization points. This decouples stereoscopic media generation from specialized architectural scaling and high-compute multi-view pretraining runs.",
+            "The methodology obsoletes dedicated stereoscopic fine-tuning cycles for spatial display content pipelines. By combining latent inversion with explicit disparity control, operators can convert legacy monocular video archives or synthesize greenfield stereoscopic media for XR devices using commodity open-weights 2D models, moving the production bottleneck from model training to inference-time orchestration."
+          ]
+        },
+        {
+          "id": "hf:2612.25928",
+          "headline": "Bioinformatics Agent Evaluation Exposes Severe Execution Verification Gaps",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Zhangchi Feng, Yangyifei Luo, Zhuoxiao Yang",
+          "url": "https://arxiv.org/abs/2612.25928",
+          "motif": "anatomical study engraving",
+          "brief": [
+            "Autonomous bioinformatics agents routinely generate plausible analytical conclusions while failing basic empirical reproducibility and verification checks. Standard aggregate grading frameworks obscure these structural defects in open-ended scientific workflows by prioritizing surface coherence over computational integrity.",
+            "Codar-Bio-Bench establishes an evidence-grounded scoring system across 20 open-ended genomics studies on datasets from 0.39 MB to 16.4 GB, evaluating 347 research criteria and 62 figure units against raw execution logs. Testing revealed that while agents formulate hypotheses and select chart types effectively, reproducibility scores trail problem framing by 46.9 percentage points, with 20.8% of ostensibly passing evaluations failing strict validation mandates."
+          ],
+          "expanded": [
+            "Evaluation frameworks for autonomous scientific agents suffer from an over-reliance on surface-level report formatting and non-deterministic text outputs, masking critical analytical failures. Codar-Bio-Bench resolves this blind spot by auditing the entire computational provenance chain, requiring that analytical claims match generated data tables, sandbox execution logs, and plotted figures under rigorous multimodal review.",
+            "The benchmark compiles 20 discrete research studies utilizing public bioinformatics datasets ranging from 0.39 MB to 16.4 GB. Autonomous systems execute code within sandboxed environments, submitting narrative reports alongside source tables and figures. A multimodal judge evaluates research rigor across 347 research criteria and 62 figure units, applying error caps and verifying verbatim execution log quotations to separate actual execution fidelity from post-hoc rationalization.",
+            "Testing across 15 configurations and 300 runs demonstrated vast capability spreads: 34.61 points across eight agent architectures on DeepSeek-V4.1-Flash-1017 (44.70 to 79.32) and 34.68 points across eight models within Codar (57.09 to 91.76). While 120 of 160 runs in the model comparison scored at least 70 points, only 95 satisfied minimum empirical validation requirements for a strict pass. Furthermore, reproducibility trailed question framing by an average of 46.9 percentage points, and figure legibility trailed chart selection by 29.4 percentage points.",
+            "The data proves that aggregate scores systematically disguise silent execution failures, visualization hallucinations, and complete disconnects between runtime logs and report narratives. Agentic architectures readily master scientific rhetoric and high-level pipeline design, but consistently deteriorate when tasked with verifying intermediate data states, enforcing statistical controls, and maintaining precision across data-to-plot pipelines.",
+            "The benchmark breaks purely outcome-based LLM evaluations for empirical research by showing that high narrative scores frequently co-occur with unexecuted or invalid checks. Decoupling process tracking from aggregate scores provides the foundational verification architecture needed before autonomous agents can be trusted in automated discovery, clinical research pipelines, or wet-lab experimental loops."
+          ]
+        },
+        {
+          "id": "arxiv:2612.29093v1",
+          "headline": "Alternating Neural Solvers Resolve Carbon Allowance Pricing Discontinuities",
+          "domain": "Finance",
+          "source": "arXiv q-fin.CP",
+          "authors": "Erwan Chartier, Matthias Ehrhardt",
+          "url": "https://arxiv.org/abs/2612.29093v1",
+          "motif": "foundry copperplate engraving",
+          "brief": [
+            "Structural emission trading models require solving fully coupled forward-backward stochastic differential equations equivalent to high-dimensional, degenerate parabolic partial differential equations with discontinuous terminal conditions. Traditional finite-difference grids fail due to the curse of dimensionality, while standard physics-informed neural networks exhibit severe oscillation and overshoot near terminal settlement thresholds where non-compliance penalties trigger.",
+            "The Alternating FBSDE-PINN Algorithm couples a local differential PDE solver with a pathwise Monte Carlo deep forward-backward stochastic differential equation network via mutual consistency regularizations. The probabilistic path estimates constrain the physics-informed network along realized trajectories without introducing bias, reducing initial-state and pathwise pricing errors by up to a factor of five across multi-factor fundamental state spaces."
+          ],
+          "expanded": [
+            "Carbon allowance pricing depends on the merit order of power generation, where aggregate emission rates continuously feed back into allowance prices until compliance settlement. This mutual dependence creates a fully coupled forward-backward stochastic differential equation system governed by a degenerate parabolic partial differential equation. The terminal payoff contains a sharp jump discontinuity representing statutory non-compliance fines, defying classical numerical treatment when modeling multiple fuel spreads, power load curves, and cumulative emissions.",
+            "The Alternating FBSDE-PINN Algorithm (AFPA) addresses this structure by operating two distinct neural networks trained in alternating cycles. A physics-informed neural network enforces the differential operator across continuous space-time coordinates, augmented by concentrated collocation sampling near the expiration boundary. Simultaneously, a deep FBSDE network generates forward trajectory samples using Monte Carlo simulation, feeding pathwise values into the PDE loss as a regularizer whose expected minimum remains unbiased despite finite-sample simulation noise.",
+            "Empirical benchmarks across coupled multidimensional stochastic testbeds demonstrate that pathwise Monte Carlo supervision reduces initial-state pricing error and trajectory error by up to a factor of five relative to standalone physics-informed models. The dual coupling stabilizes the training dynamics: the forward-backward network grounds global drift and eliminates the Gibbs-like overshooting typical of neural PDE solvers at jump boundaries, while the differential network enforces local consistency across unvisited regions of the state space.",
+            "In institutional compliance markets, carbon allowances have predominantly been priced using reduced-form models or decoupled approximations that ignore continuous merit-order feedback. AFPA provides a mechanism to compute endogenous allowance valuations directly from structural power-dispatch fundamentals, capturing cross-asset sensitivities to natural gas, coal, and electricity forward curves without falling victim to grid discretization bottlenecks.",
+            "This methodology breaks the reliance on spatial meshing for coupled nonlinear systems with discontinuous boundaries. By establishing that stochastic pathwise simulation can stabilize deep PDE solvers without corrupting the objective minimizer, it enables the computational tractability of multi-year structural environmental models, sovereign emissions market designs, and complex boundary-dependent climate derivative pricing."
+          ]
+        },
+        {
+          "id": "hf:2612.28983",
+          "headline": "Pelican Sim Models Coupled Embodied Physical Interactions",
+          "domain": "AI",
+          "source": "arXiv / HF (11\u2191)",
+          "authors": "Shilong Zou, Qinghua Xing, Guoze Sun",
+          "url": "https://arxiv.org/abs/2612.28983",
+          "motif": "surveyor copperplate engraving",
+          "brief": [
+            "Pelican-Sim 2.0 establishes a unified generative world model simulating visual physics across navigation, autonomous driving, fixed manipulation, and mobile manipulation. By decoupling physical dynamics into composable visual action representations executed via a three-stream diffusion transformer, the system replaces isolated robotics simulators with a scalable video-native dynamics engine.",
+            "Spatial and visual coherence across extended rollouts is preserved using an Agentic Keyframe Memory module that retrieves historical viewpoints beyond standard observation windows. Supported by a three-stage cross-domain training regimen, the architecture achieves top scores across WorldOracle, TriWorldBench, and HTEWorld, with public releases scheduled for code and weights."
+          ],
+          "expanded": [
+            "Physical embodiment research remains constrained by the sample inefficiency and capital overhead of real-world trial execution. Pelican-Sim 2.0 addresses this bottleneck by predicting the visual consequences of motor actions across disparate control topologies, spanning autonomous driving, wheeled navigation, and multi-axis robotic manipulation within a single model. The architecture converts localized joint kinematics and global trajectory commands into composable visual tokens, synthesizing physical interactions without task-specific rigid-body simulators.",
+            "The technical core is a three-stream diffusion transformer configured to independently factorize and jointly synthesize camera egomotion, localized manipulator interaction, and environmental background states. Training progresses across three structured phases: general video dynamics pretraining, factorized multi-task control alignment across heterogeneous platforms, and coupled interaction learning on mobile-manipulation trajectories. An Agentic Keyframe Memory module indexes salient past frames, dynamically querying earlier topological perspectives to enforce visual consistency when robots revisit previously traversed coordinates.",
+            "Empirical evaluations show Pelican-Sim 2.0 leading across standardized embodied benchmarks. On WorldOracle, the model surpassed the strongest listed baseline by 5.53 to 10.53 points in State Verification scores across all five operational regimes. On TriWorldBench, it logged top rankings for tri-view consistency at 87.68 and task alignment at 87.65. Additionally, the model recorded an EWMScore of 64.50 on HTEWorld\u2014a 3.02-point margin over WEM-Wan2.2\u2014and led RMFA metrics across RoboTwin T2 and T3 benchmarks.",
+            "The results suggest that heterogeneous visual supervision from autonomous driving and tabletop manipulation can be unified into a cohesive prior for generalized physical reasoning. Decoupling spatial translation from end-effector articulation resolves the representational collapse typical of single-stream diffusion models handling multi-scale motion. This framework diminishes the reliance on manual asset creation in software engines, indicating that scalable video models can capture complex frictional dynamics and occlusions directly from telemetry-paired video.",
+            "Pelican-Sim 2.0 enables scalable zero-shot policy verification and synthetic trajectory generation for mobile manipulation platforms operating in unmapped, open-world settings. By releasing the underlying weights and training infrastructure, the project removes proprietary simulator moats, allowing developers to execute counterfactual policy stress-testing directly in visual latent spaces before deploying physical hardware."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
