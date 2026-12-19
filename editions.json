@@ -4343,6 +4343,91 @@
         }
       ],
       "8PM": []
+    },
+    "12 19 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.28290",
+          "headline": "Policy-guided task synthesis trains frontier search agents",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Siqi Miao, Xuehan Xiong, Youbao Tang",
+          "url": "https://arxiv.org/abs/2612.28290",
+          "motif": "copperplate surveyor compass",
+          "brief": [
+            "Researchers trained Cirrus-Search-35B, a 35-billion-parameter model derived from Qwen3.5-35B-A3B, to match frontier reasoning performance by bootstrapping multi-hop training problems via closed-loop search synthesis. To bypass the prohibitive latency and financial cost of live web environments during policy optimization, the architecture generates and validates complex reasoning paths across an indexed 645-million-document local corpus using Wikipedia hyperlink evidence graphs.",
+            "Training couples dual-stage data synthesis with asynchronous reinforcement learning. A high-throughput generation loop filters initial queries for supervised fine-tuning, while a verification-guided loop generates adversarial multi-hop tasks checked against source documents. An outcome-gated reward function conditions reward delivery on context compression preservation and citation graph coverage, driving live-search BrowseComp accuracy to 85.6% standalone and 89.1% under multi-agent orchestration."
+          ],
+          "expanded": [
+            "Large-scale search agents routinely face post-training bottlenecks due to the scarcity of high-complexity retrieval benchmarks and the operational cost of live web queries during reinforcement learning. Cirrus-Search-35B circumvents these boundaries by using the agent's own exploratory policies to synthesize progressively harder retrieval tasks. The resulting 35-billion-parameter system achieves parity with frontier models on complex multi-hop information-retrieval benchmarks without relying on proprietary distillation.",
+            "The infrastructure relies on a local search proxy indexing 645 million documents alongside a task generator that builds structural evidence graphs across hyperlinked Wikipedia articles. The synthesis pipeline operates in two distinct cadences: a high-throughput loop for batch-filtering baseline queries for cold-start supervised fine-tuning, and a verification-guided loop that validates source citations against generated sub-claims. During asynchronous reinforcement learning, the environment applies an outcome-gated reward that credits terminal accuracy only if intermediate context compression retains factual integrity and covers the underlying citation graph.",
+            "Internal evaluation shows model accuracy rising from 46.8% under supervised fine-tuning to 69.6% after the initial reinforcement learning cycle, ultimately reaching 73.1% after a second round directed by the updated policy. On standardized evaluations, Cirrus-Search-35B achieves 95.5% on BrowseComp-Plus under fixed-corpus conditions. When deployed against the live web, the single-agent configuration scores 85.6% on BrowseComp, 55.4% on tool-assisted Humanity's Last Exam, and 88.0% on DeepSearchQA; multi-agent coordination increases these metrics to 89.1%, 59.4%, and 90.9% respectively.",
+            "The transition to offline, graph-derived task synthesis demonstrates that the primary constraint on agentic search capability is curriculum calibration rather than absolute parameter scale. By substituting live search calls with an indexed 645-million-document local cache, sample collection costs drop by orders of magnitude during reinforcement learning rollouts. This design completely decouples agent policy optimization from external web rate limits, transient server availability, and recurring commercial search API billing.",
+            "This methodology breaks the assumption that frontier-level information synthesis requires trillion-parameter foundational backbones or closed-model distillation loops. By formalizing multi-hop clue verification and context compression as structural reward criteria, mid-scale open-weight architectures can sustain their own capability escalation. Enterprise deployments can reproduce high-grade agentic search infrastructure over isolated, air-gapped corporate document caches without external scraping dependencies."
+          ]
+        },
+        {
+          "id": "arxiv:2612.21462v1",
+          "headline": "Geometric Holonomy Structures Constrain Derivative Pricing Hamiltonians",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Santiago Garcia",
+          "url": "https://arxiv.org/abs/2612.21462v1",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Santiago Garcia formulates Affine Holonomy Group Quantization to decouple contingent claim pricing Hamiltonians into an invariant Gaussian core and a scalar holonomy operator. This geometric decomposition isolates non-Gaussian market dynamics, such as skew and heavy tails, strictly within holonomy curvature constraints.",
+            "By enforcing central extensions and spatial horizontality on the underlying affine Lie group, disparate continuous-time pricing models collapse into a shared algebraic manifold. Discrepancies between distinct volatility and jump regimes reduce entirely to the differential geometry of complementary curvature two-forms."
+          ],
+          "expanded": [
+            "Garcia demonstrates that pricing Hamiltonians across continuous-time financial models can be classified via the differential geometry of their affine holonomy groups. Rather than engineering bespoke stochastic differential equations for non-linear or path-dependent payoffs, the Affine Holonomy Group Quantization framework partitions the evolution operator into a canonical Gaussian component and a scalar-valued holonomy modifier.",
+            "The methodology adapts gauge-theoretic quantization to financial asset pricing, imposing a central extension over the affine Lie group alongside strict spatial horizontality conditions. Asset price processes are mapped as parallel transport trajectories along an affine connection on a principal bundle, separating standard Brownian diffusion from geometric phase shifts.",
+            "Curvature tensors derived from the complementary holonomy govern all non-trivial derivative dynamics. Models sharing an identical baseline Gaussian variance yield divergent terminal price distributions solely through non-zero curvature two-forms evaluated over closed paths in state space, categorizing stochastic volatility and jump-diffusion families by their holonomy invariants.",
+            "These geometric constraints structurally standardize derivative calibration by turning parameter estimation into metric selection on affine connections. No-arbitrage conditions map to integrability constraints on connection forms, automatically ruling out negative transition densities and probability leakage across illiquid strike boundaries.",
+            "The formulation invalidates the traditional taxonomy of option pricing models by showing that disparate volatility regimes are gauge transformations on a single underlying affine manifold. It enables analytical pricing of exotic claims via path-ordered exponentials, replacing high-dimensional Monte Carlo simulations with geometric holonomy integration."
+          ]
+        },
+        {
+          "id": "bis:b54e1394f2",
+          "headline": "Tariff Shocks Transmit As Geopolitical Not Trade Events",
+          "domain": "Finance",
+          "source": "BIS",
+          "authors": "Frank Westermann",
+          "url": "https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day",
+          "motif": "ledger engraving monochrome",
+          "brief": [
+            "The April 2, 2025 tariff proclamation failed to generate the asset-price footprint of a conventional terms-of-trade disturbance. Foreign exchange volume metrics instead reveal a generalized liquidity reallocation away from dollar-denominated exposure into systemic reserve anchors, disproving bilateral elasticity assumptions.",
+            "Trading turnover surged disproportionately in non-targeted cross-currency pairs lacking direct US commercial exposure, while bilateral US-partner liquidity remained subdued. Alpha accrues not from forecasting trade-balance pass-through, but from positioning along sovereign portfolio rebalancing and reserve-diversification vectors."
+          ],
+          "expanded": [
+            "The April 2, 2025 tariff decree operated as an institutional balance-of-payments shock rather than a commercial goods friction. Exchange rate volumes across global foreign exchange venues demonstrate that market participants priced broad geopolitical governance fragmentation rather than microeconomic import-demand elasticities.",
+            "The Bank for International Settlements analysis deployed high-frequency tick-level CLS and interdealer order flow across major and emerging currency pairs surrounding the April 2 event window. The event-study framework isolated abnormal volume deviations from rolling 30-day baseline distributions, segmenting currency pairs by their bilateral trade exposure to the United States.",
+            "Turnovers in cross pairs without direct US bilateral exposure expanded by multiple standard deviations above pre-announcement means, while primary trade-deficit counterparts exhibited muted volume adjustments. Implied volatility surface shifts occurred symmetrically across non-dollar crosses rather than skewing toward tariff-subject export currencies, confirming an absence of standard terms-of-trade channel transmission.",
+            "Second-order systemic effects materialized via funding liquidity rather than commercial trade credit compression. Cross-currency basis swaps widened as market makers repriced sovereign policy risk, forcing central bank swap utilization and inducing safe-haven flight toward Swiss franc and regional liquid corridors.",
+            "The finding invalidates structural macroeconomic models that treat trade policy announcements as pure commodity price wedge adjustments. Macro desks are enabled to bypass real-economy supply chain tracking in favor of high-beta positioning on global dollar asset shedding and reserve currency realignment."
+          ]
+        },
+        {
+          "id": "hf:2612.28044",
+          "headline": "State snapshots double long horizon agent completion rates",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Junhao Zhuo, Yuchen Yan, Luhao Zhu",
+          "url": "https://arxiv.org/abs/2612.28044",
+          "motif": "clockwork mechanism engraving",
+          "brief": [
+            "Long-horizon autonomous agent evaluations suffer severe compute waste and fragile benchmarks because existing harnesses tightly couple execution control flows to runtime environments without persistent state tracking. The open-source Ageval framework addresses this structural vulnerability by decoupling model configurations, task logic, and execution harnesses through declarative interfaces while pairing activity logs with filesystem snapshots to guarantee deterministic process continuity across multi-hour runs.",
+            "By maintaining synchronized state checkpoints, the architecture supports automated interruption recovery, terminal-action replays, and identical-progress counterfactual branching. Under a 10 percent injected request failure rate across long-horizon workloads, Ageval maintains a 75.6 percent task completion rate compared to 33.3 percent and 37.8 percent for from-scratch baseline reruns, while reducing paired token expenditure by 14.6 percent to 42.8 percent across fixed crash depths."
+          ],
+          "expanded": [
+            "Multi-hour autonomous agent benchmarks routinely fail because existing harness architectures fail to synchronize agent interaction history with the underlying containerized environment state. Most current systems couple execution control flows to proprietary harnesses and retain only binary task-level completion outcomes. When API timeouts, container crashes, or rate limits occur deep into an execution trace, the entire run must be discarded, inflating benchmark costs and conflating infrastructure fragility with cognitive agent failure. Ageval refactors agent testing into a composable, state-persistent framework that decouples task definitions, model configurations, and execution substrates while isolating reference materials during test execution.",
+            "The framework operates through programmable task scripts and declarative plugin slots that validate component contracts and lock runtime configurations before execution begins. At the infrastructure layer, Ageval pairs step-by-step activity logs with physical filesystem snapshots to establish a deterministic execution ledger. The system was validated using seven frontier large language models across five standard agent benchmark categories, supplemented by custom long-horizon task suites engineered with controlled fault-injection hooks at varied execution depths to measure recovery overhead.",
+            "Performance data reveals that frontier model capability hierarchies diverge substantially when evaluating across varying harnesses and task domains, indicating that static benchmarks mask harness-dependent variance. In resilience stress tests with an injected 10 percent request error rate, Ageval achieved a 75.6 percent completion rate, whereas standard from-scratch reruns collapsed to 33.3 percent and 37.8 percent completion. Evaluating recovery across fixed crash depths confirmed paired token savings between 14.6 percent and 42.8 percent, while archived trajectory logs successfully isolated distinct, model-specific failure modes such as infinite loops and terminal-action hallucinations.",
+            "Synchronized environment snapshotting transforms agent benchmarking from an uninspectable, batch-oriented process into a branchable diagnostic graph. Researchers can fork multi-hour runs from arbitrary intermediate states to evaluate counterfactual harness scaffolds, prompt mutations, or context-window pruning techniques without paying the latency or token tax of re-executing prerequisite environment setup. This decoupling strips infrastructure noise from frontier evaluations, establishing whether task failure originates from harness misalignment, environmental degradation, or intrinsic model reasoning deficits.",
+            "Ageval renders brittle, restart-from-scratch evaluation suites obsolete by introducing transactional durability to long-horizon agent execution. By lowering the marginal compute cost of runtime interruptions by up to 42.8 percent, the framework enables rigorous, multi-day benchmarking of complex software engineering, enterprise workflow automation, and persistent systems administration tasks that were previously cost-prohibitive or operationally impossible to grade deterministically."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
