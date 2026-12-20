@@ -4368,6 +4368,31 @@
         }
       ],
       "8PM": []
+    },
+    "12 20 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.29446",
+          "headline": "Visual grounding stabilizes self evolving multimodal training loops",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar",
+          "url": "https://arxiv.org/abs/2612.29446",
+          "motif": "drafting compass etching",
+          "brief": [
+            "Closed-loop self-evolution in multimodal models degrades when models generate their own consensus labels, because shared visual priors cause unanimous hallucinations to be codified as ground truth. On POPE and HallusionBench, false consensus accounts for 14.5% to 76.7% of incorrect majority-vote pseudo-labels, causing ungrounded question-answer loops to compound perceptual errors.",
+            "Replacing majority voting with visual grounding via a frozen detector decouples verification from internal model confidence. Pairing evidence-grounded answer sets with probe-image progress rewards for the question proposer improves benchmark performance by up to 4.85 points across open weights without requiring human annotations or external frontier models."
+          ],
+          "expanded": [
+            "Self-evolving multimodal architectures rely on paired Proposer-Solver networks to synthesize and resolve training distributions autonomously. This closed loop fails systematically because internal consensus creates confirmation loops: when a model repeatedly hallucinates an entity, majority voting ratifies the hallucination into pseudo-ground truth. Unanimous model errors account for between 14.5% and 76.7% of incorrect majority predictions across POPE and HallusionBench checkpoints, exposing majority voting as fundamentally unsafe for autonomous supervision.",
+            "The authors introduce a grounded curriculum separating answer verification from task selection without external human feedback, teacher judges, or synthetic answer classifiers. A frozen visual detector extracts verified visual features to construct bounded, supported answer sets for the Solver. Concurrently, the Proposer network updates only when matched trial gradient updates demonstrably increase Solver downstream accuracy on held-out visual probe images, penalizing degenerate or trivial question generation.",
+            "Across eleven standard multimodal benchmarks, the grounded curriculum improved Qwen3.5-9B average accuracy from 75.58% to 78.61%. Key gains concentrated in high-variance visual reasoning, including 4.85 points on CV-Bench and 4.80 points on MMBench. The mechanism generalized across base architectures, lifting Qwen2.5-VL-7B by 2.88 points and Qwen3-VL-8B by 2.60 points. Component ablations confirm that evidence-grounded labels outperform standard majority-vote targets by 2.43 points, while dynamic proposer optimization adds 1.30 points over frozen question generation.",
+            "The dynamics demonstrate that model self-improvement cannot scale purely through internal statistical consensus. Self-rewarding visual loops inevitably optimize toward high-entropy ambiguity or shared perceptual biases unless grounded against external, deterministic perceptual anchors. By enforcing external grounding at the feature level while maintaining an autonomous optimization loop, the method retains the scalability of self-training while cutting off runaway semantic drift.",
+            "This work eliminates the operational dependency on frontier teacher models for synthetic vision-language data filtering. It demonstrates that lightweight, specialized visual modules can supervise larger generalized reasoning backbones. Deployments of autonomous multimodal agents can now execute continual self-refinement on unstructured image streams without accumulating visual hallucinations or requiring human-in-the-loop validation pipelines."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
