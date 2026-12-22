@@ -4719,6 +4719,171 @@
           ]
         }
       ]
+    },
+    "12 22 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.34628",
+          "headline": "Decentralized agent coordination outscales centralized orchestrator architectures",
+          "domain": "AI",
+          "source": "arXiv / HF (76\u2191)",
+          "authors": "Xinglang Zhang, Hang Li, Donglin Bai",
+          "url": "https://arxiv.org/abs/2612.34628",
+          "motif": "clockwork mechanism engraving",
+          "brief": [
+            "Fixed hierarchies and single-orchestrator systems bottleneck multi-agent language models on long-horizon engineering tasks, as supervisory context limits cannot absorb shifting structural demands. Self-Managing Agent Teams (SMAT) eliminate centralized dispatch by granting every agent equal programmatic authority to instantiate, pause, resume, terminate, and recontextualize peer nodes directly.",
+            "The fully decentralized coordination protocol beat static 32-agent baselines by 8.9 points while reducing total inference expenditure by 43 percent on ProgramBench. When deployed on end-to-end software synthesis, the system dynamically expanded to 147 concurrent agents to engineer a functional SMT solver from scratch in three hours, outscoring all five SMT-COMP 2026 track winners."
+          ],
+          "expanded": [
+            "Multi-agent software systems encounter steep diminishing returns under centralized control because coordinating complex work saturates orchestrator context windows faster than workers can execute. Zhang, Li, and Bai demonstrate that organizational management in autonomous systems must be distributed symmetrically alongside execution, replacing pre-configured team topologies with self-organizing peer networks.",
+            "Under the SMAT framework, every active node possesses tool access to mutate the operational graph. Individual agents evaluate execution bottlenecks independently and call primitives to onboard new domain specialists, suspend idling processes, prune dead threads, and curate a unified dynamic context bank, avoiding the single-point failure of a primary planning agent.",
+            "Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1 benchmarks, decentralized reorganization strictly outperformed both parallel isolated runs and orchestrator-led clusters at equivalent or lower compute footprints. On ProgramBench, SMAT generated an 8.9-point performance margin over 32-node fixed-topology teams while consuming 43 percent less token compute due to autonomous process culling.",
+            "To test open-ended scaling limits, researchers tasked an uninitialized SMAT cluster with constructing an SMT solver without human-designed task decomposition. The team scaled autonomously to 147 active agents at peak concurrency, continually refactoring its own division of labor and codebase state across three hours to produce a solution that outperformed all five winning entries of the SMT-COMP 2026 benchmark.",
+            "These results invalidate the standard paradigm of static workflow graphs and rigid orchestrator-worker architectures in automated programming. System design transitions from manual pipeline specification to autonomous coordination protocols, shifting efficiency constraints from supervisory planning limits to pure inference cost budgets."
+          ]
+        },
+        {
+          "id": "hf:2612.29342",
+          "headline": "Scratch Latent Models Enable High Frequency Robot Manipulation",
+          "domain": "AI",
+          "source": "arXiv / HF (31\u2191)",
+          "authors": "Hao Chen, Guodong Lv, Kewei Zhang",
+          "url": "https://arxiv.org/abs/2612.29342",
+          "motif": "clockwork escapement engraving",
+          "brief": [
+            "Pretrained multi-billion-parameter video and vision-language backbones incur severe inference latency that prevents high-frequency closed-loop control in robotic manipulation. SwiftWAM challenges this paradigm by training a minimal latent flow-matching world-action model entirely from scratch on frozen compact visual features, removing dependency on massive pretraining.",
+            "The architecture unrolls dense near-term and sparse far-horizon slots through a single rolling denoising step, routing the resulting near-term trajectory into a language-blind inverse dynamics model. Operating on a single consumer RTX 4090 at 15 to 30 Hz, the 0.63B to 0.85B models match or surpass 12.4B-parameter systems across visual perturbation and spatial relayout benchmarks."
+          ],
+          "expanded": [
+            "Current robotic world-action models substitute raw parameter scale for architectural efficiency, relying on multi-billion-parameter vision-language foundations that restrict control frequencies to sub-hertz regimes. SwiftWAM refutes the necessity of large-scale pretraining by demonstrating that a sub-billion-parameter world model trained strictly from scratch over frozen latent spaces achieves superior spatial generalization and closed-loop execution speeds.",
+            "The system operates via a latent flow-matching framework decoupled into a world model and an inverse dynamics model. SwiftWAM processes frozen visual tokens by maintaining rolling latent slots split into dense near-term predictions and sparse far-horizon goals, advancing both simultaneously in a single denoising step per cycle. By isolating language conditioning to the world model and passing pure latent dynamics to an unconditioned inverse dynamics model, the architecture natively integrates feature canonicalization and full-episode temporal memory without computational bottlenecks.",
+            "Empirical evaluations show substantial efficiency and performance gains over scaled baselines. On RoboTwin 2.0 C2R benchmarks, SwiftWAM achieved a 78.7 percent average success rate across clean, 2D-augmented, and re-rendered conditions, outperforming the fine-tuned multi-billion-parameter pi-0.5. On LIBERO natural language paraphrasing, a 0.85B SwiftWAM scored 80.7 percent without paraphrase data augmentation, matching or outperforming the 12.4B Fast-WAM, while the asynchronous variant reached 97.1 percent. In long-horizon hidden-cue memory tests on MIKASA-Robo-VLA, a 55M parameter variant reached 66.4 percent success compared to 21.0 percent for MME-VLA.",
+            "Decoupling forward planning from inverse dynamics alters the hardware economics of embodied AI. By confining multi-step trajectory synthesis to compact latent rollouts, execution pipelines shift inference requirements from distributed datacenter clusters to single-GPU edge devices. The ability of an unaugmented 0.85B model to resist semantic and visual distribution shifts better than 12.4B backbones indicates that massive parameter counts in foundation models frequently introduce representational noise rather than robust physical priors.",
+            "SwiftWAM eliminates the reliance on multi-billion-parameter weights for high-precision physical manipulation, rendering large-scale video pretraining unnecessary for domain-specific closed-loop autonomy. Its asynchronous variant enables continuous 15 to 30 Hz closed-loop control on a single desktop RTX 4090, establishing an operational blueprint for deploying ultra-responsive, memory-augmented physical agents within constrained real-world compute budgets."
+          ]
+        },
+        {
+          "id": "hf:2612.35234",
+          "headline": "Speculative Decoding Decouples Vision Model Latency From Manipulation",
+          "domain": "AI",
+          "source": "arXiv / HF (16\u2191)",
+          "authors": "Shihua Zhang, Zhenxiong Tan, Shizun Wang",
+          "url": "https://arxiv.org/abs/2612.35234",
+          "motif": "clockwork automaton sketch",
+          "brief": [
+            "Standard vision-language manipulation architectures stall physical robots by forcing hardware to halt during model inference. End-effector controllers pause at intermediate spatial waypoints while the model decodes subsequent coordinate tokens, creating jerky kinematic trajectories, unnecessary mechanical wear, and inflated task completion latencies.",
+            "AsyncRUA resolves this throughput ceiling via an asynchronous pipeline combining speculative forecasting, speculative decoding, and trajectory blending. The system drafts future end-effector waypoints during active motion execution and verifies them against newly captured visual frames, eliminating idle time without degrading manipulation accuracy across standard benchmarks."
+          ],
+          "expanded": [
+            "Native robot-use agents that deploy autoregressive vision-language models directly to spatial control suffer from an architectural mismatch between sequential inference and dynamic continuous motion. Operating in a conventional synchronous cycle, the manipulator halts to capture an observation, waits for multi-token forward passes, and executes a discrete trajectory segment, enforcing a stop-and-go pattern that degrades mechanical efficiency.",
+            "AsyncRUA restructures the agent pipeline into decoupled, asynchronous threads evaluated across the LIBERO, LIBERO-Plus, and LIBERO-PRO robotic benchmarks. The mechanism relies on three core sub-routines: Speculative Forecasting drafts candidate end-effector commands using prior states during current actuator execution; Command Correction recycles drafted tokens into speculative decoding prompts against updated visual inputs; and Motion Blending transitions kinematic targets before the current waypoint completes.",
+            "Quantitative testing demonstrates that AsyncRUA preserves overall manipulation success rates while significantly curtailing execution duration across multi-stage spatial tasks. Kinematic profiling indicates steep reductions in trajectory jerk and acceleration variance, confirming that target preemption and continuous interpolation smooth mechanical execution relative to standard synchronous baseline models.",
+            "The framework alters compute scaling economics for embodied artificial intelligence by neutralizing inference delay penalties. Developers can deploy larger, parameter-dense foundation models with superior semantic reasoning directly into real-time manipulation loops, bypassing the traditional requirement to distill reasoning models into brittle low-latency policy networks.",
+            "This paradigm invalidates the assumption that native vision-language controllers require dedicated low-level diffusion or action-chunking heads to maintain smooth motion. By treating physical robotic execution as a speculative prefetching and verification problem, standard foundation models gain the capacity to drive continuous physical interactions natively."
+          ]
+        },
+        {
+          "id": "hf:2612.32252",
+          "headline": "Mined Riemann Hypothesis Proof Library Trains Open Models",
+          "domain": "AI",
+          "source": "arXiv / HF (11\u2191)",
+          "authors": "Lai Wei, Xiangyu Zou, Linghe Kong",
+          "url": "https://arxiv.org/abs/2612.32252",
+          "motif": "copperplate geometry etching",
+          "brief": [
+            "Researchers extracted 8,058 verified formal mathematical demonstrations across 4,139 theorems by decomposing the 17-million-line Lean library from the 2026 Riemann hypothesis proof. Replaying intermediate execution steps recovered exact goals and available premises, converting monolithic proof steps into isolated training problems verified by the Lean compiler.",
+            "Fine-tuning open-weight architectures on the resulting Riemann-8K dataset yielded a regime where a single evaluation attempt outperformed four baseline attempts across all benchmarks. On Qwen3.8-27B, miniF2F pass@4 increased from 39.34% to 70.49%, with over 75% of mean pass@1 improvements originating from problems baseline models completely failed to solve."
+          ],
+          "expanded": [
+            "Large-scale formal mathematical breakthroughs contain structured intermediate reasoning traces that function as high-density training corpora. By algorithmically parsing the 17-million-line Lean library derived from the computer-assisted Riemann hypothesis proof, the authors bypass standard synthetic data quality degradation, generating Riemann-8K to solve formal theorem proving data bottlenecks.",
+            "The extraction pipeline steps through proof environments up to designated lines, extracting target goals alongside active localized hypotheses. Four teacher models generate resolution paths for these extracted sub-theorems, which are immediately verified by execution in the Lean kernel. The final corpus contains 8,058 fully verified reasoning demonstrations addressing 4,139 discrete theorems.",
+            "Empirical evaluation of three open-weight models across four public benchmarks showed that fine-tuned pass@1 rates exceeded baseline pass@4 rates in all twelve configurations. On Qwen3.8-27B, miniF2F pass@4 rose from 39.34% to 70.49%, and ProofNet pass@4 shifted from 8.60% to 22.04%. Theorems where base models scored zero across four sampling passes accounted for more than 75% of the aggregate gain in mean pass@1.",
+            "The findings demonstrate that mining verified sub-goals yields substantially higher cognitive yield than conventional pretraining on natural language mathematics. Because the training examples are extracted from a unified deep proof structure, the data forces models to acquire non-trivial intermediate lemma synthesis rather than surface-level heuristic search tactics.",
+            "This methodology eliminates reliance on manually authored formal mathematics curricula by transforming completed formalization artifacts into scalable synthetic problem generators. Extracting modular verification steps directly from massive machine-checked codebases provides a repeatable template to operationalize advanced research proofs as self-improving training cycles."
+          ]
+        },
+        {
+          "id": "arxiv:2612.34895v1",
+          "headline": "Fixed Stipends Buy Exchange Liquidity Cheaper Than Rebates",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Jintao Li, Yijiong Zhang",
+          "url": "https://arxiv.org/abs/2612.34895v1",
+          "motif": "broken scales engraving",
+          "brief": [
+            "Standard per-fill exchange rebates systematically overpay for market-maker participation compared to flat stipends when liquidity providers operate under inventory and quote limits. Because risk-averse dealers evaluate rebate revenue under a utility-tilted probability measure while exchanges disburse payments under the physical measure, price risk at capacity decouples compensation cost from marginal liquidity provision.",
+            "Under bounded unloading rates, dealer certainty equivalents encounter a hard ceiling regardless of rebate magnitude, forcing rebate expenditures to diverge logarithmically while traded volume plateaus. Calibrations to North American credit default swap indices demonstrate that switching to fixed stipends matches identical quoting spreads and traded volumes while slashing exchange subsidy expenditures by 96% in investment-grade and 93% in high-yield markets."
+          ],
+          "expanded": [
+            "Volume-based maker rebates represent an economically inefficient mechanism for incentivizing market maker participation in constrained trading venues. While exchanges pay per-share subsidies based on physical execution volumes, risk-averse market makers discount these cash flows under an inventory-tilted utility measure that penalizes adverse directional drift. Once exchange rules impose strict quote spread caps, per-fill rebates scale total exchange expenditure far faster than the economic value delivered to the liquidity provider.",
+            "The analytical framework models a risk-averse dealer optimizing continuous bid and ask quotes subject to a finite inventory capacity and regulatory spread limits, resolved via Hamilton-Jacobi-Bellman quasi-variational inequalities. The paper contrasts pure passive inventory decay against endogenous active unwinding through crossing market orders. The model is empirically calibrated using microstructure data from North American credit default swap indices, specifically Markit CDX.NA.IG and CDX.NA.HY, across varying market-maker reservation utility levels.",
+            "In purely passive regimes, inventory holding risk imposes an absolute ceiling on the dealer's attainable long-run certainty equivalent, regardless of rebate size. As an exchange attempts to hit dealer reservation thresholds approaching this ceiling, its rebate expenditures diverge logarithmically to infinity while executed volume saturates at a finite limit. In credit index calibrations, substituting a volume rebate with a flat participation stipend achieves identical quoting spreads and traded volumes while reducing exchange cash outlays by 96% for CDX.NA.IG and 93% for CDX.NA.HY.",
+            "The severe cost disparity stems from path-dependent fill mechanics: linear per-fill rebates reward dealers disproportionately when inventories are neutral and trading is safe, yet fail to provide meaningful certainty-equivalent value when inventories approach limits and quotes become toxic. Granting dealers the option to dynamically offload trapped positions via aggressive market orders dampens this asymmetry, lifting the certainty-equivalent ceiling and compressing the total subsidy needed to secure tight quotes.",
+            "These results dismantle the theoretical justification for maker-taker pricing models in quote-capped, inventory-sensitive secondary markets. Clearing houses, alternative trading systems, and off-exchange derivative platforms can eliminate massive deadweight subsidy costs by retiring per-fill rebates in favor of flat participation stipends paired with structured, low-cost aggressive liquidation channels."
+          ]
+        },
+        {
+          "id": "arxiv:2612.31558v1",
+          "headline": "Rough Volatility Portfolios Hedge Cleanly With Single Option",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Saad Souilmi, Mathieu Rosenbaum, Emmanuel Gnabeyeu",
+          "url": "https://arxiv.org/abs/2612.31558v1",
+          "motif": "engraved pendulum balance",
+          "brief": [
+            "Non-Markovian rough volatility dynamics do not increase the instrument dimensionality of complete market hedging. Despite memory effects driven by Hurst exponents below one-half, a trading book can eliminate equity price and instantaneous variance risk within the rough Heston framework using solely the underlying asset and a single liquid vanilla option.",
+            "Hedging ratios diverge fundamentally from classical Markovian sensitivities. Standard Brownian Greeks miscalculate fractional variance memory, meaning desks that repeatedly recalibrate conventional diffusion models accumulate substantial unhedged variance exposure. Deriving ratios directly from the rough Heston affine structure neutralizes path-dependent risk without demanding multi-strike variance strips."
+          ],
+          "expanded": [
+            "Dynamic hedging under fractional volatility frameworks has historically been treated as intractable or requiring infinite-dimensional hedging baskets due to the loss of the Markov property. Souilmi, Rosenbaum, and Gnabeyeu demonstrate that the rough Heston model retains complete market replication with minimal instruments. Neutralizing joint price and volatility fluctuations requires only the underlying equity and one actively traded option, formally disproving the premise that path-dependent volatility requires continuous cross-sectional option portfolios to clear risk.",
+            "The formulation operates directly on the affine Volterra integral representations and fractional Riccati equations governing instantaneous variance, bypassing high-dimensional path-dependent partial differential equations. By defining the variance trajectory under a Hurst parameter between zero and one-half, the authors extract dynamic delta and vega ratios tailored to rough paradigms. The framework evaluates hedge performance under practical time-discretization constraints, quantifying the residual tracking error introduced across discrete rebalancing intervals relative to theoretical continuous-time limits.",
+            "When executed using rough Greeks, discrete rebalancing yields error convergence rates aligned with conventional continuous-path diffusions, maintaining bounded variance across standard daily intervals. Conversely, projecting misspecified classical Heston Greeks onto simulated rough volatility paths produces systematic, compounding tracking errors. The authors prove that frequent parameter recalibration\u2014a standard desk practice designed to absorb model failure\u2014aggravates hedging variance in rough regimes, compounding miscalculated vega exposures rather than mitigating them.",
+            "The empirical findings challenge market-making risk architectures that rely on standard SABR or Heston surfaces for short-dated option inventory. Because short-dated volatility skews follow a power law that classical diffusions cannot capture without non-physical parameter sets, standard Greeks misallocate inventory between delta rebalancing and volatility offsets. Transitioning risk engines to rough Greeks corrects this misattribution, reducing trading turnover in the underlying asset while improving terminal replication precision.",
+            "This work dismantles the institutional convention of using frequent model recalibration as a proxy for structural model correctness, showing that rapid parameter adjustments under misspecified models destabilize hedge performance. Conceptually and operationally, it establishes that rough volatility models are deployable in industrial risk management, enabling desks to clear exotic volatility exposure with the same instrument footprint used for thirty years in classical Markovian trading desks."
+          ]
+        },
+        {
+          "id": "arxiv:2612.31751v1",
+          "headline": "Dupire Local Volatility And HJM Share Identical Architecture",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Osvaldo Paulo Israel Can\u00e7ado Assun\u00e7\u00e3o",
+          "url": "https://arxiv.org/abs/2612.31751v1",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Dupire local volatility and Heath-Jarrow-Morton interest rate models share an identical mathematical core, reducing continuous no-arbitrage pricing across disparate asset classes to a single forward-equation framework. Discretizing these dynamics reveals that the Derman-Kani equity tree and the Black-Derman-Toy fixed-income lattice execute the exact same forward-induction calibration algorithm against observable market prices.",
+            "Empirical testing on Brazilian DI interbank futures demonstrates that calibrated forward trees converge at a first-order rate, matching fitted term structures to an precision under 0.1 basis points. Calibration fidelity is fundamentally constrained by upstream curve interpolation rather than discrete lattice mechanics, unifying volatility surface and yield curve engineering into one generic functional pipeline."
+          ],
+          "expanded": [
+            "Modern mathematical finance bifurcates equity option volatility and interest rate term structures into isolated analytical silos, treating Dupire local volatility and Heath-Jarrow-Morton (HJM) models as distinct methodologies. This separation is structurally artificial: both frameworks deploy dual forward Kolmogorov operators to force functional diffusion coefficients to replicate market-clearing prices across time and state dimensions without internal arbitrage.",
+            "The analysis formalizes the mathematical correspondence between continuous forward equations and their discrete counterparts, aligning Derman-Kani implied volatility trees with Black-Derman-Toy yield curve models. The calibration framework derives analytical Ho-Lee benchmarks in closed form and tests discrete forward-induction algorithms across synthetic rate paths and empirical Brazilian DI futures contracts.",
+            "Numerical convergence runs confirm that the discrete forward-induction algorithm achieves a deterministic first-order convergence rate of order O(dt) relative to analytical targets. When calibrated to high-variance Brazilian DI market data, sufficiently fine lattices replicate fitted yield curves to within a fraction of a basis point, proving that pricing discrepancies in calibrated trees originate in continuous curve smoothing algorithms rather than discrete lattice execution.",
+            "This unified duality demonstrates that numerical instability in both local volatility surfaces and short-rate trees stems from the same structural failure: non-monotonicity or static arbitrage embedded in upstream curve interpolants. Algorithmic stabilization techniques developed for fixed-income forward rate positivity directly translate to equity implied volatility engines, eliminating the need for asset-specific heuristic fixes.",
+            "The derivation breaks the software engineering division between equity volatility and fixed-income derivative analytics platforms. Trading infrastructure can replace bespoke, product-specific pricing code with a single, generalized forward-induction solver that ingests arbitrary market curves, reallocating quantitative risk resources entirely toward cross-asset curve smoothing and arbitrage-free surface generation."
+          ]
+        },
+        {
+          "id": "arxiv:2612.34912v1",
+          "headline": "Bachelier SSVI parameterization prevents negative swaption density",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PR",
+          "authors": "Fabien Le Floc'h",
+          "url": "https://arxiv.org/abs/2612.34912v1",
+          "motif": "geometric copperplate engraving",
+          "brief": [
+            "Standard Black-Scholes volatility surface parameterizations fail under negative interest rates, while conventional asymptotic approximations such as Hagan's Normal SABR expansion generate negative probability densities in the wings. Constructing an analogue of the Surface Stochastic Volatility Inspired (SSVI) formulation directly within the Bachelier framework resolves this boundary failure by enforcing strictly non-defective distributions across the entire strike-maturity matrix.",
+            "The formulation establishes closed-form butterfly arbitrage bounds that are wider than lognormal variants and pairs them with a scale-invariant backbone to eliminate calendar spread arbitrage. Calibrated against EUR and GBP swaption surfaces, closed-form mappings from Normal SABR parameters bypass numerical integration, outperforming standard asymptotic approximations across extreme strikes while completely eradicating probability leakage."
+          ],
+          "expanded": [
+            "Fixed-income derivatives pricing requires normal implied volatility models to accommodate negative swap rates, yet industry-standard surface parameterizations regularly admit arbitrage in tail regions. Applying lognormal surface models to Bachelier dynamics produces structural misspecification, while localized ad hoc adjustments fail to guarantee calendar or butterfly arbitrage freedom. Constructing an intrinsic normal SSVI model provides a globally consistent total variance formulation natively defined for normal distributions.",
+            "The methodology examines the relationship between Bachelier implied volatility wing asymptotics and probability density tails, showing that linear normal wings inherently produce defective densities. By solving the large-maturity limit of the Normal Heston stochastic volatility model, the author extracts a hyperbolic normal total variance parameterization. This framework is subsequently generalized to accommodate steeper tail decays while preserving explicit, closed-form algebraic bounds that guarantee absence of static arbitrage across market conventions.",
+            "Quantitative validation proves that the normal SSVI butterfly arbitrage bound is strictly wider than the corresponding Gatheral-Jacquier Black-Scholes condition, affording broader parameter freedom for market smiles. Closed-form mappings translating Normal SABR coordinates directly into normal SSVI parameters consistently exceed the accuracy of Hagan's standard asymptotic formula. Empirical calibrations against EUR and GBP swaption cubes confirm zero density violations in the wings, maintaining stable curvature across expiries spanning 1 month to 30 years.",
+            "The mathematical elimination of negative densities directly stabilizes derivative risk management engines, particularly for instruments with severe wing exposure such as constant maturity swap spreads and zero-cost collars. Exotic pricing engines that rely on Markovian projections or local volatility trees calibrated to normal implied surfaces avoid the artificial arbitrage spikes and localized negative variance states caused by legacy expansion errors.",
+            "This work invalidates Hagan's Normal SABR formula as the standard benchmark for wing interpolation in rate markets with elevated volatility-of-volatility. It enables quantitative desks to calibrate complete, arbitrage-free normal volatility surfaces in real time using closed-form algebra, eliminating reliance on slower partial differential equation solvers and ad hoc smile regularization routines."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
