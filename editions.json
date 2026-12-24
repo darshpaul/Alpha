@@ -5049,6 +5049,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 24 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.32044",
+          "headline": "Gradient concentration drives catastrophic forgetting in multimodal models",
+          "domain": "AI",
+          "source": "arXiv / HF (43\u2191)",
+          "authors": "Chengxiang Huang, Haopeng Zhang, Yuzhe Han",
+          "url": "https://arxiv.org/abs/2612.32044",
+          "motif": "marble relief fragment",
+          "brief": [
+            "Sequential instruction tuning of multimodal large language models using low-rank adaptation triggers catastrophic forgetting because subsequent tasks concentrate parameter updates into narrow subsets of shared, highly sensitive weights rather than distributing them evenly.",
+            "Dominant-direction Gradient Projection isolates this failure mode without requiring rehearsal data or historical task subspaces. By tracking a rolling window of recent gradient vectors, extracting their dominant subspace via adaptive rank selection, and attenuating parallel gradient components prior to optimizer updates, the method suppresses over-concentrated interference across sequential cross-modal and vision benchmarks."
+          ],
+          "expanded": [
+            "Catastrophic forgetting in parameter-efficient continual learning stems from gradient concentration rather than simple parameter overlap. Diagonal Fisher information analysis reveals that downstream tasks disproportionately update narrow subspaces of low-rank adaptation matrices that overlap with parameters critical to prior multimodal capabilities, destroying historical representations.",
+            "Dominant-direction Gradient Projection intervenes directly on optimizer dynamics without retaining historical exemplars, task boundary labels, or preserved projection bases. The algorithm maintains a short temporal queue of gradient vectors from the active batch stream, computes an empirical covariance profile, and isolates dominant directional vectors through adaptive singular value decomposition rank truncation to damp parallel update components.",
+            "Evaluated across sequential vision-language and cross-modal continual instruction tuning benchmarks, the method demonstrates consistent suppression of backward transfer loss while matching or exceeding the terminal task performance of prior subspace projection baselines. The intervention operates entirely within active training loops, circumventing the linear memory scaling typical of orthogonal projection matrices.",
+            "The operational overhead of continual post-training shifts from storage-bound rehearsal caches to compute-bound local linear algebra operations. Eliminating dependency on historical task data isolates deployment pipelines from privacy violations, data licensing expiration, and memory footprint expansion across extended fine-tuning lifecycles.",
+            "The architecture renders external replay buffers and explicit task identifiers obsolete for low-rank multimodal alignment. It establishes gradient update dispersion as a primary stability criterion, enabling continuous single-pass adaptation of foundation vision-language models under non-stationary task distributions."
+          ]
+        },
+        {
+          "id": "hf:2612.38982",
+          "headline": "Joint state-action flow models outperform decoupled latent representations",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Taekhyun Park, Minseop Kim, Sunghyun Sim",
+          "url": "https://arxiv.org/abs/2612.38982",
+          "motif": "eroded stone relief",
+          "brief": [
+            "Visual world models typically optimize latent state representations independently of policy dynamics, producing high-rank visual features that degrade downstream motor control. The underlying Rank-Control Paradox demonstrates that linear probe accuracy and state latent rank correlate negatively with task execution when states are decoupled from actions.",
+            "SunyaWM replaces decoupled representation learning with a co-arising state-action flow. Using an isotropic regularizer, four-mode Masked Rectified Flow, and action-modulated spatial attention, the architecture predicts missing trajectories and self-verifies execution, raising average control success to 90.8% across six benchmark environments."
+          ],
+          "expanded": [
+            "Standard visual world model pipelines treat latent space as an independent visual reconstructor, presuming expressive states improve downstream planning. Empirical evaluation reveals a Rank-Control Paradox: representations boasting higher effective ranks and superior linear probe R^2 scores frequently induce worse policy performance. Isolating visual representations from functional dynamics creates geometric representations misaligned with actual control topology.",
+            "SunyaWM models state and action as simultaneously dependent variables using three structural mechanisms. First, Scale-Invariant Gaussian Regularization (SIGReg) enforces an isotropic latent prior without privileged axes. Second, a 4-mode Masked Rectified Flow generates missing states and actions simultaneously across trajectory distributions. Third, Mutual Phase-Coupled Attention routes relational dependencies between historical and future states through the intervening action tokens, enabling horizon-agnostic goal-directed trajectory generation.",
+            "Evaluated across seven task configurations in six visual environments, SunyaWM achieved a 90.8% aggregate task success rate, outperforming the leading baseline's 85.1%. The system operates with a significantly lower effective rank in its latent space, demonstrating that compact, action-conditioned manifolds eliminate spurious visual noise that destabilizes standard policy optimization.",
+            "The results invalidate standard evaluation protocols for self-supervised visual encoders in robotics. Maximizing information retention, reconstruction fidelity, or probing accuracy in isolation actively harms downstream agent trajectory stability. Latent representations in autonomous systems must be constrained by control tractability rather than visual completeness.",
+            "This architecture deprecates separate pre-trained vision backbones and uncoupled actor-critic policies in favor of unified generative trajectory completing models. By simultaneously generating plans and predicting physical outcomes without requiring fixed time horizons, it provides a functional blueprint for single-pass planning and self-verification in complex continuous-control systems."
+          ]
+        },
+        {
+          "id": "arxiv:2612.39489v1",
+          "headline": "Proprietary automated market makers eliminate continuous adverse selection",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Santiago Di Paolo, Agust\u00edn Mu\u00f1oz Gonz\u00e1lez, Juan Pablo Pinasco",
+          "url": "https://arxiv.org/abs/2612.39489v1",
+          "motif": "brass clockwork sketch",
+          "brief": [
+            "Proprietary automated market makers break the structural adverse selection of constant-function market makers by transforming loss-versus-rebalancing from an invariant continuous rate into a discrete window charge. While constant-function pools face an inescapable local-time variance drain of sigma squared over eight regardless of block duration, single-maker pools that dynamically re-center quotes reduce unhedged exposure to an option-pricing function governed strictly by informational latency.",
+            "Evaluated as half of price local time integrated across the depth measure, replenishing quote ladders around fair value bounds expected adverse selection by the Bachelier strangle payoff formula, where pricing error scales with the square root of maker information lag and half-spread offsets. On transaction-ordered execution layers like Ethereum, parity in maker-taker latency combined with top-of-block builder placement satisfies sufficient conditions to eliminate gross loss-versus-rebalancing entirely."
+          ],
+          "expanded": [
+            "Constant-function market makers inherently subsidize external arbitrageurs through a continuous inventory leakage formalized as loss-versus-rebalancing. Proprietary automated market makers circumvent this structural bleed by permitting a single designated market maker to re-center discrete liquidity ladders around an off-chain fair-value estimate, collapsing the continuous running loss into a series of discrete jump charges bounded by quote update frequency.",
+            "The authors formalize curve-based and discrete-ladder liquidity provisions through semimartingale local time, proving that integrating half the price local time against atomic depth measures converges to classical continuous curve loss-versus-rebalancing as quote ladder spacing approaches zero. This unified measure-theoretic framework evaluates holding densities under Brownian price paths, mapping adverse selection across both static replenishment bands and periodically shifted quotes subjected to informed latency gaps.",
+            "For continuous constant-function pools, shortening block intervals leaves total loss-versus-rebalancing invariant at sigma squared over eight, merely shifting surplus between pool fees and searcher extraction. For proprietary pools re-centered at information lag L with half-spread h, the expected per-window adverse selection matches the Bachelier strangle analytical value of two sigma sqrt(L) psi(h / (sigma sqrt(L))). Reducing information lag strictly compresses this charge toward zero, demonstrating that proprietary pool profitability scales directly with data pipeline speed rather than underlying blockchain block intervals.",
+            "The structural transition from continuous local-time exposure to discrete window options shifts the primary competitive frontier from passive liquidity scaling to block construction priority. If the market maker and informed toxic orderflow face identical network transmission latencies, builder-side priority inclusion grants the maker a deterministic execution advantage, converting toxic order flow into standard volume and completely neutralizing gross adverse selection without requiring wide fee spreads.",
+            "The proof invalidates the premise that automated decentralized exchanges inherently suffer from deterministic structural decay relative to off-chain central limit order books. It enables capital-efficient private-quote automated pools on low-latency rollups and proposer-builder separation protocols, while rendering passive public liquidity pools financially unviable for volatile assets lacking active order flow segmentation."
+          ]
+        },
+        {
+          "id": "hf:2612.37079",
+          "headline": "Parallel Flow Denoising Enables Single Pass Robot Control",
+          "domain": "AI",
+          "source": "arXiv / HF (74\u2191)",
+          "authors": "Kangye Ji, Yanze Zou, Hanyun Cui",
+          "url": "https://arxiv.org/abs/2612.37079",
+          "motif": "clockwork gear engraving",
+          "brief": [
+            "Iterative numerical denoising bottlenecks closed-loop flow-matching robot policies, forcing a trade-off between control frequency and trajectory precision. OneFlow resolves this constraint by amortizing sequential denoising steps across receding replanning intervals, evaluating successive action chunks in parallel through a single neural network forward pass.",
+            "The framework maintains a rolling pipeline of trajectory proposals staggered across discrete noise tiers, pairing them with streaming alignment along the action horizon and real-time parallel observation reconstruction. Deployed via an optimized execution runtime, OneFlow+ yields up to 30-fold speedups, depressing policy latency to 9.77 milliseconds on GR00T N1.7 with zero loss in task success rates."
+          ],
+          "expanded": [
+            "Continuous robotic control relies on rapid closed-loop responsiveness, a parameter fundamentally throttled by the iterative integration steps required by flow-matching policies. Standard acceleration techniques either truncate solver steps, causing trajectory degradation, or rely on architectural distillation that restricts policy generalizability. OneFlow removes this bottleneck by converting the temporal denoising sequence into a parallel spatial batch, amortizing inference across receding execution steps to produce fully denoised motor trajectories in a single forward evaluation.",
+            "The architecture operates on an active rolling queue of action chunks distributed across staggered noise levels. At each replanning boundary, streaming alignment advances the action horizon to match motor execution, while parallel reconstruction updates all pending noise stages with the latest sensory state. The unified batch of action chunks is then advanced concurrently in one pass through the frozen backbone. The accompanying OneFlow+ engine eliminates memory bottlenecks and kernel launch latency via low-level execution scheduling tailored to parallelized tensor dimensions.",
+            "Validation across RoboTwin, SimplerEnv, and RoboMimic benchmarks confirms that single-pass execution matches or outperforms standard multi-step denoising baselines across pure flow-matching policies, vision-language-action networks, and world action models. The execution engine cuts per-step latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM. This equates to an end-to-end inference acceleration factor of up to 30x compared to native iterative implementations.",
+            "Achieving sub-10-millisecond policy inference enables 100 Hz closed-loop control loops directly on high-capacity flow models. By shifting the policy into the primary reactive control cycle, physical systems can counter mechanical slippage, external collisions, and unexpected environmental dynamics without external high-frequency dampening policies. Crucially, the technique requires zero fine-tuning, training passes, or architecture-specific distillation steps, preserving the safety profiles and sample distributions of existing model weights.",
+            "This parallel amortization paradigm renders dedicated policy distillation techniques, such as consistency models or progressive distillation, largely redundant for deployment. By decoupling inference throughput from solver step count, OneFlow establishes a viable path for hosting multi-billion-parameter foundation policies directly on compute-constrained embedded edge hardware without compromising closed-loop control guarantees."
+          ]
+        },
+        {
+          "id": "federal register:7a63bc6a7b",
+          "headline": "SEC Eliminates Trade Through and Locked Market Rules",
+          "domain": "Finance",
+          "source": "Federal Register",
+          "authors": "Securities and Exchange Commission",
+          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms",
+          "motif": "ledger parchment engraving",
+          "brief": [
+            "The Securities and Exchange Commission has formally rescinded the Order Protection Rule and locked/crossed market restrictions under Regulation NMS, terminating the mandatory routing of equity orders to venues displaying the nominal National Best Bid or Offer. The structural change allows trading centers to execute transactions at prices inferior to external protected quotes, prioritizing latency, fee economics, and fill probability over regulatory price harmonization.",
+            "Eliminating trade-through enforcement removes the direct regulatory subsidy previously afforded to passive lit exchange quotations. Market participants now optimize order routing along speed, counterparty segmentation, and net fee vectors rather than strictly displayed price parity, shifting execution risk and price discovery dynamics entirely onto proprietary broker-dealer algorithms."
+          ],
+          "expanded": [
+            "The Securities and Exchange Commission has rescinded Rule 611 (the Order Protection Rule) and Rule 610(d) of Regulation NMS, alongside revising statutory definitions for the National Best Bid and Offer (NBBO) and order size benchmarks. The move dissolves the federal mandate requiring execution venues to avoid trading through lit top-of-book prices across competing exchanges, dismantling the foundational architecture of the 2005 equity market structure framework.",
+            "The rescission addresses nearly two decades of market fragmentation, latency arbitrage, and structural distortions driven by maker-taker exchange pricing models. Under the former regime, trading centers were required to implement automated systems preventing sub-optimal executions relative to displayed protected quotes, which forced the widespread implementation of complex Intermarket Sweep Order (ISO) mechanisms and subsidized the proliferation of regional exchange licenses.",
+            "By expunging the prohibition on locked and crossed markets and removing trade-through liabilities, the regulatory update eliminates compliance burdens associated with microsecond quote dissemination and clearing latency gaps. Modifications to NBBO definitions and order size benchmarks recalibrate Rule 605 and 606 execution quality calculations, formalizing the decoupling of protected quote status from benchmark measurement.",
+            "Order flow will shift away from displayed lit quotes toward internalized retail platforms, single-dealer platforms, and dark venues capable of immediate, low-latency execution without intermarket routing pauses. Passive lit liquidity providers lose structural protection against adverse execution, diminishing the incentive to post displayed round-lot limits on lit exchanges and expanding the reliance on private routing algorithms to police multi-market price dispersion.",
+            "The repeal breaks the synthetic single-market mechanism that bound fragmented equity exchanges into a unified execution tape, ending statutory protection for resting public orders. It enables execution venues to prioritize fills within closed routing ecosystems, sanctioning direct trades outside displayed price queues and legalizing cross-venue pricing discrepancies that were previously actionable market violations."
+          ]
+        },
+        {
+          "id": "hf:2612.38306",
+          "headline": "Internal world models isolate robotic trial and error",
+          "domain": "AI",
+          "source": "arXiv / HF (29\u2191)",
+          "authors": "Guangyang Wu, Zhibin Qin, Wenting Luan",
+          "url": "https://arxiv.org/abs/2612.38306",
+          "motif": "clockwork mechanism sketch",
+          "brief": [
+            "Off-the-shelf language agents controlling physical robots typically require live trial and error because real environments lack undo mechanisms or unit tests. WorldRUA eliminates unconstrained physical trial and error by equipping zero-shot agents with an internally constructed, persistent world model that rehearses code and only executes certified safe operations.",
+            "The system builds a foveated representation, modeling scene geometry coarsely everywhere except where upcoming contact dynamics require precision. When rehearsal flags ambiguity, the agent triggers active camera movements to resolve spatial doubt prior to physical actuation, shifting exploration failure modes from real-world hardware into internal simulation."
+          ],
+          "expanded": [
+            "Zero-shot robot-use agents utilize pre-trained language models to manipulate physical hardware via software interfaces without robot-specific fine-tuning. Unlike software coding agents that rely on sandboxes, version control, and unit tests to validate code, physical robotics lacks state reverts, making direct real-world exploration destructive and non-reusable across sequential task runs.",
+            "WorldRUA implements an online, persistent world model governed by plan sufficiency, generating high-fidelity spatial representations only for contact-critical regions while maintaining coarse representations elsewhere. Execution requires pre-certification via rehearsal within the model; uncertifiable operations trigger targeted, active camera reorientation to gather missing geometric data, and the resulting scene state is retained across sequential tasks.",
+            "In RoboTwin 2.0 benchmarks, WorldRUA achieved a 90.6% success rate compared to 85.0% for the previous state-of-the-art agent, cutting episode wall-clock time by 37%. Testing with open-weights models on LIBERO-PRO demonstrated a 58% reduction in real environment interactions. On physical dual-arm hardware across three multi-stage tasks, the framework succeeded in 8 of 12 unassisted runs versus 5 for the strongest baseline, with persistent scene memory accelerating downstream tasks by 1.7x.",
+            "The architecture decouples model competence from physical wear and environmental damage. Weaker, lower-cost open-weights agents compensate for lower reasoning accuracy by doubling internal model rehearsal calls while increasing physical environment interactions by only 10%, shifting the cost of low capability entirely into digital inference latency rather than hardware degradation.",
+            "The approach challenges the necessity of brute-force reinforcement learning and end-to-end imitation pipelines for high-mix, low-volume manipulation tasks. By treating the physical world purely as an execution target for verified plans and retaining scene representations across missions, it enables zero-shot deployment of standard foundation models on commodity manipulation hardware without safety drivers or human intervention."
+          ]
+        },
+        {
+          "id": "hf:2612.38446",
+          "headline": "Direct keyframe prediction replaces reasoning tokens in robotics",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Tianshan Zhang, Arsh Chawla, Akira Zhao",
+          "url": "https://arxiv.org/abs/2612.38446",
+          "motif": "clockwork escapement engraving",
+          "brief": [
+            "Vision-language robot-use agents face structural latency bottlenecks by generating thousands of chain-of-thought tokens prior to executing physical movements. JevBot removes autoregressive textual reasoning entirely, reformulating arm manipulation into an eight-variable choice selection resolved in a single forward pass and executed via a deterministic motion planner.",
+            "Trained through supervised keyframe cloning followed by reinforcement learning over binary task completion in simulation, the model bypasses real-world teleoperation data. It achieves a 0.331-second decision latency on an NVIDIA A800 GPU, yielding a 59.1 percent success rate on RLBench-18 and zero-shot physical deployment success on 100 of 120 real-world trials."
+          ],
+          "expanded": [
+            "Conventional robot-use agents adapt computer-use foundation models directly into physical control loops, forcing agents to output thousands of reasoning tokens before issuing joint commands. This paradigm induces multi-second latencies per step, consuming datacenter-grade GPU capacity while failing to match the operational tempo required for industrial robotics. JevBot eliminates textual self-deliberation, demonstrating that spatial manipulation tasks do not require intermediate linguistic chains.",
+            "The architecture operates by receiving camera inputs and resolving eight categorical choice queries defining the arm's next target keyframe within a single forward pass. A classical motion planner subsequently computes the trajectory to achieve the predicted configuration. Policy acquisition uses robot-use reinforcement learning, which seeds the model via supervised behavioral cloning on demonstration keyframes and subsequently optimizes policy rollouts in simulation against sparse binary task success rewards.",
+            "Evaluated on the standardized RLBench-18 benchmark, JevBot achieved a 59.1 percent task completion rate with a round latency of 0.331 seconds using an NVIDIA A800 GPU. Transferred directly to physical hardware without real-world demonstrations or sim-to-real parameter tuning, the policy completed 100 out of 120 trials, establishing robust functional transfer of the learned discrete choice policy across visual and kinematic variations.",
+            "The system indicates that intermediate token-based reasoning in vision-language-action models often represents computational overhead rather than functional intelligence. By substituting autoregressive decoding loops with parallel categorical classifications, memory bandwidth saturation drops, opening up operational headrooms that allow edge-compute platforms to direct multi-degree-of-freedom hardware.",
+            "This mechanism undermines the prevailing assumption that high-capacity reasoning traces are prerequisites for complex spatial manipulation. By validating that sparse binary rewards in simulation can train robust discrete keyframe selection policies, the method reduces the capital barrier associated with real-world teleoperation collection and datacenter-scale inference requirements."
+          ]
+        },
+        {
+          "id": "hf:2612.38570",
+          "headline": "Executable Programs Replace Advisory Memory in Autonomous Agents",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Tianyi Tang, Yuyang Li, Jie-Jing Shao",
+          "url": "https://arxiv.org/abs/2612.38570",
+          "motif": "engraved brass mechanism",
+          "brief": [
+            "Standard autonomous agent architectures supply retrieved episodic memory as passive prompt context, leaving action selection and policy constraints to subjective model interpretation. Memory as Program (MemAP) replaces advisory natural language context with executable symbolic programs parameterized by accumulated operational experience.",
+            "The framework converts episodic traces into programmatic state variables that compute return-grounded action values, enforce hard admissibility bounds, and direct novelty exploration. On the WebArena benchmark, MemAP achieves a 61.9% task success rate with GPT-4o and 68.7% with GPT-5, doubling the precedent retrieval accuracy of state-of-the-art associative memory architectures at scale."
+          ],
+          "expanded": [
+            "Treating agent memory as advisory context fails because large language models lack deterministic guarantees when translating narrative precedents into concrete execution bounds. The Memory as Program (MemAP) framework shifts agent memory from unstructured text injection to executable symbolic routines. By parameterizing policy logic through stored interaction traces rather than conversational prompts, the architecture formalizes historical success and failure into verifiable action constraints.",
+            "MemAP organizes past interaction data into an executable interface that evaluates decision contexts against historical state-action trajectories. During execution, invariant programmatic routines retrieve relevant operational precedents, calculate return-grounded action values, and eliminate invalid actions before execution occurs. When historical return data is insufficient, deterministic novelty thresholds trigger targeted exploratory actions. Environment feedback selectively updates where and how stored traces apply, adjusting the program state while leaving core execution definitions static across tasks.",
+            "Benchmarking on WebArena demonstrates that programmatic memory execution outperforms passive context ingestion across identical trace histories. Driven by GPT-4o, MemAP records a 61.9% overall success rate, rising to 68.7% under GPT-5 and outperforming all evaluated memory baselines. At maximum trace storage capacity, MemAP achieves twice the Hit@5 precedent retrieval accuracy of A-MEM. When deployed to held-out real-world websites using source-site memory configurations, the architecture retains higher completion rates alongside consistently shorter execution paths.",
+            "The findings establish that prompt-window saturation is an inefficient medium for episodic agent control. As operational history expands, standard retrieval-augmented generation suffers from attention drift, retrieval dilution, and unconstrained action generation. Compiling experience into discrete valuation logic isolates historical evidence from prompt length, mitigating token overhead and preventing the performance degradation typical of large-scale episodic retrieval.",
+            "MemAP undermines the standard paradigm of agentic self-reflection, where language models repeatedly parse narrative logs to self-correct during inference. It enables cross-domain transfer of rigid operational knowledge to unobserved web targets without fine-tuning or prompt expansion. By translating memory into explicit admissibility filters and value programs, the design establishes a path toward provably bounded, computationally predictable agent execution."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
