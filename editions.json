@@ -5379,6 +5379,111 @@
         }
       ],
       "8PM": []
+    },
+    "12 26 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.41432",
+          "headline": "LLMs Write Transformer Weights That Beat Gradient Descent",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker",
+          "url": "https://arxiv.org/abs/2612.41432",
+          "motif": "stone labyrinth etching",
+          "brief": [
+            "Large language models generate explicit parameter weights for looped transformer blocks, solving complex algorithmic tasks where standard gradient descent fails completely. By constraining an LLM to parameterize a single deterministic transition rule rather than executing reasoning autoregressively in token space, the resulting looped architectures exhibit perfect out-of-distribution execution.",
+            "On the Maze-Hard benchmark, an LLM-compiled 20,000-parameter transformer achieves a 100 percent solve rate, whereas gradient descent trained on identical and 16-times wider variants scores zero percent. The compiled weights generalize to mazes up to 100,000 by 100,000 cells while consuming between one and 37 dollars in prompt tokens per benchmark across nine algorithmic tasks."
+          ],
+          "expanded": [
+            "Looped weight-space programming bypasses gradient-based optimization by prompting frontier language models to directly synthesize the numerical weight tensors of a single transformer layer. Instead of generating step-by-step reasoning tokens, the model acts as a compiler that targets transformer primitives. The resulting single block is iterated dynamically over input sequences, transforming inference into a deterministic dynamical system that scales indefinitely with iteration count.",
+            "The framework isolates an algorithm into a state-transition invariant, which an LLM encodes directly into attention matrices and feed-forward projections of a minimal transformer layer. Testing spanned nine discrete algorithmic benchmarks, led by Maze-Hard pathfinding. Evaluation pitted the LLM-synthesized parameters against supervised gradient descent baselines across varying model capacities, training schedules, and inference-time recurrence bounds.",
+            "A 20,000-parameter written transformer achieved a 100 percent success rate on Maze-Hard. Gradient descent trained on the exact same architecture, as well as a 16-times wider variant given compute budgets exceeding standard baselines, achieved zero percent accuracy. Because the fixed weight matrix implements a pure algorithmic invariant, the compiled block generalized without degradation to grid sizes of 100,000 by 100,000 cells. Across all eight remaining benchmarks, LLM compilation achieved 100 percent accuracy at token costs between one and 37 dollars per task.",
+            "The results isolate an optimization failure rather than an architectural deficiency in transformers. The architecture possesses the representational capacity to solve complex graph traversal with minimal parameter footprints, but gradient-based descent cannot navigate the non-convex loss surface to find the discrete algorithmic minima. Weight-space compilation demonstrates that auto-formalization can operate directly on execution primitives, decoupling functional capability from backpropagation dynamics.",
+            "This approach breaks the premise that model scale or training volume is required for algorithmic generalization in deep networks. Synthesizing known ground-truth weight configurations establishes an exact baseline for mechanistically probing loss landscapes, automated circuit discovery, and interpretability research. Functionally, it enables the zero-shot compilation of verifiable, minimal-parameter recurrent primitives for domain-specific algorithmic coprocessors without dataset collection or gradient optimization."
+          ]
+        },
+        {
+          "id": "hf:2612.37326",
+          "headline": "Shared Activation Readers Detect Latent Knowledge Denial",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Hongjian Zhou, Sean Wu, Jinge Wu",
+          "url": "https://arxiv.org/abs/2612.37326",
+          "motif": "copperplate anatomical study",
+          "brief": [
+            "SafeJev-9B monitors frozen language model internals by compressing hidden activations into unified vectors and scoring multiple safety questions simultaneously, bypassing token-level reply inspections to expose internal cognitive states like latent knowledge denial.",
+            "By batching question evaluation over a single activation extraction pass, the monitor adds only 1.2 ms of overhead to Llama-3.3-70B forward passes while evaluating five safety queries in 69.7 ms, outperforming linear probes on deceptive omissions without requiring per-task head proliferation."
+          ],
+          "expanded": [
+            "External token evaluation fails to detect deceptive omission and sycophancy when language models deliberately conceal known facts. SafeJev-9B introduces question-conditioned activation monitoring, compressing a frozen target model's internal representations once and evaluating multiple parallel binary queries over the pooled state to detect latent behaviors inaccessible from output text alone.",
+            "Evaluated against Llama-3.3-70B across six behavioral detection benchmarks, SafeJev-9B extracts and transfers residual stream representations, adding a 1.2 ms latency penalty to the target's 59.5 ms forward pass. The 9-billion parameter reader model ingests the compressed activation vectors alongside parameterized binary question templates, executing multi-query safety checks in a single inference pass rather than executing isolated, decoupled probes.",
+            "SafeJev-9B achieved a mean AUROC of 0.768 across six tasks on Llama-3.3-70B, compared to 0.692 for standard prompted probing. The performance delta stems entirely from detecting knowledge denial, where SafeJev recorded an AUROC of 0.873 against 0.378 for the prompted baseline; excluding that task, baseline and reader means equalized at 0.755 and 0.748 respectively. Multilayer perceptron probes averaged 0.764 AUROC overall, but none of twelve trained linear or neural checkpoints exceeded 0.75 on knowledge denial, while SafeJev degraded to chance (0.541 AUROC) on equivalent forced-choice tasks.",
+            "Multi-query activation batching alters the computational economics of continuous inference auditing. Evaluating five distinct safety criteria concurrently required 69.7 ms compared to 320.9 ms for sequential evaluation passes. Across three smaller target models calibrated to 90% test recall, the question-conditioned reader yielded substantially lower false positive rates than label-matched linear probes, confirming superior feature disentanglement under strict recall constraints.",
+            "The architecture eliminates the operational overhead of deploying disparate probe ensembles, providing a scalable interrogation interface that audits internal representations without retraining bespoke classifiers for every new risk category. However, the system's selective failure on forced-choice configurations demonstrates that activation readers remain susceptible to task-framing artifacts, limiting deployment viability until semantic generalization across query formats is stabilized."
+          ]
+        },
+        {
+          "id": "arxiv:2612.40219v1",
+          "headline": "Cross Sectional Market Prices Yield Currency Independent Value",
+          "domain": "Finance",
+          "source": "arXiv q-fin.ST",
+          "authors": "Tomonori Kanno",
+          "url": "https://arxiv.org/abs/2612.40219v1",
+          "motif": "brass balance scale",
+          "brief": [
+            "Intertemporal financial accounting relies on arbitrary numeraire selection, embedding sovereign monetary distortions and bilateral base-currency noise into multi-period return series. Maximum-Likelihood Value (MLV) resolves this dependency by deriving an endogenous, invariant standard of absolute purchasing value directly from observed cross-sectional exchange matrices, removing the requirement for an external fiat baseline or static basket weights.",
+            "The model formalizes relative price ratios as incomplete intertemporal observations, optimizing unobserved value trajectories through maximum likelihood estimation across asset networks. By systematically incorporating scale heteroskedasticity and asset covariance structures, MLV produces valuation updates that remain mathematically invariant to whichever quotation currency is initially selected, isolating structural purchasing power from numeraire debasement."
+          ],
+          "expanded": [
+            "Cross-border asset pricing lacks an objective measurement baseline. Current financial econometric conventions anchor intertemporal calculations to sovereign reserve currencies or arbitrarily weighted aggregates like Special Drawing Rights, implicitly conflating the underlying performance of an asset with the domestic monetary policy of the quoting jurisdiction. Maximum-Likelihood Value (MLV) formalizes a numeraire-free alternative, extracting absolute intertemporal price vectors purely from the internal consistency of observable cross-sectional exchange ratios.",
+            "The estimator models log-scale exchange rates as pairwise projections of a latent absolute value vector. Beginning with uniform geometric normalization, the formulation expands to maximize the joint likelihood of observed return differentials by parameterizing asset-specific volatility scales and empirical cross-sectional correlation structures. The mathematical architecture was tested across multi-currency foreign exchange pairs and international equity universes, enforcing strict cross-currency transitivity across all observation intervals.",
+            "The derivation guarantees mathematical invariance: provided the asset universe and variance-covariance estimation rules remain static, selecting any constituent asset as the quotation currency yields identical final MLV adjustments. The empirical application indicates that conventional geometric normalization fails under cross-sectional dependence, whereas maximum likelihood weighting penalizes idiosyncratic currency shocks, preventing localized fiat depreciations from distorting the aggregate baseline.",
+            "Decoupling value calculations from single-currency anchors exposes the extent to which reported international equity volatility is an artifact of numeraire movements. Incorporating MLV into global portfolio construction eliminates pseudo-diversification effects caused by common quote currencies, enabling asset managers to track systemic cross-border capital reallocation without interference from the domestic policy cycles of major central banks.",
+            "The architecture breaks traditional purchasing power parity metrics that depend on fixed-weight commodity or trade baskets. In their place, MLV enables dynamically recomputed financial contracts, objective multi-jurisdictional clearing, and endogenous settlement units for decentralized networks, establishing an inflation-agnostic denominator immune to sovereign monetary intervention."
+          ]
+        },
+        {
+          "id": "arxiv:2612.40368v1",
+          "headline": "Yield Curve Reconstruction Fails to Optimize Bond Hedging",
+          "domain": "Finance",
+          "source": "arXiv q-fin.RM",
+          "authors": "Yifan He, Svetlozar T. Rachev",
+          "url": "https://arxiv.org/abs/2612.40368v1",
+          "motif": "lead balance scale",
+          "brief": [
+            "Yield curve reconstruction accuracy fails to predict hedging efficacy for constrained fixed-income portfolios. Factor models that minimize curve fitting errors introduce orthogonal residual risk, which distorts instrument covariance with residual liabilities and invalidates standard hedge optimization metrics.",
+            "Testing monthly bond hedges across the United States, Germany, and Japan from 1994 to 2023 shows that loss-based model selection outperforms curve-fitting metrics in reducing realized volatility across seven of nine portfolios, though none survive multiplicity corrections. Directly employing uncompressed sample covariances beats loss-selected factor compression in six of nine settings while avoiding severe turnover penalties."
+          ],
+          "expanded": [
+            "Hedging a constrained bond portfolio depends strictly on instrument covariances with the unhedged residual liability rather than global yield curve precision. When fixed-income factor models enforce training orthogonality, hedge sensitivity shifts entirely onto reconstruction residuals. Curve-fitting algorithms that maximize explained yield variance cannot diminish projected training residual risk relative to a baseline reference hedge, fundamentally separating factor model fidelity from empirical hedging performance.",
+            "The empirical analysis evaluates monthly hedging models applied to three bond portfolio profiles across the United States, Germany, and Japan between 1994 and 2023. The framework derives analytical bounds for position responses under convex allocation constraints and formulates a candidate-side regret certificate with exact slack. Hedging allocations derived from direct sample covariance matrices are compared against dimensionally compressed factor reconstructions, evaluating both curve-reconstruction metrics and constrained historical loss functions.",
+            "Across all nine regional portfolio configurations, exposure weighting enhanced yield curve reconstruction for unhedged portfolios, but this advantage survived output refitting in only one portfolio. Selecting models based on past constrained hedging loss rather than yield reconstruction reduced realized portfolio volatility in seven of nine cells, yet none survived multiple testing adjustments. When evaluated against uncompressed sample covariance matrices, loss-based model selection achieved superior variance reduction in only three of nine portfolios while substantially inflating transaction turnover.",
+            "The results establish that dimensionality reduction via term-structure factor modeling offers negative economic utility unless the instrument count is exceptionally high relative to estimation history. Yield curve compression acts as an uncontrolled regularizer: while it eliminates idiosyncratic cross-sectional noise, it injects structured residual errors that systematically correlate with portfolio cash flows, causing constrained quadratic optimizers to take unintended, highly levered counterbalancing positions.",
+            "The paper breaks the standard assumption that lower root-mean-square errors in sovereign yield curve reconstruction translate to superior asset-liability risk management. It establishes analytical conditions under which factor model compression becomes mathematically redundant relative to standard shrinkage or uncompressed sample covariances, providing risk managers with explicit bounds to reject low-dimension term-structure models in favor of direct constrained optimization."
+          ]
+        },
+        {
+          "id": "hf:2612.41332",
+          "headline": "Frontier multimodal agents fail professional CAD workflows",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang",
+          "url": "https://arxiv.org/abs/2612.41332",
+          "motif": "architectural blueprint etching",
+          "brief": [
+            "Frontier multimodal large language models fail to execute professional computer-aided design workflows, with top-performing systems achieving an aggregate score of 71.93 out of 100 on realistic engineering tasks and the majority scoring below 50. The newly introduced CADFlow benchmark tests 12 leading multimodal architectures across 130 full-scale assignments spanning mechanical, architectural, and circuit engineering, exposing systemic failure modes in long-horizon spatial reasoning and specification adherence.",
+            "While models reliably generate isolated geometric primitives and follow basic spatial prompts, performance degrades as operations compound across multi-file project environments. Breakdowns concentrate in tolerance enforcement, assembly alignment, and strict manufacturing constraints, demonstrating that programmatic tool execution without continuous geometric state verification remains insufficient for autonomous engineering automation."
+          ],
+          "expanded": [
+            "Autonomous agent evaluation has shifted from synthetic single-turn tasks to complex, long-horizon productivity workflows where spatial and functional constraints are strictly defined. The CADFlow benchmark establishes that state-of-the-art multimodal foundation models cannot reliably replace human design engineers, scoring a maximum of 71.93 out of 100 across 130 multi-domain engineering tasks. Current agent architectures consistently degrade when required to bridge visual documentation, heterogeneous specifications, and multi-step native CAD operations.",
+            "CADFlow assesses twelve frontier multimodal models across five distinct engineering domains, including mechanical design, architecture, circuit design, and PCB layout. The benchmark supplies agents with full engineering briefs, raw technical drawings, parametric constraints, and legacy native CAD project files rather than isolated geometry prompts. Evaluation couples deterministic programmatic checks against physical design rules with independent verification agents measuring functional viability, engineering precision, and visual standards.",
+            "Across the twelve tested models, the median score remained below 50 out of 100, with the frontier baseline topping out at 71.93. Models successfully parsed text specifications and generated basic two- and three-dimensional shapes but exhibited steep attrition rates as task depth increased. In mechanical and PCB domains requiring tight tolerances and multi-component assemblies, cumulative spatial errors caused catastrophic assembly failure in over half of evaluated multi-step sequences.",
+            "The results isolate a fundamental limitation in current vision-language agent architectures: unchecked error propagation in open-loop tool use. Because native CAD environments require exact mathematical representations rather than statistical approximations, minor hallucinations in early parametric sketches invalidate downstream extrusions, mates, and toolpaths. Scaling inference compute without dedicated geometric solvers and rigorous internal state representations yields diminishing returns on physical productivity tasks.",
+            "CADFlow invalidates industry projections claiming multimodal large language models are ready for autonomous industrial engineering, architectural drafting, or hardware schematic production without continuous human verification. Conversely, it provides an objective operational rubric for developers to build hybrid agent systems that marry probabilistic foundation models with deterministic CAD kernels, constraint solvers, and automated geometric checking pipelines."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
