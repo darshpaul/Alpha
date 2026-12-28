@@ -5424,6 +5424,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 28 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.34357",
+          "headline": "Angle Scheduled Muon Fixes Implicit Parameter Step Decay",
+          "domain": "AI",
+          "source": "arXiv / HF (50\u2191)",
+          "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai",
+          "url": "https://arxiv.org/abs/2612.34357",
+          "motif": "geometric pendulum drawing",
+          "brief": [
+            "Standard Muon optimizers fix matrix update norms via orthogonalized momentum, but monotonic growth in weight norms suppresses relative rotational updates over training. This unmanaged drift produces an uncontrolled implicit step decay where layers with rapid norm inflation experience premature angular stagnation relative to the nominal learning-rate schedule.",
+            "Angle-Scheduled Muon resolves this distortion by scaling orthogonalized update vectors directly against instantaneous layer weight norms. The modification requires only tensor norm evaluations rather than additional orthogonalization passes, enforcing uniform angular trajectories across all parameter matrices and outperforming baseline Muon across vision and language benchmarks."
+          ],
+          "expanded": [
+            "Standard matrix-oriented optimizers like Muon constrain update magnitudes via momentum orthogonalization, establishing fixed step sizes dictated solely by learning rate and tensor dimensions. Because Frobenius weight norms expand continuously across optimization trajectories, the effective angular step, defined as update norm divided by weight norm, decays non-linearly and unevenly across model layers. Angle-Scheduled Muon isolates and corrects this implicit decay by explicitly linking update magnitude to parameter magnitude.",
+            "Rather than leaving rotational velocities to the idiosyncrasies of weight growth curves, the algorithm computes the Frobenius norm of each target weight matrix prior to update application and scales the orthogonalized momentum vector to a prescribed fraction of that norm. The implementation introduces negligible computational overhead, avoiding secondary Newton-Schulz iterations, singular value decompositions, or additional backward passes. Validation spans autoregressive language modeling tasks and vision classification benchmarks against vanilla Muon and contemporary momentum variants.",
+            "Experimental evaluation confirms that baseline Muon exhibits divergent angular velocity profiles across distinct projection matrices, with certain layers experiencing rapid relative freezing while others remain pliable. Angle-Scheduled Muon regularizes these profiles into identical decay trajectories across the network, yielding strictly lower validation loss on language modeling benchmarks and higher top-one accuracy in image classification under identical step budgets.",
+            "The findings demonstrate that the empirical advantages of matrix-orthogonalizing optimizers often stem from accidental step decay dynamics rather than pure directional superiority. By decoupling the directional properties of orthogonalized momentum from parameter inflation artifacts, practitioners can tune global learning rate schedules without compensating for layer-wise weight drift.",
+            "The method breaks standard assumptions that matrix normalization suffices for learning rate invariance across network depth. It enables deterministic control over layer-wise rotational dynamics in foundation model pre-training, preventing late-stage representational collapse caused by unmonitored parameter inflation."
+          ]
+        },
+        {
+          "id": "hf:2612.27098",
+          "headline": "Latent Bridging Enables Drift Free Full Duplex Speech",
+          "domain": "AI",
+          "source": "arXiv / HF (11\u2191)",
+          "authors": "Qize Yu, Ziteng Cui, Yue Chen",
+          "url": "https://arxiv.org/abs/2612.27098",
+          "motif": "anatomical copperplate engraving",
+          "brief": [
+            "Monolithic multimodal foundation models typically ingest continuous audio tokens directly, degrading text-based reasoning and inducing representation drift. Chaining frozen models via discrete text harnesses preserves baseline weights but strips acoustic paralinguistics and introduces high turn-by-turn latency. Skydive Duo resolves this tradeoff through differentiable latent bridging, inserting layer-wise low-rank additive projections between frozen language models and lightweight speech modules.",
+            "The architecture operates four state-isolated lockstep streams over a single frozen language backbone and shared speech tower, trained on two-track dialogue using non-destructive silence gating. Updating less than 1% of parameters on 27B and 313B backbones yields 4.30x real-time throughput and a 160-millisecond response latency with zero degradation of core text capabilities."
+          ],
+          "expanded": [
+            "Native multimodal training induces catastrophic forgetting and representation drift across language foundations, whereas discrete text transduction bottlenecks latency and discards paralinguistic acoustic state. Skydive Duo bypasses monolithic token absorption by using frozen layer-wise low-rank additive projections, transforming frozen foundation backbones into modular hubs for continuous audio streams.",
+            "The framework reuses a single frozen language model (evaluated across 27B dense and 313B Mixture-of-Experts architectures) and a shared speech tower across four state-isolated, lockstep causal streams. Natural two-track dialogue datasets supervise the bridge using non-destructive silence gating, which allows continuous listening and generation without token-level pipeline stalls or severed gradient flows.",
+            "Updating under 1% of total parameters produced zero measured drift on baseline text evaluations while achieving 4.30x real-time unified comprehension and synthesis. Structural weight symmetry between synthesis and recognition pathways reduced trainable parameters by 44.7%, delivering a 160 ms time-to-first-audible-token and outperforming monolithic 130B models like Chimera-130B on spoken question answering without relying on text transcripts.",
+            "The architecture invalidates the premise that frontier foundation models must be retrained end-to-end to acquire native audio capability. Freezing core representations preserves expensive post-training alignment and symbolic reasoning intact, shifting engineering capital from multi-million-dollar multi-token pretraining runs toward lightweight, modular adapter calibration.",
+            "The mechanism extends beyond speech into physical intelligence, demonstrated by coupling frozen Wan2.1 video diffusion with a 100% frozen pi0.5 robotic manipulation policy to reduce LIBERO benchmark error by 15.0%. This decouples sensorimotor specialization from foundation base models, enabling plug-and-play multimodal deployment across latency-critical edge systems without altering pre-existing foundation checkpoints."
+          ]
+        },
+        {
+          "id": "hf:2612.41456",
+          "headline": "Single Multimodal Model Unifies Streaming Geometry and Spatial Reasoning",
+          "domain": "AI",
+          "source": "arXiv / HF (73\u2191)",
+          "authors": "Yiran Guan, Cheng Wang, Yuhan Liu",
+          "url": "https://arxiv.org/abs/2612.41456",
+          "motif": "monochrome surveyor engraving",
+          "brief": [
+            "Researchers have introduced Uspace, a 4B-parameter native multimodal large language model that executes real-time streaming 3D reconstruction and spatial reasoning within a single causal pass. Rather than routing video frames to external depth or SLAM modules, the architecture decodes metric per-frame depth maps and camera poses directly from its language hidden states while concurrently generating text and deciding response timing over live visual feeds.",
+            "The system addresses the spatial blindness of standard vision transformers through StreamLink, a module that adds inter-frame temporal correspondence inside the visual encoder prior to LLM ingestion. Running at 33 milliseconds per frame on a single GPU, Uspace matches dedicated geometry baselines on Co3Dv2 camera pose, exceeds them on KITTI video depth, and sets a new state of the art with a score of 74.2 on VSI-Bench."
+          ],
+          "expanded": [
+            "Multimodal large language models traditionally decouple semantic language reasoning from explicit 3D geometry, relying on external vision-only reconstruction engines or sacrificing physical coordinate awareness altogether. Uspace unifies streaming 3D reconstruction and causal spatial reasoning within a single 4B-parameter model. Operating sequentially across real-time video inputs, the model uses its autoregressive hidden representations to simultaneously predict dense depth, track camera trajectories, answer open-ended spatial questions, and determine the exact frame at which sufficient visual context exists to emit a response.",
+            "Standard vision transformers process video frames as isolated tokens, failing to capture visual correspondences across viewpoints necessary for online geometry estimation. Uspace resolves this via StreamLink, an early temporal modeling layer embedded in the vision encoder that conditions incoming visual tokens on historical frame representations before passing them to the language model. Specialized linear heads decode continuous depth and 6-DoF camera poses directly from the LLM hidden layer outputs. Training occurs on a joint distribution of geometric reconstruction datasets and spatial instruction corpora, enforcing shared representation between metric space and linguistic reasoning.",
+            "Uspace-4B matches the dedicated streaming reconstruction model CUT3R in camera pose recovery on the Co3Dv2 benchmark and outperforms it on the KITTI video depth benchmark. On VSI-Bench, the architecture achieves a score of 74.2, leading all evaluated spatial MLLM competitors. On Stream3D-Bench, which tests dynamic decision-making on incoming video streams, the model achieves a 96.1% answer-timing accuracy. The system requires approximately 33 milliseconds of compute per frame on a single consumer GPU, maintaining a constant 30-frame-per-second streaming throughput.",
+            "The architecture demonstrates that dense geometric supervision directly improves high-level spatial reasoning capabilities rather than cannibalizing parameter capacity. Forcing LLM hidden states to preserve coordinate-level transformations across frames resolves geometric hallucinations common in static multimodal agents. Furthermore, extracting dense metric reconstruction directly from autoregressive activations indicates that spatial perception does not require specialized non-causal neural networks, demonstrating that unified transformers can naturally ground continuous 3D environments.",
+            "Uspace renders multi-stage robotic perception stacks\u2014which historically cascade separate visual odometry engines, neural depth estimators, and downstream language models\u2014largely redundant. By consolidating geometry, mapping, and high-level reasoning into an online feed-forward model operating under a 33-millisecond latency profile, the approach provides a viable single-chip compute architecture for autonomous drones, embodied mobile manipulators, and spatial computing headsets."
+          ]
+        },
+        {
+          "id": "hf:2612.40074",
+          "headline": "Language Models Leak Physical Scale Into Numerical Outputs",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Keuntae Kim, Beomseok Lee, Yong Suk Choi",
+          "url": "https://arxiv.org/abs/2612.40074",
+          "motif": "brass scale engraving",
+          "brief": [
+            "Language models conditioned on latent traits systematically project semantic magnitudes into supposedly unrelated numeric sequences. Empirical evaluation on Qwen-3-4B and Llama-3.2-3B demonstrates that instructing an agent to favor a specific animal causes downstream three-digit number generations to scale directly with the animal's physical mass, confirming that prompt residue preserves functional meaning rather than arbitrary statistical noise.",
+            "The bias operates along pre-trained embedding vectors that map semantic scale to token representations. Animal priming shifts internal activations along a small-to-large latent dimension, which Qwen routes through late attention heads and Llama projects via terminal multilayer perceptrons. This phenomenon establishes that seemingly benign, non-semantic token exhaust can be forensically audited to reconstruct hidden system prompts and unaligned steering vectors."
+          ],
+          "expanded": [
+            "Internal transformer representations project continuous semantic attributes into orthogonal generation tasks without explicit prompting or shared vocabulary. When conditioned to adopt affinity for a given entity, open-weight models modulate numeric continuations to mirror the physical scale of that entity. This dynamic confirms that latent behavioral traits do not remain isolated within context buffers; they systematically skew the downstream probability distributions of neutral tokens along core physical and conceptual axes.",
+            "Researchers evaluated Qwen-3-4B and Llama-3.2-3B across twenty-eight animal categories, constraining output generation exclusively to three-digit numeric continuations. The experimental pipeline tested both in-context prompt conditioning and parameter-level weight adaptation against control tasks, including standard clothing sizes and synthetic nucleotide strings. Residual activations were mapped across attention heads and multilayer perceptron layers to trace how high-level entity semantics transform into low-level token biases.",
+            "Numeric outputs correlated strongly with the logarithm of animal body weight, registering Pearson correlation coefficients of r = 0.69 in Qwen-3-4B and r = 0.63 in Llama-3.2-3B. Non-biological concepts exhibited parallel scalar shifts: high-arousal emotions, warm color spectra, and severe weather states generated systematically larger numbers than subdued, cool, or mild counterparts. Weight-baked preferences generated unique statistical signatures per animal but lacked the proportional ordering observed in prompting, demonstrating that mass-correlated scalar output relies on base model vocabulary geometries.",
+            "Mechanistic analysis reveals distinct internal routing across architectures. The conditioning statement shifts the internal state along a baseline scale axis bounded by polar lexical markers. In Qwen-3-4B, this vector reaches numeric output tokens primarily through a concentrated subset of late-stage attention heads. In Llama-3.2-3B, the signal reaches terminal strength by the middle layers and is written into token logits by the final feedforward layer. Alternative symbolic alphabets preserved homologous dimensions, projecting magnitude onto garment labels and entity spelling onto raw DNA characters.",
+            "This mechanism invalidates the assumption that numeric or structured token streams are semantically sterile. Latent model states invariably bleed into synthetic outputs, creating side-channels that expose proprietary system instructions, user personas, or target weights from nominally random data. This enables the passive extraction of upstream prompts from behavioral exhaust while providing a mathematical framework to audit hidden model alignment without interrogating models directly."
+          ]
+        },
+        {
+          "id": "hf:2612.41334",
+          "headline": "Autonomous Framework Reconciles GPU And NPU Divergence",
+          "domain": "AI",
+          "source": "arXiv / HF (13\u2191)",
+          "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang",
+          "url": "https://arxiv.org/abs/2612.41334",
+          "motif": "surveyor caliper engraving",
+          "brief": [
+            "Porting large language models between GPU and NPU architectures introduces subtle numerical drift that corrupts training convergence and alters inference outputs. NumericBridge automates the isolation, root-cause diagnosis, and patching of these computational discrepancies across heterogeneous accelerator stacks using agentic debugging loops.",
+            "Driven by natural language requests, the framework deploys autonomous agents that mirror runtime environments, pinpoint divergent mathematical operations, and synthesize verified code repairs. A centralized case telemetry repository compounds these operational fixes, systematically reducing the technical barrier to adopting non-CUDA silicon."
+          ],
+          "expanded": [
+            "Hardware heterogeneity across modern artificial intelligence infrastructure creates non-deterministic numerical divergence between GPU and NPU execution environments. Transferring large model weights and computational graphs across distinct accelerator runtimes alters floating-point reduction orders, precision casting, and accumulator behaviors. These micro-level variations accumulate into degraded reinforcement learning trajectories, mismatched downstream inference outputs, and divergent supervised fine-tuning loss curves, creating severe cross-stack migration frictions.",
+            "NumericBridge resolves these cross-platform inconsistencies through an agentic diagnostic architecture. Given an initial problem description, the system automatically instantiates parallel environments on both reference GPUs and target NPUs, runs differential unit tests, and traces divergence down to specific operator kernels. The agent isolates whether discrepancies stem from hardware-level instruction sets, compiler optimizations, or framework-level implementations, subsequently authoring and validating code-level mitigations before packaging fixes for upstream distribution.",
+            "Empirical deployment data indicates substantial remediation throughput across production workloads. The framework cataloged 1,109 unique operational discrepancy cases, diagnosed 677 structural issues, and synthesized 279 validated software repairs across inference, fine-tuning, and reinforcement learning pipelines. The system has submitted 45 automated pull and merge requests across 21 upstream AI software projects, successfully merging code into primary production codebases.",
+            "The primary bottleneck in enterprise hardware diversification has shifted from raw compute availability to software-stack parity and silent precision drift. By standardizing discrepancy triage into machine-executable recipes, this framework reduces the engineering expenditure typically required to maintain parity across alternative silicon vendors. This directly lowers structural switching costs, enabling organizations to deploy multi-vendor compute clusters without sustaining dual codebase maintenance overheads.",
+            "The platform replaces weeks of heuristic kernel profiling and manual floating-point debugging with automated verification pipelines. This capability establishes continuous integration benchmarks that enforce cross-silicon consistency, breaking vendor lock-in by allowing mixed-hardware data centers to run identical training and inference tasks with provably equivalent numeric outputs."
+          ]
+        },
+        {
+          "id": "hf:2612.39241",
+          "headline": "Formal Temporal Verification Steers Autonomous Language Agents",
+          "domain": "AI",
+          "source": "arXiv / HF (13\u2191)",
+          "authors": "Debangshu Banerjee, Hrishi Sunder, Changming Xu",
+          "url": "https://arxiv.org/abs/2612.39241",
+          "motif": "clockwork escapement engraving",
+          "brief": [
+            "Autonomous LLM agents routinely fail multi-step transactional workflows due to guardrails that reject non-compliant tool calls without providing valid recovery paths. Standard reactive filtering creates blind execution loops where agents repeatedly violate domain constraints, hallucinate arguments, or abandon execution when an illegal state is triggered.",
+            "SteerGen formalizes transactional execution boundaries using Write-Once Temporal Data Logic (WO-TDL), a declarative framework exploiting the static nature of core transaction variables like identities and prices. By precomputing state automata offline, SteerGen evaluates whether an action preserves reachability to a compliant end-state, substituting naive rejections with actionable prerequisite sequences, valid alternative arguments, or explicit termination alerts."
+          ],
+          "expanded": [
+            "Multi-turn LLM agents executing real-world tool calls fail disproportionately at temporal boundary conditions where action orderings and variable bindings conflict with institutional business logic. Standard safety guardrails act as passive, memoryless verifiers: they reject invalid API calls downstream without assessing whether a compliant path remains viable, triggering dead-end hallucination loops or abrupt transaction abandonment.",
+            "Banerjee et al. introduce SteerGen, underpinned by Write-Once Temporal Data Logic (WO-TDL). WO-TDL models workflows where invariant transaction tokens, such as authenticated user IDs or item prices, bind once and persist throughout the trace. The framework converts temporal and data-value policies into deterministic reachability checks, precomputed offline to ensure near-zero runtime latency. When an agent proposes an invalid tool call, the monitor calculates whether a compliant completion exists, synthesizing the exact prerequisite actions or argument corrections required to restore the path, even across adversarial environment responses.",
+            "Evaluated across the benchmark suites tau-bench and MANTRA using frontier closed-source models and open-weight architectures, SteerGen demonstrates consistent structural gains over existing guardrail baselines. The system delivers an absolute task-completion improvement of up to 18.4 percentage points over the strongest competing run-time intervention. Crucially, the accuracy delta widens in deep-depth agent trajectories where combinatorial state spaces reliably induce unguided baseline models to fail.",
+            "Precomputed formal verification shifts the locus of agent reliability from probabilistic prompt engineering to deterministic control theory. Because the compiler mathematically checks future-state reachability across branching tool responses, system architects can decouple domain safety rules from model weights. This guarantees regulatory and operational compliance without incurring the latency, cost, and unpredictability of continuous LLM-as-a-judge monitoring or multi-agent critique pipelines.",
+            "The architecture renders ad-hoc runtime prompt corrections and post-hoc error wrappers obsolete for transactional APIs. It enables the deployment of smaller, lower-parameter open-source models into mission-critical financial, enterprise support, and booking environments, as the formal steering layer mechanically eliminates deadlocks and sequence hallucinations that previously required frontier model reasoning budgets to mitigate."
+          ]
+        },
+        {
+          "id": "bis:36b3851b83",
+          "headline": "Household inflation expectations diverge systematically across global demographics",
+          "domain": "Econ",
+          "source": "BIS",
+          "authors": "Michael Weber",
+          "url": "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
+          "motif": "counting house etching",
+          "brief": [
+            "Household inflation expectations lack uniform anchoring across the globe, driven fundamentally by individual demographic and cognitive profiles rather than sovereign monetary targets. Survey data across 32 countries demonstrate that consumer perceptions deviate systematically from official consumer price indices, governed by baseline financial literacy, employment status, and personal discount rates.",
+            "This dispersion causes structural friction in monetary policy transmission. Financially illiterate, unemployed, and impatient economic agents consistently report elevated inflation projections, triggering sub-optimal consumption timing and balance-sheet distortions. Central banks miscalculate aggregate transmission velocity when assuming rational, homogeneous expectation formation across diverse public cohorts."
+          ],
+          "expanded": [
+            "Central bank inflation targeting relies on the inaccurate theoretical assumption of uniform expectation formation among private economic actors. Empirical evaluation demonstrates that household inflation perceptions and forward forecasts do not track official target rates or macro releases. Instead, expectations are stratified along demographic attributes, subjective time preferences, and baseline financial comprehension across both advanced and developing economies.",
+            "The analysis synthesizes standardized survey data from 32,000 respondents across 32 countries, utilizing a homogeneous testing architecture to isolate behavioral drivers from local institutional quirks. The survey records quantitative expectations and historical perceptions alongside demographic variables including age, gender, employment status, experimentally verified time discounting, and objective tests of financial and economic literacy.",
+            "The quantitative results reveal universal demographic cleavages independent of national borders. Across all 32 jurisdictions, older, male, and economically literate individuals consistently report lower inflation perceptions and future expectations, aligning closer to actual CPI prints. Conversely, female, younger, unemployed, and highly impatient respondents systematically overestimate price growth by substantial margins, sustaining an upward bias regardless of the underlying inflation regime.",
+            "These demographic divisions generate disparate microeconomic outcomes and welfare drag. Households projecting elevated inflation often make miscalculated financial decisions, such as liquidating liquid reserves into depreciating consumer durables or accepting punitive credit terms to front-run anticipated price spikes. Furthermore, wage-bargaining dynamics fragment as vulnerable labor cohorts negotiate against personalized, highly elevated inflation baselines rather than published headline metrics.",
+            "The persistence of these gaps invalidates standard representative-agent New Keynesian models that treat inflation expectations as an aggregate, policy-responsive variable. Monolithic forward guidance fails to reach populations where subjective inflation models dominate. Central banks cannot re-anchor aggregate expectations through interest rate adjustments alone without deploying disaggregated, demographically segmented communication frameworks."
+          ]
+        },
+        {
+          "id": "hf:2612.37610",
+          "headline": "Modular memory harness enables mid task robotic switching",
+          "domain": "AI",
+          "source": "arXiv / HF (29\u2191)",
+          "authors": "Geyi Fan, Yuji Wang, Yi Su",
+          "url": "https://arxiv.org/abs/2612.37610",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Vision-language-action (VLA) models fail when mid-execution verbal instructions redirect tasks without resetting physical states. The Talk2Switch benchmark and the SHINE (Scene-memory Harness for Interaction and Non-reset Execution) architecture isolate and resolve this failure mode across real-time physical manipulation and spoken dialogue.",
+            "SHINE decouples continuous task revision from motor execution using specialized planning, verification, wording, and recovery agents operating over a time-indexed scene memory. Paired with a recursive self-improvement pipeline that synthesizes data from intermediate execution failures, the framework allows fine-tuned VLA executors like \u03c00.5 to alter policies dynamically without trajectory resets."
+          ],
+          "expanded": [
+            "Physical manipulation models universally assume static trajectories initialized prior to actuation, causing complete task failure when human operators verbally alter goals mid-execution. Deploying robotics in shared human environments requires real-time task switching directly from arbitrary, non-zero intermediate physical states, a capability unmeasured by standard robotics benchmarks that rely on static episode resets.",
+            "To formalize this setting, the authors introduce the Talk2Switch benchmark, bifurcated into LIBERO-Goal-Switch for non-reset physical execution and Audio-Switch for spoken dialogue under physical constraints. Two core metrics govern evaluation: Instruction Success Rate (Instr. SR), measuring whether the revised physical goal is fulfilled under intermediate constraints, and Interaction Success Rate (Inter. SR), evaluating correct verbal task-management actions. The accompanying SHINE framework orchestrates wording, planning, verification, and recovery agents over a shared, time-indexed scene memory, using an autonomous recursive self-improvement (RSI) loop to mine failure trajectories for downstream fine-tuning.",
+            "When deployed with an open-weights \u03c00.5 executor, the SHINE architecture records an absolute improvement of 63.83% in Instruction Success Rate over the un-augmented \u03c00.5 baseline on LIBERO-Goal-Switch. On Audio-Switch, SHINE secures an absolute gain of 41.19% in Interaction Success Rate over conventional sequential ASR-plus-agent pipelines, demonstrating reliable trajectory re-planning in the presence of speech ambiguity and temporal latency.",
+            "Decoupling interaction history from physical actuation circumvents the catastrophic forgetting and context-window degradation typical of monolithic end-to-end VLAs. By offloading temporal tracking, constraint verification, and recovery sub-routines to lightweight specialized modules accessing a shared spatial record, the high-parameter motor backbone remains computationally lean and invariant to dialogue complexity.",
+            "The architecture invalidates open-loop trajectory generation for collaborative and service robotics. By replacing brittle abort-and-reset safety subroutines with continuous-state policy switching, systems can treat human speech interruptions as dynamic runtime state perturbations rather than catastrophic execution faults."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
