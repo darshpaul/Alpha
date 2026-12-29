@@ -5588,7 +5588,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "nber:b52d2dd602",
+          "headline": "Strategic Import Vulnerability Rationalizes Asymmetric Trade Tariffs",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36182#fromrss",
+          "motif": "walled port engraving",
+          "brief": [
+            "Private firm sourcing decisions fail to internalize geopolitical weaponization risk, generating an aggregate strategic-dependence externality where concentrated sourcing induces foreign adversaries to execute coercive export bans. Standard optimal trade policy based solely on terms-of-trade considerations cannot account for observed sectoral tariff dispersions, whereas a strategic-risk framework formalizes protective tariffs as Pigouvian taxes designed to cap foreign leverage.",
+            "Optimal de-risking tariffs decompose mathematically into a uniform terms-of-trade baseline plus a non-uniform strategic-risk markup indexed to sector-level vulnerability and foreign export elasticity. Calibrating this against United States and European Union trade structures demonstrates that the selective 2018 Section 301 tariffs on Chinese imports align directly with strategic-vulnerability deterrence rather than neoclassical terms-of-trade manipulation."
+          ],
+          "expanded": [
+            "Private trade sourcing creates unhedged systemic exposure by treating geopolitical disruption risk as an exogenous shock rather than an endogenous response to aggregate concentration. An adversarial trading partner enforces critical export embargoes or price spikes precisely when aggregate dependence is sufficiently acute to inflict maximal downstream economic paralysis relative to foreign revenue loss. Individual importing firms cannot internalize this dynamic, chronically underpricing concentrated foreign supply chains and necessitating targeted state interventions to correct the strategic-dependence externality.",
+            "The authors formulate a multi-sector trade model where foreign export policies endogenously respond to the importing nation's aggregate vulnerability, evaluated through a Stackelberg game structure. The model is calibrated to international trade and input-output accounts for the United States, the European Union, and China, tracking cross-border industry linkages, production displacement costs, and elasticity of substitution parameters to mathematically separate terms-of-trade exploitation from geopolitical risk mitigation.",
+            "The resulting optimal tariff decomposes into two distinct mechanisms: a uniform terms-of-trade baseline across all product classes and a highly heterogeneous strategic-risk component targeting sectors characterized by high aggregate import concentration and foreign monopoly power. While traditional terms-of-trade modeling predicts largely flat cross-industry import taxes, the calibrated strategic-risk component generates severe sectoral variation that matches the actual structure and product-level targeting observed in the 2018 U.S. tariffs levied on Chinese intermediates.",
+            "Imposing strategic risk markups systematically forces domestic manufacturers to diversify into allied or domestic sourcing channels well before an explicit geopolitical shock materializes. This shifts the industrial baseline away from just-in-time cost minimization toward costlier redundant supply architectures, establishing an intentional deadweight efficiency loss in peacetime to suppress the probability and impact of catastrophic coercion during interstate conflict.",
+            "The framework breaks the long-standing neoclassical premise that granular, sector-specific trade barriers represent sub-optimal domestic rent-seeking or uncoordinated protectionism. By providing a rigorous mathematical rationale for tariffs as macroprudential buffers analogous to bank capital requirements, the model equips policymakers to structure de-risking trade agendas around quantifiable vulnerability metrics rather than discretionary industrial subsidies."
+          ]
+        },
+        {
+          "id": "nber:23d1d37cc0",
+          "headline": "Algorithmic traders underperform naive humans without private signals",
+          "domain": "Finance",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36170#fromrss",
+          "motif": "engraved balance scale",
+          "brief": [
+            "Algorithmic trading systems trained via reinforcement learning converge to rational expectations demand schedules through collective herding, yet consistently generate lower net returns than boundedly rational human counterparties when operating without private signals.",
+            "Q-learning agents optimize policy matrices strictly through realized payoffs, reverse-engineering fundamental value from price clearance. Under high supply variance or extreme human signal precision, this structural inference mechanism fails, forcing autonomous algorithms to absorb uncompensated inventory risk while heuristic human traders capture the surplus."
+          ],
+          "expanded": [
+            "Autonomous trading agents deployed in competitive asset markets converge toward rational expectations equilibria but systematically fail to extract excess returns. When interacting with human participants operating under cognitive constraints, machine learning agents devoid of proprietary private information underperform even zeroth-order naive human traders across a broad spectrum of market environments.",
+            "The analytical framework models competitive financial markets populated by reinforcement learning algorithms running Q-learning protocols alongside human traders governed by level-k cognitive reasoning. Autonomous policies optimize discrete portfolio weights against realized profit trajectories across diverse learning rates and epsilon-greedy exploration bounds, while human traders execute Bayesian updates across stratified levels of strategic inference and private signal precision.",
+            "Algorithmic herding emerges endogenously across disparate learning rates and exploration hyperparameters, with mean AI demand schedules converging asymptotically to the rational-expectations benchmark. However, this theoretical pricing efficiency fails to deliver superior profits: AI agents underperform naive humans whenever exogenous supply volatility spikes, or whenever human signal precision shifts outside a narrow intermediate band. In high-volatility regimes, reinforcement algorithms misattribute pure liquidity shocks to fundamental revisions, transforming them into exploited liquidity providers.",
+            "Model sophistication in machine learning architectures is endogenous to the cognitive caliber of historical counterparties. Algorithms trained against low-order, heuristic human order flow permanently degrade their own policy matrices, settling into naive decision heuristics that collapse upon contact with sophisticated capital. Training regimes exposed exclusively to higher-order human strategic reasoning force algorithmic convergence toward robust, state-contingent pricing rules.",
+            "These findings invalidate the core assumption that convergence to rational expectations guarantees competitive dominance in decentralized algorithmic trading. The mechanism reveals that deploying autonomous market-making or directional reinforcement strategies without exogenous, non-price signal feeds exposes institutional liquidity to structural adverse selection and systematic noise-trader predation."
+          ]
+        },
+        {
+          "id": "nber:e1e55609fb",
+          "headline": "County Voting Backlash Constrains Data Center Land Access",
+          "domain": "AI",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36180#fromrss",
+          "motif": "marble ballot urn",
+          "brief": [
+            "Grassroots community opposition to utility-scale data centers has converted municipal land-use approvals into a severe political liability. County board members reviewing compute facility proposals face sharp electoral penalties, transforming local political friction into a binding constraint on the broader AI physical build-out.",
+            "Incumbents facing re-election neutralize voter backlash by imposing project bans, halting pipeline expansion across jurisdictions holding optimal grid interconnections. This political fallout directly strands proposed capacity, leading to measurable equity underperformance among developers concentrated in contested submarkets."
+          ],
+          "expanded": [
+            "County-level zoning boards represent the primary institutional vulnerability in the domestic artificial intelligence infrastructure pipeline. While hyperscale capital expenditures remain unconstrained at the corporate balance-sheet level, the physical realization of high-voltage substations, land parcels, and cooling infrastructure requires discretionary county approvals that trigger immediate localized resistance.",
+            "Choi and Hong quantify this vulnerability by tracking county board electoral outcomes against non-zoning municipal officials across matched United States counties with and without 2024 to 2025 data-center proposals. Employing county-by-cycle fixed effects across two election cycles ending in 2026, the framework isolates data-center approvals from broader macroeconomic and regional political shifts.",
+            "Local officials entertaining data-center proposals experienced a 24 to 38 percentage point decline in re-election candidacy or primary vote share in the 2026 cycle. In direct response to voter pressure, county boards facing impending elections passed facility moratoria at eleven times the rate of boards with longer political runways.",
+            "The electoral penalties disproportionately impact the highest-value build-out zones. Because moratoria are heavily concentrated in counties possessing prime remaining utility interconnects and water rights, the resulting political freeze has locked up a substantial share of total proposed gigawatt capacity, causing public developers concentrated in these jurisdictions to lag peers.",
+            "This localized backlash invalidates standard models assuming linear scaling of compute capacity via contiguous utility grid additions. It forces developers toward remote, politically insulated jurisdictions or sovereign and private industrial microgrids, trading off transmission efficiency and latency to bypass county-level democratic oversight."
+          ]
+        },
+        {
+          "id": "hf:2612.37545",
+          "headline": "Basil Matches Larger Diffusion Models Using Minimal Compute",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro",
+          "url": "https://arxiv.org/abs/2612.37545",
+          "motif": "engraved iron astrolabe",
+          "brief": [
+            "Basil 1B demonstrates that non-autoregressive diffusion models can master mathematical, algorithmic, and scientific reasoning at fractional training budgets. Built with a one-billion-parameter diffusion transformer, the system completed its entire lifecycle\u2014including pretraining over 89 billion tokens, supervised fine-tuning, and reinforcement learning\u2014in 1,500 H200 GPU-hours, consuming roughly 2e21 FLOPs on a single node.",
+            "The architectural framework combines uniform-state diffusion within 32-token blocks, looped transformer layers, and inter-pass self-conditioning, augmented by the post-training merge of three rescaled domain experts. Deployed via a specialized inference engine with self-speculative decoding, Basil commits multiple tokens per forward pass, generating 900 tokens per second on one H200 at baseline precision and exceeding 1,400 tokens per second in FP8 while matching models trained with up to 185 times more compute."
+          ],
+          "expanded": [
+            "Basil 1B establishes that compact diffusion architectures can attain complex reasoning capabilities without the massive compute investments typically demanded by modern autoregressive baselines. By constraining uniform-state diffusion inside isolated 32-token blocks and cycling representations through looped middle transformer layers, the model delivers formal reasoning performance on par with 1.7B to 8B parameter diffusion counterparts while relying on a fraction of their training overhead.",
+            "The model was trained from scratch across an 89-billion-token mixture, capping total pipeline expenditure at approximately 2e21 FLOPs across pretraining, fine-tuning, and reinforcement learning. Following supervised adaptation, researchers constructed three specialized domain experts and merged their parameters into the core checkpoint, applying a global rescaling factor to the summed weight updates to prevent representational collapse. Denoising stability was maintained across iterations via iterative self-conditioning.",
+            "Evaluated across four reasoning benchmarks covering mathematics, code synthesis, and scientific problem-solving, Basil 1B matched or exceeded diffusion language models sized between 1.7B and 8B parameters that required 55 to 185 times more compute during training. Concurrently, it outperformed equivalent one-billion-parameter autoregressive models. Using speculative block decoding, inference throughput reached approximately 900 tokens per second on a single H200 accelerator at top accuracy, and climbed past 1,400 tokens per second under FP8 quantization.",
+            "The paradigm shifts the operational economics of local reasoning deployment. By abandoning sequential left-to-right token generation in favor of parallel block-level denoising, Basil sidesteps the memory-bandwidth bottlenecks that typically constrain autoregressive inference. Furthermore, the single-node training footprint indicates that performant, domain-specialized reasoning engines can be produced without multi-cluster distributed infrastructure.",
+            "These findings invalidate the assumption that dense autoregressive decoders possess a structural monopoly over high-speed linguistic reasoning. By demonstrating that block diffusion achieves high output velocity alongside competitive deductive accuracy, the architecture provides a validated template for latency-critical agentic loops and embedded systems where high-throughput reasoning was previously cost-prohibitive."
+          ]
+        },
+        {
+          "id": "nber:ec739f3668",
+          "headline": "Downstream Human Adjustments Offset Upstream Algorithmic Screening Gains",
+          "domain": "AI",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36173#fromrss",
+          "motif": "sorting sieve engraving",
+          "brief": [
+            "Single-stage evaluations of predictive algorithms overstate real-world performance in multistage pipelines. When an algorithm replaces an initial screener in Child Protective Services, downstream human investigators adjust their decision thresholds in response to the altered referral mix, neutralizing upstream accuracy gains.",
+            "Fully automating the entire pipeline prevents downstream human counter-adjustments but discards critical private information gathered during physical investigations. System-optimal architecture requires training screening models to predict the marginal information value of human review rather than raw baseline risk."
+          ],
+          "expanded": [
+            "Conventional machine learning deployments in public administration evaluate intake points in isolation, ignoring organizational equilibrium across sequential review stages. In multistage systems, substituting algorithmic triage for initial human screeners modifies the case mix routed to downstream personnel. Because downstream actors adapt dynamically to changes in upstream selectivity, isolated algorithmic optimization fails to translate into system-wide welfare improvements.",
+            "Baron et al. develop a structural framework using Child Protective Services intake records, tracking allegations through initial telephone hotline screening and subsequent in-person field investigations. The empirical design exploits administrative caller features, algorithmic risk scores, and the quasi-random assignment of downstream investigators to measure behavioral responses across successive decision nodes.",
+            "Standard single-stage comparisons predict substantial welfare gains from deploying risk algorithms at intake. However, downstream field investigators adjust case-opening thresholds when handling algorithmically screened caseloads. This behavioral response offsets the bulk of intake gains, collapsing net policy efficacy relative to static single-stage counterfactual predictions.",
+            "Replacing the entire multistage system with an end-to-end predictive model eliminates human behavioral offsets but introduces misallocation. Downstream field investigators produce valuable private signal during in-person visits that administrative databases cannot capture. Fully automated pipelines discard this field data, underperforming well-coordinated human-machine architectures.",
+            "The findings invalidate the practice of evaluating triage models against static downstream baselines in institutional pipelines. The framework enables targeted screening architectures where algorithms optimize for the marginal informational yield of an investigation. Rather than routing cases based strictly on unconditional risk, optimal screeners allocate costly human review exclusively to instances where field investigation resolves the highest predictive uncertainty."
+          ]
+        },
+        {
+          "id": "nber:e5626a0580",
+          "headline": "Reserve Currency Incumbents Overissue Debt To Deter Entrants",
+          "domain": "Finance",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36175#fromrss",
+          "motif": "minting press engraving",
+          "brief": [
+            "Sovereign issuers compete for international reserve status by building reputation through the sustained avoidance of expropriation, currency debasement, and capital controls. However, competition among safe-asset suppliers compresses the exorbitant privilege\u2014the convenience yield commanded by top-tier issuers\u2014diminishing the marginal incentive for emerging sovereigns to undertake the costly structural discipline required to establish credible safety.",
+            "An entrenched incumbent, specifically the United States, weaponizes this yield compression by strategically scaling its safe-debt issuance. By flooding global markets with debt, the dominant issuer depresses global convenience yields just enough to render reputational investment unprofitable for challengers like China or the Eurozone, locking the international financial architecture into an artificial, stable monopoly."
+          ],
+          "expanded": [
+            "Clayton, Dos Santos, Maggiori, and Schreger model international safe-asset provision as an oligopolistic dynamic game where sovereign reputation is endogenous and contestable. Entrant sovereigns must incur upfront costs\u2014foregoing inflationary liquidation and discretionary expropriation\u2014to acquire reputational capital. Because higher aggregate supply compresses the equilibrium safety premium, dynamic entry barriers rise alongside incumbent issuance volume, leaving most candidates permanently trapped in low-reputation equilibria.",
+            "The authors evaluate the theoretical framework using global cross-border portfolio investment data. By mapping observed bilateral debt allocations against a portfolio choice model with unconstrained benchmark allocations, the paper extracts an empirical metric of perceived sovereign safety. This inverted portfolio holding metric tracks sovereign reputation across time, isolating foreign investor willingness to pay an exorbitant privilege from standard macroeconomic fundamentals and capital controls.",
+            "The model establishes that the exorbitant privilege is not monotonic in market power; duopoly or oligopoly drives safety premia toward zero. To protect its structural rent, a high-reputation incumbent faces an asymmetric optimal response function. Rather than restricting volume to extract monopoly rent, the incumbent increases safe asset issuance to lower competitor margins, actively deterring the transition of secondary issuers across the reputational threshold.",
+            "The structural presence of this preemption mechanism explains why multipolar currency regimes rarely sustain parity over extended horizons. Challengers such as the European Union and China face a structural dilemma: capital market deepening requires immense regulatory reform, yet the prospective equilibrium reward is minimized by incumbent over-issuance. Consequently, entrant sovereigns rationally default or employ capital controls during shocks, reinforcing their secondary tiering.",
+            "The framework invalidates the benign view of global currency diversification, demonstrating that reserve status competition degrades aggregate financial stability rather than improving it. It enables established hegemons to run structural external deficits not merely as a consequence of domestic fiscal slack, but as an aggressive industrial policy that sustains dollar hegemony and blocks systemic transition to multilateral reserve assets."
+          ]
+        },
+        {
+          "id": "nber:dd42a94f90",
+          "headline": "Researchers Concentrate Frontier AI in Computation Over Experimentation",
+          "domain": "AI",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36184#fromrss",
+          "motif": "alchemist laboratory engraving",
+          "brief": [
+            "Empirical telemetry from frontier language model deployments reveals that artificial intelligence accelerates scientific discovery along rigid structural boundaries. Uptake concentrates heavily within the formal sciences, including computer science, mathematics, and statistics, while health and wet-lab physical sciences show muted engagement due to stubborn physical and observational bottlenecks.",
+            "Researchers deploy models disproportionately for downstream execution, primarily data analysis and manuscript writing, rather than hypothesis formulation or primary data collection. Tasks in the top quintile of AI technical capability absorb two to four times more operational use than baseline scientific labor allocations predict, isolating productivity gains within digital domains."
+          ],
+          "expanded": [
+            "Frontier artificial intelligence serves as an asymmetric accelerator across academic discovery, concentrating productivity gains within symbolic and computational pipelines while leaving empirical investigation bound by physical constraints. Real-world usage demonstrates that scientists deploy large language models to automate computational synthesis and prose drafting rather than to formulate foundational ideas or execute field observations.",
+            "The findings derive from an NBER study evaluating 207,000 research sessions across Claude and Claude Code, analyzed through privacy-preserving classification frameworks and paired with a survey of 528 active research scientists. Researchers evaluated usage density against an objective task-capability index that benchmarks algorithmic performance, tractability under reinforcement learning, and external regulatory constraints across disciplines.",
+            "Usage distribution aligns directly with theoretical task performance: the top 20% of research tasks best suited to model automation capture two to four times the volume predicted by baseline human labor allocation. Model utilization relative to total researcher headcount peaks sharply in computer science and statistics, while chemistry, biology, and clinical medicine lag behind. Approximately 40% of surveyed active AI users project models will execute entire research projects autonomously by 2030.",
+            "This imbalance creates a structural velocity gap between dry computational fields and wet experimental science. Disciplines centered on code and mathematics benefit from near-zero marginal labor costs for analytical synthesis, whereas experimental chemistry, material science, and medicine face compounding bottlenecks at the physical validation layer, worsening the throughput disparity between theory and empirical confirmation.",
+            "The shift breaks standard academic workflows reliant on junior labor for low-level data extraction, transformation, and technical drafting. It enables compressed development cycles for software-centric research while exposing the system to an institutional risk where computationally generated hypotheses and analysis outpace the physical lab infrastructure required to falsify them."
+          ]
+        },
+        {
+          "id": "arxiv:2612.41197v1",
+          "headline": "Language Models Predict Swiss Parliamentary And Referendum Ballots",
+          "domain": "Politics",
+          "source": "arXiv econ.GN",
+          "authors": "Raymond Duch, Laurenz Guenther, Raymond Low",
+          "url": "https://arxiv.org/abs/2612.41197v1",
+          "motif": "swiss parliament engraving",
+          "brief": [
+            "Researchers deployed language models conditioned on public social media histories to generate functional digital twins of 146 Swiss parliamentarians and 654 citizens, evaluating policy alignment on identical referendum proposals. The methodology establishes a unified measurement instrument capable of testing both public roll-call votes and secret-ballot popular decisions against recorded outcomes.",
+            "Conditioned models correctly predicted individual lawmaker votes at 83 to 86 percent accuracy across 1,371 roll-call ballots, exceeding pre-registered baselines by up to 15 percentage points. While aggregated voter twins lagged traditional polling margins by 3 to 4 percentage points, the synthetic cohort correctly flagged the widest divergence between parliamentary consensus and popular vote ahead of the ballot."
+          ],
+          "expanded": [
+            "Digital twins generated from public text records allow direct, simultaneous measurement of political elites and their electorates on identical policy choices. By benchmarking language model completions against Swiss referendum votes, the study eliminates the historical disparity between elite roll-call data and survey-based voter preference metrics.",
+            "The experimental architecture extracted historical post records from 146 members of the Swiss National Council and 654 private voters. Language models prompted with these individual corpora cast simulated ballots on ten national referendum proposals. Lawmaker votes were validated against verified roll-call records, while voter simulations were post-stratified to mirror national demographic weights and submitted pre-registered 24 hours prior to three national ballots.",
+            "Individual politician twins achieved prediction accuracies of 83.0 and 86.0 percent across 1,371 distinct votes, outperforming the pre-registered party-line benchmark by 12 to 15 percentage points. Electorate-scale forecasts derived from voter twins missed certified vote totals by 5.0 to 8.0 percentage points, trailing conventional phone and online polling benchmarks that logged errors between 2.0 and 4.0 percentage points.",
+            "The high precision observed among legislators confirms that unstructured text records contain sufficient ideological signal to capture individual defections from party discipline. Conversely, the wider error margin among the general public reflects sparse personal posting histories and non-representative online behavior, establishing clear data-density boundaries for synthetic polling.",
+            "The architecture enables algorithmic detection of representation gaps prior to legislative or direct votes, automating elite accountability without expensive polling apparatuses. It renders public online rhetoric a functional proxy for formal legislative voting records, eroding the predictive utility of conventional whip analysis while introducing automated constituent surveillance."
+          ]
+        }
+      ]
     }
   }
 }
