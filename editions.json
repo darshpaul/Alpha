@@ -5750,6 +5750,171 @@
           ]
         }
       ]
+    },
+    "12 29 26": {
+      "10AM": [
+        {
+          "id": "arxiv:2612.44673v1",
+          "headline": "Pairwise Options Underdetermine Multi-Asset Tail Risk Pricing",
+          "domain": "Finance",
+          "source": "arXiv math.PR",
+          "authors": "Ilya Molchanov, Michael Schmutz",
+          "url": "https://arxiv.org/abs/2612.44673v1",
+          "motif": "surveyor calipers engraving",
+          "brief": [
+            "Joint multivariate tail risk cannot be inferred solely from pairwise derivatives or bivariate copulas unless the underlying factor dimension is strictly constrained. When a H\u00fcsler-Reiss variogram has an affine span of dimension q, margins of order q+1 are mathematically required to pin down the joint max-stable distribution, leaving infinite admissible distributions when observed only at order q.",
+            "In derivatives pricing, observing the full strike continuum for single-asset vanilla calls and pairwise exchange options uniquely recovers the risk-neutral measure only under a degenerate one-factor Black-Scholes framework. For non-singular covariance matrices, observable bivariate option prices fail to uniquely price a call written on the asset maximum, exposing correlation and dispersion desks to structural model indeterminacy."
+          ],
+          "expanded": [
+            "Max-stable distributions govern asymptotic systemic risk and multivariate extremes, but their identification from market observable sub-vectors depends strictly on the geometric dimension of their variogram. A H\u00fcsler-Reiss distribution whose variogram generates an affine span of dimension q cannot be determined by q-dimensional margins, even if every extremal coefficient across all lower-dimensional pairs is fully observed.",
+            "The analytical framework links max-stable tail dependence to Black-Scholes European call options via relative entropy. At unit forward prices, integrating the excess of undiscounted call option prices over intrinsic values with respect to the log strike yields relative entropy, which directly evaluates to half the squared Euclidean distance between coordinate projections in the H\u00fcsler-Reiss representation.",
+            "Margins of order q+1 establish global uniqueness among all max-stable distributions with matching univariate margins, whereas order-q margins admit an infinite continuum of distinct joint distributions. In two-asset markets, complete pricing surfaces for single-asset calls and pairwise exchange options identify the terminal pricing measure if and only if log returns follow a rank-one covariance structure. When the log-return covariance matrix is nonsingular, the same information fails to pin down a unique price for a call written on the maximum of the two assets.",
+            "The analysis yields sharp upper and lower bounds on stable tail dependence functions parameterized solely by bivariate extremal coefficients. In portfolio allocation and clearing-house margin design, relying on bivariate correlation metrics for multi-asset stress testing guarantees misestimation of joint crash probability, as unobserved higher-order dependencies induce broad arbitrage-free price intervals for joint boundary events.",
+            "The result disproves the assumption that calibrating models to liquid single-name and pairwise exchange options secures a unique pricing measure for multi-asset basket exotics. Desks structuring or pricing best-of, worst-of, and outperformance options require explicit (q+1)-order derivative instruments to resolve arbitrage-free price ambiguity whenever the underlying asset dynamics exceed a single Gaussian factor."
+          ]
+        },
+        {
+          "id": "arxiv:2612.43316v1",
+          "headline": "Deterministic control architecture compresses automated trading drawdown",
+          "domain": "Finance",
+          "source": "arXiv cs.CY",
+          "authors": "Naresh Tiwari",
+          "url": "https://arxiv.org/abs/2612.43316v1",
+          "motif": "iron balance engraving",
+          "brief": [
+            "Autonomous language model agents executing market orders require external, deterministic control systems to prevent catastrophic capital destruction from adversarial prompt injections and stale market data. Self-governed neural models cannot guarantee execution boundaries when operating directly on live trading ledgers.",
+            "A seven-layer external framework decoupling authorization, corroboration, and throttling reduces injection attack compliance from 100% to 30.7% while capping maximum drawdown under attack at 4.94% versus 13.95% unconstrained. The architecture trades raw upside return for variance compression, improving clean-market Sharpe ratio from 0.78 to 0.92."
+          ],
+          "expanded": [
+            "Deploying probabilistic language model agents to financial execution roles introduces severe systemic vulnerability through prompt manipulation, data staleness, and unconstrained leverage. Safe execution requires removing safety-critical constraints from the model itself and enforcing them through deterministic, external programmatic boundaries.",
+            "A factorial simulation evaluated the WATCHER architecture\u2014spanning Witness, Authorize, Throttle, Corroborate, Halt, Evaluate, and Record layers\u2014across clean markets, adversarial headline injections, and stale-data volatility regimes. Testing executed across 2,000 synthetic Monte Carlo paths per cell over 252 trading days, benchmarking isolated and composited controls against an unconstrained trading agent and a leverage-matched baseline.",
+            "Deterministic verification cut prompt injection compliance from 100% to 30.7%. Across adversarial injection scenarios, full architecture implementation reduced mean maximum drawdown from 13.95% to 4.94% and lowered daily 95% Value-at-Risk from 1.51% to 0.59%. In uncompromised market conditions, the defensive framework halved gross return from 11.76% to 5.59% due to structural position limits, but increased portfolio Sharpe ratio from 0.78 to 0.92 through aggressive downside truncation.",
+            "Safety interventions operate with specific functional trade-offs rather than aggregate risk dampening. Source corroboration neutralized headline poisoning but proved ineffective against latency-driven volatility, which instead required deterministic throttles and circuit-breaker halts. Comparative tests against leverage-matched benchmarks confirm that multi-layered verification generates defensive alpha beyond standard capital deleveraging.",
+            "The framework invalidates the premise of autonomous, end-to-end neural trade execution, confirming that models must function strictly as proposal engines subordinate to programmatic gatekeepers. It establishes an explicit safety budget accounting standard, requiring autonomous fund managers to price drag against capital preservation before deploying production agents."
+          ]
+        },
+        {
+          "id": "arxiv:2612.43433v1",
+          "headline": "Realistic fill mechanics erase crypto market making alpha",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Anand Sisodiya",
+          "url": "https://arxiv.org/abs/2612.43433v1",
+          "motif": "broken sundial engraving",
+          "brief": [
+            "Simulated market-making returns on crypto perpetuals are artifacts of naive fill assumptions rather than predictive microstructure signals. Backtested depth-imbalance quoting on Binance BTCUSDT generates a nominal 341 USDT profit across five days under unconstrained fills, but reverses to a 191 USDT loss once tick discretization and limit-order queue priority are enforced.",
+            "Apparent outperformance against baseline market makers stems primarily from inadvertent volume reduction and quote widening rather than directional skewing. In altcoin baskets displaying a nominal 0.108 basis point per fill advantage, a time-shifted placebo signal captures 80 percent of the gain, leaving an asset-independent residual edge of just 0.028 basis points before fees erase all gross profitability."
+          ],
+          "expanded": [
+            "Market-making backtests on centralized cryptocurrency derivatives systematically overstate execution quality and edge by omitting queue priority and matching constraints. Apparent alpha derived from order book depth imbalance is largely phantom, converting profitable unconstrained simulations into gross losses once realistic first-in, first-out queue positioning and discrete tick-level mechanics are introduced.",
+            "Using tick-level trade prints and five-level order book snapshots from Tardis across Binance perpetual futures contracts, the study evaluated depth-imbalance quote-skewing against volume-matched baselines and time-shifted placebo controls. Testing regimes were isolated across frozen sample periods on major pairs, specifically BTCUSDT and ETHUSDT, alongside a secondary basket containing SOLUSDT, BNBUSDT, XRPUSDT, and DOGEUSDT to isolate genuine signal persistence from model artifact.",
+            "On BTCUSDT over five held-out days, naive execution produced an aggregate 341 USDT return that degraded to a net loss of 191 USDT under queue-aware fills. In frozen out-of-sample altcoin tests, an observed pooled gain of 0.108 basis points per fill collapsed under scrutiny: time-shifted placebo signals replicated approximately 80 percent of the performance. Structural decomposition revealed quote widening accounted for the majority of the variance, reducing pure skew-driven alpha to 0.028 basis points per fill.",
+            "Volume matching demonstrates that nominal outperformance over baseline market makers is driven by toxic-flow avoidance via lower execution counts rather than accurate local price prediction. Strategies that skew quotes dynamically end up quoting wider and getting filled less frequently, mimicking alpha simply by reducing passive adverse selection at the expense of inventory turnover. At zero exchange fees, every tested queue-aware configuration registered net negative gross returns.",
+            "The findings invalidate high-frequency liquidity provision backtests that evaluate performance without explicit queue position modeling, volume-matched controls, and chronological placebo testing. For quantitative desks, the paper establishes that depth-imbalance skewing cannot sustain standalone profitability on Binance perpetuals without maker fee rebates, latency advantages in priority queues, or cross-venue toxic flow internalization."
+          ]
+        },
+        {
+          "id": "arxiv:2612.43699v1",
+          "headline": "Model Free Fundamental Theorem Incorporates American Options",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Beatrice Acciaio, Mathias Beiglb\u00f6ck, Evgeny Kolosov",
+          "url": "https://arxiv.org/abs/2612.43699v1",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "The Fundamental Theorem of Asset Pricing has been extended model-free to arbitrary infinite families of European and American options in finite discrete time. The absence of weak arbitrage is shown to be strictly equivalent to the existence of a filtered probability space and a nonnegative martingale that simultaneously prices every European option via expectation and every American option via optimal stopping.",
+            "Because American options encode path-dependent exercise optionality that depends on the flow of information rather than marginal distributions alone, traditional optimal transport pricing fails. The proof resolves this by working within the space of filtered processes under the adapted weak topology, making the optimal stopping operator continuous and establishing exact duality bounds without parametric priors."
+          ],
+          "expanded": [
+            "Acciaio, Beiglb\u00f6ck, and Kolosov formulate a definitive model-free Fundamental Theorem of Asset Pricing covering simultaneous, arbitrary sets of European and American derivatives in finite discrete time. The result proves that market quotes admit no weak arbitrage if and only if there exists a calibrated martingale process across an endogenous filtration that matches all market prices simultaneously without imposing structural dynamics on the underlying asset.",
+            "Unlike European claims whose prices depend strictly on the joint distribution of asset levels, American option pricing requires specifying the market filtration governing exercise timing. The authors overcome this information-dependence hurdle by formulating the problem on the space of filtered stochastic processes endowed with the adapted weak topology, under which optimal-stopping value functions become continuous functionals.",
+            "The proof establishes consistency for finite collections of contracts using a convex separation argument, then scales to arbitrary, infinite contract sets via compactness in the adapted weak topology. This yields an exact characterization of stock-price laws that admit an information structure capable of matching discounted payoffs such that market prices satisfy expectations for European claims and supremum expectations over stopping times for American claims.",
+            "The findings isolate the distinct pricing contribution of market information architecture from underlying asset volatility. American option quotes constrain not only the distribution of asset paths but also the permissible filtration structures, proving that early-exercise premia cannot be modeled purely through standard martingales without accounting for information arrival rates.",
+            "The paper supersedes classical optimal transport pricing frameworks that treat American options as static European bounds, eliminating arbitrage blind spots in mixed derivative books. It provides the theoretical foundation for model-independent cross-asset hedging and algorithmic robust bounding for exotic instruments constrained by listed American options liquidity."
+          ]
+        },
+        {
+          "id": "hf:2612.44391",
+          "headline": "Genomic language models fail on homologous DNA benchmarks",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Zhuoxiao Yang, Yifan Fu, Yuen Zeng",
+          "url": "https://arxiv.org/abs/2612.44391",
+          "motif": "labyrinth copperplate engraving",
+          "brief": [
+            "DNA foundation models fail to reliably resolve repetitive and homologous genomic sequences, trailing traditional alignment algorithms by wide margins. Codar-DNA-Bench reveals that six fixed-decoder language models scored between 9.41 and 42.42 out of 100 across 555 structural variation tests, compared to 82.52 achieved by task-specific bioinformatics pipelines.",
+            "Pretrained architectures conflate sequence similarity with precise spatial coordinates. While models like GENERator-3B discriminate paralogs with an AUROC of 0.853, Evo 2 architectures yield variant recall rates under 0.13 and recover zero exact copy boundaries across 100 test windows. Scaling exacerbates the defect, as Evo 2 40B underperformed its 7B variant by 4.18 points, demonstrating that scale cannot offset coordinate-level blind spots."
+          ],
+          "expanded": [
+            "Current DNA language models cannot resolve repetitive and homologous architecture within the human genome. Codar-DNA-Bench measures performance across paralog discrimination, copy localization, rearrangements, haplotype recombination, and tandem repeats using 555 controlled items. Six tested models recorded aggregate scores between 9.41 and 42.42 out of 100, lagging dedicated, rule-based alignment algorithms that achieved 82.52.",
+            "The benchmark isolates fine-grained nucleotide variation across structurally complex loci. Evaluation tasks demand exact boundary demarcation and distinguishing single-base mismatches among duplicate copies. Testing covered models including GENERator-3B, Evo 2 7B, and Evo 2 40B across 100 standardized windows, alongside lineage reconstruction tests containing 100 simulated offspring to assess whether sequences preserve sufficient signal for unique derivation.",
+            "While GENERator-3B separated paralogous sequences from controls with an AUROC of 0.853, localized resolution collapsed across architectures. Evo 2 7B and 40B yielded mean nucleotide difference recall rates of 0.129 and 0.102 respectively. Zero tested language models recovered all copy boundaries across 100 windows, whereas classical sequence alignment resolved 81. Scaling parameters inverse-correlated with performance: calibrated Evo 2 40B trailed Evo 2 7B by 4.18 points, though parameter-efficient fine-tuning via LoRA marginally lifted 7B performance from 41.49 to 46.88.",
+            "The results prove that pretraining on raw genomic corpora produces high macro-level sequence affinity without spatial or coordinate grounding. Models rely on spurious statistical shortcuts, as fixed sequence flanks enabled trivial length-based heuristics to identify repeats without structural comprehension. Furthermore, mathematical identifiability constraints limit synthetic evaluation: 38 of 100 simulated recombinations yielded identical sequences from distinct ancestral histories before noise was introduced, exposing ground-truth degeneracies in generative evaluation.",
+            "These limitations preclude deploying general DNA language models for clinical variant calling in paralogous regions, copy number assignment, or pseudogene annotation without classical alignment scaffolds. Relying on auto-regressive or masked attention for structural variant detection yields false negative rates near 90 percent. Progress requires hybrid pipelines that decouple broad sequence modeling from discrete string-matching and coordinate-aware graph decoders."
+          ]
+        },
+        {
+          "id": "arxiv:2612.43874v1",
+          "headline": "CARA Risk Sharing Equilibria Multiply Beyond Three Agents",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Sebastian Sonntag",
+          "url": "https://arxiv.org/abs/2612.43874v1",
+          "motif": "bifurcation diagram engraving",
+          "brief": [
+            "Strategic risk sharing among agents with constant absolute risk aversion generates multiple Nash equilibria once the participant count reaches four across at least three discrete states. This resolves an open question posed by Anthropelos and Kardaras, proving that the uniqueness observed in two- and three-player contracting environments fails in larger multiagent market structures.",
+            "Uniqueness holds universally for up to three agents on arbitrary probability spaces via strictly positive Jacobian determinants verified through computer-assisted polynomial certificates. When heterogeneous risk tolerances interact with belief divergence across four or more agents, the system undergoes a topological bifurcation, producing an open set of subjective priors that yields at least three distinct non-cooperative clearing allocations."
+          ],
+          "expanded": [
+            "Sebastian Sonntag establishes the complete classification of equilibrium cardinality in strategic risk sharing under constant absolute risk aversion (CARA), resolving the open problem of multiagent uniqueness. The findings demonstrate that risk-sharing games maintain a unique Nash equilibrium across all risk tolerances and prior beliefs if and only if the system contains at most three agents or at most two states. Beyond this mathematical boundary, equilibrium uniqueness ceases to be an intrinsic property of decentralized risk exchange.",
+            "The analytical framework maps the existence and multiplicity of Nash equilibria onto the root structure of coupled non-linear equations that govern individual state-contingent allocations. Proofs of uniqueness establish uniform positivity of the allocation Jacobian determinant alongside topological degree arguments, utilizing computer-assisted polynomial certificates for three-agent environments. Proofs of non-uniqueness avoid numerical approximation by constructing exact rational witnesses where the equilibrium index becomes negative, confirming the presence of multiple stable clearing states.",
+            "The quantitative thresholds depend directly on agent count, state dimension, and risk tolerance homogeneity. Three agents guarantee a unique equilibrium on any probability space, irrespective of belief divergence. For agents with identical risk tolerances, uniqueness holds at four participants but fails at five or more on sufficiently large finite state spaces. When risk tolerances are heterogeneous, four agents operating over three states produce a non-empty open set of prior beliefs supporting at least three distinct equilibria. As belief disagreement is scaled upward from zero, uniqueness cannot break before an equilibrium becomes degenerate.",
+            "The presence of multiple equilibria demonstrates that decentralized risk-transfer markets cannot guarantee deterministic price discovery or unique contract allocations in the presence of wide belief dispersion. In institutional syndicates or multi-dealer networks, identical underlying cash flows, risk tolerances, and subjective probability distributions can clear at conflicting equilibrium pricing vectors. The selection of an operating point depends on coordination mechanisms and initial conditions rather than intrinsic marginal rates of substitution.",
+            "The result breaks theoretical models that presume CARA risk sharing yields predictable, globally stable Pareto outcomes in decentralized exchange. For the design of multi-party financial clearing protocols and algorithmic market-making architectures, the theorem defines the precise boundary\u2014three participants or two states\u2014within which deterministic clearing is structurally guaranteed without coordinating against bifurcation risks."
+          ]
+        },
+        {
+          "id": "hf:2612.44721",
+          "headline": "LLaDA3 Live Operates Real Time Duplex Audio Backbone",
+          "domain": "AI",
+          "source": "arXiv / HF (41\u2191)",
+          "authors": "Haoxing Chen, Kun Chen, Xueyi Chen",
+          "url": "https://arxiv.org/abs/2612.44721",
+          "motif": "bronze acoustic horn",
+          "brief": [
+            "Open-source full-duplex speech models have historically trailed closed APIs in turn-taking fluidity, compute footprint, and agentic delegation. LLaDA3.0-Live unifies real-time speech perception, text generation, and external tool orchestration on a single causal timeline using a 7.9-billion-parameter mixture-of-experts backbone with 1.3 billion active parameters.",
+            "The architecture splits execution into an autoregressive-diffusion hybrid language engine named Thinker and a streaming audio decoder named Talker yielding 10-millisecond first-frame acoustic latency. By decoupling live dialogue turn-taking from asynchronous agent tasks like web search or GUI actions, the system achieves sub-second interruption handling while eliminating latency penalties during background tool execution."
+          ],
+          "expanded": [
+            "Most end-to-end voice agents rely on cascading pipelines or monolithic proprietary endpoints that collapse when handling interruptions, conversational backchannels, or background delegation. LLaDA3.0-Live addresses this through an open-source full-duplex architecture that coordinates streaming audio encoding, language modeling, and voice synthesis along a synchronized causal timeline.",
+            "The system utilizes a 7.9-billion-parameter mixture-of-experts backbone activating 1.3 billion parameters per token, coupled with an expressive acoustic decoder. The language component jointly optimizes autoregressive next-token prediction and block diffusion within a single parameter space to perform self-speculative decoding without secondary draft models. Concurrently, conversational dialogue state tracking isolates front-end audio turns from background sub-agents, permitting search and computer-use tasks without pausing streaming audio I/O.",
+            "On the Artificial Analysis Intelligence Index Conversational Dynamics benchmark, LLaDA3.0-Live posts a composite score of 94.3, characterized by 600-millisecond interruption latency and 990-millisecond conversational resumption latency. On Full-Duplex-Bench v3, the model logs a score of 53. The Talker streaming synthesis engine operates with a 10-millisecond first-frame latency floor, outperforming proprietary baselines including GPT-Realtime-2 across speech synthesis quality evaluations.",
+            "Decoupling audio turn-taking from asynchronous background execution removes the compute stalls that typically freeze conversational interfaces during agent tool calls. Because the 1.3-billion active parameter profile minimizes inference overhead, single-GPU infrastructure can sustain concurrent speech generation and environment interaction without misinterpreting backchannels, pauses, or semantic interruptions.",
+            "The architecture deprecates conventional cascaded pipelines pairing separate transcription, text generation, and text-to-speech modules, while undermining the commercial moat of proprietary voice endpoints. Open-sourcing a native full-duplex voice model with tool delegation enables localized deployments of voice-controlled operating system agents where latency variance and data exfiltration preclude cloud API dependencies."
+          ]
+        },
+        {
+          "id": "arxiv:2612.42477v1",
+          "headline": "Extreme Value Robust Optimization Solves Tail Risk",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Samarth Pardhi, Anand Deo",
+          "url": "https://arxiv.org/abs/2612.42477v1",
+          "motif": "leaden balance scale",
+          "brief": [
+            "Standard distributionally robust portfolio optimization fails in extreme tail regimes because empirical nominal distributions cannot capture unobserved joint tail dependence. When risk probabilities vanish, empirical Wasserstein ambiguity balls produce persistently suboptimal capital allocations even if the uncertainty radius is calibrated by an oracle.",
+            "Integrating multivariate extreme value theory directly into the nominal distribution resolves this failure mode. Extrapolating joint heavy-tailed asset losses creates an EVT-tailored nominal measure that guarantees relative asymptotic optimality when empirical tail counts hit zero, supported by a central limit theorem that enables rigorous data-driven radius calibration."
+          ],
+          "expanded": [
+            "Distributionally robust optimization (DRO) under Wasserstein ambiguity balls is routinely deployed to protect portfolios against tail risk, yet its performance collapses as the target tail probability approaches zero. In heavy-tailed asset regimes, the interaction between the shrinking tail quantile and the vanishing ambiguity radius dictates whether optimization yields meaningful protection or degenerate allocations.",
+            "The authors model asset losses under heavy-tailed multivariate distributions, formalizing the asymptotic interaction between tail probability alpha and Wasserstein radius epsilon as both tend toward zero. Rather than relying on standard empirical distributions that contain zero realizations in the deep tail, the method constructs an extrapolated nominal measure by fitting multivariate extreme value copulas and marginal tail indices above intermediate thresholds.",
+            "The theoretical analysis demonstrates that if the Wasserstein radius contracts slower than the tail rate, optimal portfolio allocations become entirely decoupled from the nominal distribution, yielding hyper-conservative, uninformative solutions. If the radius contracts too rapidly, empirical misspecification of tail dependence causes permanent suboptimality regardless of sample size; however, EVT-based nominal extrapolation preserves dependence structures and recovers asymptotic relative optimality in both regimes.",
+            "Under a second-order regular variation condition, the paper isolates the precise analytical trade-off between the bias induced by EVT extrapolation and the variance reduction offered by Wasserstein robustification. This derivation yields a functional central limit theorem for optimal portfolio weights, supplying an exact statistical mechanism to calibrate the ambiguity radius directly from historical return data without subjective heuristics.",
+            "The methodology breaks the convention of using raw empirical measures inside Wasserstein DRO for deep-tail credit, market, and systemic risk allocations. It enables institutional risk desks to compute mathematically bounded allocations against unobserved joint market crashes, replacing uncalibrated stress-test scenarios with provably optimal extreme-quantile hedging."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
