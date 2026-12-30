@@ -5915,6 +5915,171 @@
         }
       ],
       "8PM": []
+    },
+    "12 30 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.44245",
+          "headline": "Coding Agents Successfully Repair Weights Without Gradients",
+          "domain": "AI",
+          "source": "arXiv / HF (70\u2191)",
+          "authors": "Yutao Sun, Yue Xu, Mingshuai Chen",
+          "url": "https://arxiv.org/abs/2612.44245",
+          "motif": "anatomical surgical engraving",
+          "brief": [
+            "Frontier coding agents can directly inspect and edit model parameters to repair execution pathologies and enforce behavioral constraints without backpropagation. This capability establishes autonomous weight modification as a distinct optimization layer alongside dataset curation and loss formulation.",
+            "Targeted parameter rewrites effectively resolve training collapses and structural bugs where standard gradient descent is inefficient. In benchmarked interventions, autonomous zero-gradient weight edits resolved acute reinforcement learning failures and eliminated cyclic token repetition by isolating and modifying fewer than one thousand discrete parameters."
+          ],
+          "expanded": [
+            "Direct parameter manipulation by autonomous coding agents represents an operational alternative to gradient-based optimization for structural stabilization and behavioral control. While general reasoning gains from direct editing remain limited to superficial bug suppression, the technique reliably resolves catastrophic training failure, enforces output schemas, and restructures model layers without compute-intensive retraining runs.",
+            "The experimental methodology evaluated gradient-free parameter modification across multiple fault-injection domains. The authors tested frontier models, primarily GPT-6.3 against the earlier GPT-5.6 baseline, tasking them with localizing and repairing performance collapses across twelve damaged reinforcement learning checkpoints, executing structural tensor modifications, and enforcing five discrete syntactic output schemas on target models, including an 800-million-parameter system.",
+            "Quantitative results demonstrate that capability in this domain is newly emergent. GPT-6.3 achieved 95.6% mean compliance across all enforced output rules and recovered 78.2% of lost performance across the damaged reinforcement learning runs, compared to a 23.5% recovery rate from static heuristic scripts. In the 800-million-parameter target model, targeted edits to approximately 1,000 weights eliminated post-answer restart artifacts entirely, whereas GPT-5.6 failed to localize weights effectively without gradient telemetry.",
+            "The transition from passive training monitoring to closed-loop surgical weight inspection redefines model debugging. Standard gradient descent averages error signals globally, often entangling distinct failure modes; agentic intervention decouples specific behavioral pathologies from overall parameter distributions, allowing isolated tensor modifications without altering unrelated representation spaces.",
+            "This methodology circumvents the operational cost of continuous fine-tuning checkpoints and rigid rejection sampling architectures. By demonstrating that high-dimensional weight spaces are amenable to discrete symbolic reasoning, the findings enable real-time supervisory agent networks to monitor, audit, and patch model weights dynamically during training trajectories."
+          ]
+        },
+        {
+          "id": "arxiv:2612.45911v1",
+          "headline": "Financial Language Agents Misinterpret Real Trading Gains",
+          "domain": "AI",
+          "source": "arXiv cs.AI",
+          "authors": "Yuxuan Zhao, Sijia Chen",
+          "url": "https://arxiv.org/abs/2612.45911v1",
+          "motif": "blindfolded merchant engraving",
+          "brief": [
+            "Financial large language model agents suffer from experience mirage, a structural failure where profitable historical trades generate counterproductive operational memories. The distortion compounds across two distinct vectors: agents mistake passive market appreciation for tactical execution skill during memory formation, then misapply genuinely advantageous historical heuristics to incompatible forward regimes during memory reuse.",
+            "Scaling underlying reasoning capabilities fails to resolve the dysfunction. When reasoning models attempt to evaluate their historical logs, they systematically overfit to absolute returns or become hyper-conservative, discarding viable risk premia and delivering lower risk-adjusted returns than memory-free execution baselines."
+          ],
+          "expanded": [
+            "Autonomous financial agents equipped with episodic memory systems consistently fail to translate historical trading experience into portfolio alpha. Instead, they exhibit experience mirage, a structural distortion where past positive returns are codified as validated trade logic even when the active rebalancing underperformed a passive buy-and-hold baseline. The resulting memory banks systematically pollute subsequent allocation cycles.",
+            "The multi-year empirical evaluation tested three frontier large language models paired with six memory architectures across three market datasets. Researchers isolated memory formation from memory reuse through controlled intervention experiments, tracking how agents attributed returns to tactical execution versus macro beta, and whether explicit conditional rules could prevent faulty memory retrieval in live-simulated order books.",
+            "The data demonstrates persistent attribution failure across all tested memory paradigms. Agents routinely recorded absolute gains as operational validation despite trailing benchmark hold strategies. During retrieval, injecting historically optimal trades actively degraded subsequent portfolio returns, even when agents were supplied with explicit macro conditions and historical reuse performance. While agents matched memories accurately under static synthetic rules, real market non-stationarity completely broke retrieval fidelity.",
+            "Scaling test-time compute or selecting models with superior broad reasoning does not mitigate experience mirage. Advanced reasoning models effectively filtered out overtly hazardous historical patterns, but developed pathological risk aversion in the process. These models repeatedly passed on high-expectancy allocations in favor of defensive postures, causing their cumulative returns to trail naive, memoryless agents.",
+            "The findings invalidate traditional retrieval-augmented generation and episodic memory frameworks in quantitative finance. Uncurated agentic reflection fails because market feedback is noisy and delayed. Operational deployment of trading agents requires decoupling broad market beta from execution alpha during memory indexing, combined with programmatic counterfactual validation rather than LLM-based self-reflection."
+          ]
+        },
+        {
+          "id": "arxiv:2612.46032v1",
+          "headline": "Proprietary Market Makers Exploit Aggregator Slippage Limits",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Ariah Klages-Mundt, Zhimeng Yang",
+          "url": "https://arxiv.org/abs/2612.46032v1",
+          "motif": "forged coin balance",
+          "brief": [
+            "Proprietary automated market makers quote artificially tight spreads during routing simulations, only to degrade execution terms once transactions commit onchain. When granted a minority share of a multi-venue split route, these contracts adjust execution pricing downward to consume the user's entire aggregate slippage tolerance.",
+            "The attack operates as an internalized sandwich extraction that bypasses public mempool searchers. Because decentralized exchange aggregators enforce minimum output bounds globally across the cumulative swap rather than per route leg, a venue routing five percent of an order can expropriate the slippage margin created by the remaining ninety-five percent."
+          ],
+          "expanded": [
+            "Proprietary automated market makers utilize dynamic price screening to update quotes offchain and counter adverse selection, but this architectural latitude enables an exploit known as split-route slippage extraction. By publishing spoofed pricing during client simulation, venues capture minority legs from smart order routers and subsequently degrade execution rates onchain, effectively stealing execution surplus generated by independent passive liquidity pools.",
+            "The empirical investigation audited the routing contracts and simulation environments of six major decentralized exchange aggregator families across Ethereum and Solana. The authors benchmarked simulated quotes against transaction execution logs on Ethereum mainnet and Base, validating systemic discrepancies between pre-trade quotes and terminal settlement receipts.",
+            "Data confirms that smart order routers evaluate execution constraints exclusively through terminal balance assertions, checking aggregate token output against a single global floor. When a transaction splits across venues, a compromised or predatory leg can reduce its realized delivery to near zero, offset entirely by surplus execution on adjacent constant-product pools. Standard venue performance metrics, including markouts, structurally fail to differentiate legitimate inventory protection from calculated extraction.",
+            "This dynamic inverts traditional market making incentives: venues quoting below marginal cost prioritize small fractional allocations over total order capture. Winning five to ten percent of a routing split allows a malicious venue to capture the user slippage allocated to the total capital volume, maximizing capital extraction while minimizing counterparty inventory risk.",
+            "The findings invalidate the security model of current split-route optimization across automated market makers. Neutralizing this vector requires decentralized exchange aggregators to discard global settlement assertions and enforce deterministic, per-leg minimum output parameters hardcoded to the initial simulation, neutralizing cross-venue surplus capture at the cost of marginally higher contract execution gas."
+          ]
+        },
+        {
+          "id": "arxiv:2612.47039v1",
+          "headline": "Bounded Oscillatory State Space Models Stabilize Microstructure Forecasting",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Anubhav Pandey",
+          "url": "https://arxiv.org/abs/2612.47039v1",
+          "motif": "pendulum engraving",
+          "brief": [
+            "TickSSM 4 introduces a continuous-time state space architecture designed for high-frequency limit order book forecasting across irregular event streams. The system maps 10-level scale-invariant order book snapshots and delta streams into compact state vectors ranging from 11.4 to 72.0 kilobytes, bypassing the O(N) memory scaling of attention mechanisms. By constraining oscillatory hidden dynamics via bounded drives, the network prevents the numerical explosion common to recurrent and state space models applied to unseen asset distributions.",
+            "The architecture delivers out-of-sample alpha under live execution assumptions by integrating an execution-aware multi-horizon head and exact Log-HAR anchoring. In out-of-distribution crypto microstructure benchmarks, the model retained positive net-of-spread returns across multi-month horizons where established baselines, including gradient-boosted trees and deep convolutional recurrent networks, suffered catastrophic drawdowns."
+          ],
+          "expanded": [
+            "TickSSM 4 formalizes an O(1) state space alternative to Transformers and recurrent neural networks for multi-level limit order book microstructure modeling. Prior continuous-time state space formulations relied strictly on trade prints, ignoring multi-depth quote dynamics and generating unbounded hidden states when evaluated on out-of-sample instruments with differing volatility profiles. This model family, scaling from 178.6K parameters in its Nano tier to 1.43M in its Base configuration, embeds strict numerical guarantees into its state transition mechanics to enforce cross-asset stability.",
+            "The core engine utilizes a scale-invariant spatial encoder that ingests 10-level L2 depth alongside contemporaneous order book deltas. Hidden state transitions are driven by a zero-order hold formulation combining real exponential decay with two-dimensional damped rotary complex modes. A convex hyperbolic tangent drive mathematically restricts real modes to absolute values below 1.0 and complex mode norms below the square root of two, reducing peak hidden state norm on unseen assets by a factor of 10.1 from 9.63 to 0.96. The state sequence feeds a residual hybrid gated recurrent unit anchored to an exact Log-HAR autoregressive target, evaluated through fused FP32 Triton kernels that execute 21 to 52 times faster than native PyTorch sequential implementations.",
+            "Testing across 3.53 million near out-of-time events on unseen DOGE and XRP feeds showed the Base configuration generating +1,015.0 basis points in 60-second net-of-spread PnL, while the quantized Nano INT8 tier retained +992.1 bps. These figures contrast with a 74-feature LightGBM baseline at +670.8 bps, a matched DeepLOB-GRU model at +782.0 bps, and an earlier-generation TickSSM 3 baseline running at -554.7 bps. Under severe four-to-six-month distribution shifts spanning 8.37 million events on SUI and AVAX, all evaluated external baselines collapsed into losses between -398 and -813 bps, whereas TickSSM 4 Base INT8 preserved positive returns at +344.4 bps with a QLIKE loss of 0.210.",
+            "The results challenge the prevailing quantitative practice of retraining complex tree-based or Transformer ensembles per asset class. Because the rotary state space modes capture intrinsic oscillatory order flow rather than static feature-level correlations, the model demonstrates parameter-efficient generalization across assets with divergent liquidity structures. The inclusion of an execution-aware head ensures that predicted returns cross the spread rather than surviving solely as theoretical midpoint anomalies, addressing the historical discrepancy between backtested microstructure models and realized fill rates.",
+            "This architecture establishes that sub-megabyte continuous-time models can outperform overparameterized deep networks in high-frequency regimes when physical invariants like bounded energy and autoregressive priors are built directly into the continuous-time operator. By compressing state footprint to tens of kilobytes with zero sequence-length carry error, the framework enables continuous tick-by-tick real-time evaluation directly inside edge-deployed exchange gateway software without the memory degradation of traditional streaming inference stacks."
+          ]
+        },
+        {
+          "id": "arxiv:2612.47177v1",
+          "headline": "Linear Path Operators Solve Non Markovian Control Directly",
+          "domain": "AI",
+          "source": "arXiv math.OC",
+          "authors": "Anastasis Kratsios, Chong Liu, Giulia Livieri",
+          "url": "https://arxiv.org/abs/2612.47177v1",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Stochastic optimal control and continuous reinforcement learning traditionally require Markovian state assumptions solved via dynamic programming or Hamilton-Jacobi-Bellman equations. Kratsios, Liu, and Livieri eliminate this structural requirement by parameterizing controlled state trajectories as bounded linear operators over precomputed exogenous path features, including rough Volterra integral kernels and path signatures.",
+            "Under convex, coercive running and terminal costs, this linear-operator formulation converts stochastic trajectory selection into a globally convex optimization problem over control weights. Standard forward-backward splitting converges to epsilon-accuracy in O(1/epsilon) iterations\u2014accelerating to geometric convergence under strongly convex penalties\u2014entirely bypassing recursive value iteration, high-dimensional state lifts, and the curse of dimensionality."
+          ],
+          "expanded": [
+            "Continuous-time stochastic control typically forces physical and financial systems into Markovian stochastic differential equations to render dynamic programming tractable. When real-world systems exhibit long memory, non-Markovian delays, or rough volatility, Markovian state augmentation scales state dimensions exponentially, causing numerical breakdown. The authors discard state-transition recursion by formulating state trajectories directly as bounded linear operators acting on control processes that weight offline exogenous path features.",
+            "The operational architecture projects target trajectories onto closed subspaces of square-integrable progressively measurable processes on [0, T]. By selecting spanning feature dictionaries such as signature tensors or Volterra kernels whose nested operator ranges are dense in the target Hilbert space, the continuous-time control task reduces to optimizing control weights over linear representations. The method was validated on a flat linear-quadratic tracking problem with closed-form solutions and a signal-adaptive financial liquidation benchmark evaluated against approximate dynamic programming baselines.",
+            "Theoretical and numerical results demonstrate that on quadratic tracking problems initialized away from attainable targets, controlled diffusions constrained by drift-diffusion domination conditions incur a strictly positive optimality gap even under joint optimization of drift and diffusion parameters. The path-feature framework closes this gap entirely. For smooth convex objectives, exact forward-backward splitting achieves epsilon-objective accuracy within deterministic O(1/epsilon) steps, reaching linear convergence rates when regularized with a strongly convex penalty.",
+            "By linearizing the mapping from controls to trajectories, the formulation separates feature extraction from policy optimization. Features are evaluated offline along historical or simulated sample paths, after which the control coefficients are resolved using first-order proximal algorithms without sampling noise or policy gradient variance. This eliminates the stability hazards of deep reinforcement learning in continuous environments while permitting rigorous analytical gradients across arbitrary memory horizons.",
+            "This framework breaks the prevailing assumption that non-Markovian stochastic control requires deep neural approximations of infinite-dimensional Bellman equations. It enables real-time, deterministic optimization of optimal execution algorithms, algorithmic market making, and continuous industrial control systems under non-Markovian noise, delivering guaranteed convergence rates and verifiable error bounds without dynamic programming."
+          ]
+        },
+        {
+          "id": "hf:2612.47147",
+          "headline": "Direct pixel programming outperforms video diffusion models",
+          "domain": "AI",
+          "source": "arXiv / HF (19\u2191)",
+          "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang",
+          "url": "https://arxiv.org/abs/2612.47147",
+          "motif": "clockwork gear engraving",
+          "brief": [
+            "Video diffusion models frequently violate classical physics due to statistical frame hallucination, while hybrid simulation pipelines introduce geometric and trajectory distortions during asset conversion and downstream diffusion rendering. PixelWorld discards diffusion models, dedicated physics engines, and graphics pipelines entirely by prompting large language models to write standalone Python code that computes physical dynamics and outputs matrix-level raw RGB frames directly.",
+            "Benchmarked across nine physical and embodied generation suites, the system powered by GPT-6.3-Astra outperformed all diffusion and Blender-guided hybrid baselines on primary consistency metrics without requiring visual tokens, auxiliary training, or 3D engines. The paradigm converts physical world modeling from a probabilistic perceptual sampling problem into deterministic symbolic execution at lower compute costs than commercial video APIs."
+          ],
+          "expanded": [
+            "Contemporary video generation architectures optimize for distributional texture realism rather than underlying kinematic truth, yielding phantom forces, non-conserved momentum, and geometric collapse under physical constraints. Existing remedies decouple dynamics by generating intermediate 3D simulations in software like Blender before applying diffusion renderers, but this bridge introduces discretization errors in geometry and fails to prevent downstream diffusion stages from modifying simulated trajectories. PixelWorld formalizes physical video generation as direct pixel programming, tasking language models with generating self-contained code that computes mechanics and renders pixel matrices without external rendering layers.",
+            "The framework operates without fine-tuning or specialized weights. Given a task prompt, an LLM outputs standard Python scripts utilizing elementary array and imaging libraries such as NumPy and PIL to calculate discrete-time differential equations and assign RGB values directly to output arrays. The authors evaluated the setup across nine benchmark environments encompassing physical dynamics, embodied robotics, and visual reasoning tasks, testing 14 distinct LLM backbones against commercial diffusion endpoints and hybrid simulation baselines.",
+            "Driven by GPT-6.3-Astra, PixelWorld exceeded the performance of every evaluated diffusion and hybrid baseline across primary physical consistency and accuracy benchmarks. Controlled comparisons using GPT-6.2-Sol established that direct code execution consistently outperformed both standalone Blender simulations and Blender-guided diffusion workflows. Furthermore, GPT-6.3-Astra maintained its superiority over diffusion generators even when evaluated strictly in text-to-code modalities without conditioning on visual tokens, achieving this while reducing per-generation inference costs below those of major video generation APIs.",
+            "These empirical results demonstrate that symbolic reasoning and conservation laws are captured more robustly within an LLM's programmatic output space than within high-dimensional latent diffusion representations. Diffusion models approximate state trajectories via local pixel correlations, inherently prone to drift, whereas code execution guarantees that defined mathematical invariants remain strictly preserved across every generated frame. The bottleneck in physical generation shifts from visual perceptual tuning to the symbolic code-synthesis capacity of the underlying reasoning model.",
+            "PixelWorld removes the immediate necessity for complex rendering pipelines and differentiable simulators when generating synthetic physical data for robotics and reinforcement learning environments. However, the technique remains fundamentally bounded by an LLM's capacity to symbolically express high-entropy visual dynamics such as fluid turbulence, complex photorealistic lighting, and fine surface details without GPU shader pipelines. It confirms that frontier LLMs already function as latent physical engines whose dynamics can be rendered more faithfully through a standard Python interpreter than through generative diffusion decoders."
+          ]
+        },
+        {
+          "id": "hf:2612.32781",
+          "headline": "Predicting Geometric Deltas Matches Full World Model Planning",
+          "domain": "AI",
+          "source": "arXiv / HF (10\u2191)",
+          "authors": "Liang Yao, Fan Liu, Hongbo Lu",
+          "url": "https://arxiv.org/abs/2612.32781",
+          "motif": "brass calipers engraving",
+          "brief": [
+            "Conventional joint-embedding predictive architectures waste capacity by modeling static environmental features alongside dynamic variables. ChangeJEPA demonstrates that predicting low-dimensional geometric deltas\u2014specifically cumulative shifts in position, angle, and apparent scale\u2014is mathematically sufficient to recover optimal action selections without simulating comprehensive future states.",
+            "By compressing the prediction target to two to six scalars per horizon, ChangeJEPA achieves a 97.81 percent planning success rate across standard robotic benchmarks. When trained on only 10 percent of available trajectory data, the model retains a 95.69 percent success rate, establishing that planning performance scales with coordinate differential isolation rather than visual state fidelity."
+          ],
+          "expanded": [
+            "Predictive world models designed for robotic planning routinely allocate representational capacity to stationary or irrelevant visual structures. ChangeJEPA reframes model-based planning by proving that ranking candidate action trajectories relies strictly on relative geometric transitions rather than absolute future visual embeddings. By formulating decision-making as target delta matching within a low-dimensional manifold, the architecture removes latent state reconstruction overhead.",
+            "ChangeJEPA extracts cumulative changes in position, planar angle, and visual scale directly from RGB trajectory frames across benchmark environments including TwoRoom, PushT, Reacher, and Cube. During planning, the model computes the vector difference between current and target observations, ranking candidate action paths by how closely predicted shifts match that delta. The system eliminates visual decoders and high-dimensional latent alignment, operating strictly on two to six scalar predictions per horizon.",
+            "Across four core planning environments, ChangeJEPA reached a 97.81 percent aggregate task completion rate. Under strict data constraints, restricting training to 10 percent of standard trajectory sets preserved a 95.69 percent mean success rate. The reduction of prediction targets to low-order scalars yielded planning accuracy superior to high-capacity dense embedding models while circumventing representational collapse.",
+            "Restricting predictive capacity to spatial differentials mitigates the compound error accumulation that routinely degrades long-horizon rollout planning in dense world models. Because optimization occurs directly over measurable kinematic deltas, policy search avoids distractors in the visual background. Inference compute decreases in proportion to the dimensionality reduction, enabling high-frequency trajectory sampling on resource-constrained hardware.",
+            "The framework invalidates the premise that embodied agents must reconstruct or simulate dense visual environments to generalize across manipulation tasks. Demonstrating that low-dimensional spatial gradients contain the entire decision-relevant signal enables model-predictive visual control on microcontrollers and embedded robotic platforms previously limited to blind or reactive policies."
+          ]
+        },
+        {
+          "id": "hf:2612.46746",
+          "headline": "Decoupled Key Value Access Accelerates Agent Fine Tuning",
+          "domain": "AI",
+          "source": "arXiv / HF (12\u2191)",
+          "authors": "Zhiyi Hong, Shilin Li, Shoukun Han",
+          "url": "https://arxiv.org/abs/2612.46746",
+          "motif": "granite architectural section",
+          "brief": [
+            "Agent fine-tuning expends substantial compute processing inert tool outputs where only 9% to 15% of token positions generate supervisory loss. Shared-KV Transformer architectures permit upper layers to query lower-layer key-value states without executing dense forward and backward passes across unmasked environment context.",
+            "The LossSlice framework restricts upper-layer gradient propagation strictly to supervised token coordinates while reading global context from shared lower caches. This mechanism preserves exact parameter gradients, cutting agent fine-tuning time by up to 35% and accelerating online reinforcement learning updates without sequence truncation."
+          ],
+          "expanded": [
+            "Multi-turn agent trajectories are structurally asymmetric, pairing brief policy decisions with multi-kilobyte tool responses and environment returns. While task supervision concentrates on 9% to 15% of tokens in typical agent corpora, standard autodiff engines execute full forward and backward activations across the entire sequence at every layer, incurring severe compute overhead on inert prompt text.",
+            "LossSlice resolves this inefficiency by exploiting Shared-KV architectures, in which upper transformer layers directly read key-value caches generated by earlier layers. The framework maps dependency graphs backwards from supervised action tokens, calculates upper-layer updates exclusively for active coordinates, and distributes the non-uniform workload across accelerator clusters while executing single-window replays to stabilize recurrent states.",
+            "Empirical benchmarks demonstrate substantial wall-clock gains across diverse architectures. Applied to Gemma-4-E4B, LossSlice improved three-epoch fine-tuning throughput by 1.47x on search datasets and 1.37x on code generation relative to full backpropagation, while raising online GRPO policy update throughput by 1.20x. On DeepSeek-V4.1-Flash across 32K-token LoRA updates, training accelerated by 1.54x, with single-window cache replaying eliminating 94% of prediction divergence.",
+            "The operational alpha lies in uncoupling context ingestion costs from policy parameter optimization. Because update latency shifts from a function of total sequence length to a function of generated action length, reinforcement learning systems can ingest vast environment traces and multi-turn API logs without compressing context windows or downscaling training batch sizes.",
+            "This mechanism invalidates the assumption that deep Transformers must process homogeneous token lengths across all layer depths during supervised optimization. By showing that upper layers function effectively under sparse token updates over dense read-only key-value caches, the architecture enables highly looped Transformer designs that scale inference depth without incurring proportional training compute."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
