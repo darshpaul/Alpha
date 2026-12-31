@@ -6241,6 +6241,171 @@
           ]
         }
       ]
+    },
+    "12 31 26": {
+      "10AM": [
+        {
+          "id": "hf:2612.47164",
+          "headline": "Compact open model matches proprietary frontier robot reasoning",
+          "domain": "AI",
+          "source": "arXiv / HF (97\u2191)",
+          "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon",
+          "url": "https://arxiv.org/abs/2612.47164",
+          "motif": "mechanical automaton engraving",
+          "brief": [
+            "Open-weight vision-language models routinely fail at multi-step robotic manipulation requiring temporal memory and dynamic reasoning, posting success rates between 2.6% and 18.5% on RoboMME while proprietary models reach 92.1%. WoRV-0, a 9-billion-parameter open-weight model trained entirely in simulation, closes this capability gap by achieving 93.1% task success using unified text tokens for perception, internal state recall, and actuation.",
+            "The architecture operates on Adaptive Keypose, a text-based action syntax that encodes motion trajectories alongside explicit instructions on when to pause and request visual feedback. Supervised on 26,000 synthetic demonstrations that log intermediate memory traces and causal reasoning steps, the model converges in 401 H200 GPU-hours, eliminating physical teleoperation dependencies while reducing per-episode inference runtime by a factor of 84 compared to existing modular frameworks."
+          ],
+          "expanded": [
+            "Long-horizon robotic manipulation requires tracking environmental state changes across visual occlusions and inferring physical rules from action outcomes. While proprietary multimodal systems such as GPT-6 Astra achieve 92.1% success on benchmark suites like RoboMME through zero-shot reasoning, open-weight robotic foundation models fail systematically, scoring between 2.6% and 18.5%. WoRV-0 demonstrates that complex reasoning and temporal memory can be distilled into a compact 9B-parameter model exclusively through synthetic demonstrations, reaching 93.1% benchmark success without human teleoperation data.",
+            "The training pipeline relies on a simulation data engine that bypasses the latency and cost of physical hardware collection. The engine generated 26,000 demonstrations where an expert policy recorded visual states, active working memory, and intermediate decision rules prior to executing commands. Physical execution is mediated by Adaptive Keypose, an action abstraction that outputs movement targets and dynamic feedback triggers in text, allowing the network to regulate visual polling based on operational uncertainty rather than maintaining fixed-rate control loops.",
+            "A single WoRV-0 checkpoint was trained in 401 H200 GPU-hours. In empirical evaluations, it achieved 93.1% success on RoboMME, scored 33.8 on the Mind2Act World Clean validation split, and reached 71.5% success on LIBERO-PRO. Compared directly to PEAR, an existing state-of-the-art framework for robotic reasoning and action, WoRV-0 required 1/82 of the robot-specific training GPU-hours and decreased model execution time per LIBERO-PRO episode by 1/84.",
+            "The efficiency gains indicate that robotic memory and trajectory generation do not require decoupled architectures, external memory graphs, or low-level diffusion heads. By casting spatial memory retrieval, logical deduction, and spatial waypoints into standard autoregressive tokens, the model unifies task planning and control within a single transformer context window. Synthetic generation of intermediate thought traces proves sufficient to transfer causal reasoning to control tasks, marginalizing the value of unannotated real-world teleoperation trajectories.",
+            "WoRV-0 challenges the standard robotics paradigm that separates high-level vision-language planners from high-frequency visuomotor control policies. It enables edge-class robotic platforms to execute non-Markovian manipulation tasks locally within a 9B parameter memory footprint. Robot developers can discard rigid, high-bandwidth visual streaming loops in favor of asynchronous, query-on-demand inference, reducing both power draw and hardware compute overhead by nearly two orders of magnitude."
+          ]
+        },
+        {
+          "id": "federal register:b18b74e600",
+          "headline": "Treasury Sets State Equivalency Standards Under GENIUS Act",
+          "domain": "Finance",
+          "source": "Federal Register",
+          "authors": "Treasury Department",
+          "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+          "motif": "measured brass weights",
+          "brief": [
+            "The U.S. Department of the Treasury finalized administrative rules under Section 4(c) of the GENIUS Act, codifying the baseline criteria required for state-level stablecoin oversight regimes to qualify as substantially similar to the federal standard. The rule preserves the dual-banking model for payment stablecoins by establishing federal equivalency tests across capital adequacy, reserve quality, par-value redemption guarantees, and ongoing supervisory examination depth.",
+            "Section 3 activates an immediate 12-month transitional safe harbor for incumbent state-licensed issuers, averting market dislocation while state regulators complete the formal certification process. State jurisdictions that fail to match federal reserve liquidity rules and audit standards face federal preemption, forcing state-supervised issuers to transition to federal bank oversight, restructure reserve allocations, or liquidate circulation."
+          ],
+          "expanded": [
+            "The Department of the Treasury has finalized the operational framework under Section 4(c) of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act, codifying formal principles to determine whether state-level payment stablecoin regulatory regimes match federal standards. The rule defines the precise boundaries of preemption, permitting compliant state-chartered non-bank and depository institutions to issue payment stablecoins without requiring a direct federal charter, provided their home state oversight meets federal equivalence.",
+            "Treasury evaluates state regulatory architectures across five quantitative and operational pillars: minimum capital and liquidity ratios, segregated 1:1 reserve requirements limited strictly to high-quality liquid assets, daily redemption mandates at par value, structural separation from commercial lending and proprietary trading, and direct continuous examination powers. Certification requires state agencies to provide evidence that their statutory enforcement mechanisms and reporting cadences match the federal prudential floor established for national banks.",
+            "The rule operationalizes Section 3 of the Act by instituting a definitive 12-month transitional safe harbor for existing state-licensed stablecoin issuers. Eligible entities holding valid state approvals prior to rule enactment are insulated from federal non-compliance penalties for up to 365 days while their respective state supervisors undergo the formal substantial similarity certification. If a state fails to apply for or achieve certification before the statutory deadline expires, issuers chartered under that jurisdiction immediately lose safe harbor protection and face federal enforcement or forced balance-sheet runoff.",
+            "Second-order effects will heavily favor institutional incumbents operating under established, rigorous state regimes like the New York Department of Financial Services (NYDFS), while severely penalizing issuers operating in states with relaxed capital or reserve transparency mandates. The transitional window prevents immediate liquidity shocks in the secondary markets for the two largest dollar-pegged tokens, maintaining steady non-bank demand for short-duration U.S. Treasury bills and overnight reverse repurchase agreements across the 12-month window.",
+            "The final rule permanently eliminates regulatory arbitrage between competing state jurisdictions by shutting down the issuance of under-collateralized, fractional, or yield-bearing tokens under permissive local exemptions. Simultaneously, it clears the path for tier-one institutional clearinghouses and payment networks to integrate certified state-issued stablecoins into commercial settlement systems, removing historical legal ambiguity concerning multi-state operations and counterparty insolvency risks."
+          ]
+        },
+        {
+          "id": "hf:2612.48479",
+          "headline": "Recursive diffusion transformers scale depth without expanding parameters",
+          "domain": "AI",
+          "source": "arXiv / HF (18\u2191)",
+          "authors": "Hojung Jung, Youngrok Park, Sihyun Yu",
+          "url": "https://arxiv.org/abs/2612.48479",
+          "motif": "labyrinth copperplate engraving",
+          "brief": [
+            "Diffusion models have historically scaled compute either by increasing external denoising steps, which rapidly encounters diminishing returns, or by widening denoiser networks, which multiplies parameter count and memory bandwidth requirements. Recursive Diffusion Transformer (R-DiT) breaks this tradeoff by recycling hidden representations through shared transformer blocks within each denoising step, scaling computational depth without altering static parameter footprints.",
+            "The mechanism relies on recursion modulation, which conditions shared weights simultaneously on global diffusion time and the local recursion index to prevent representation collapse. Paired with time-adaptive recursion that dynamically concentrates compute iterations on high-entropy segments of the denoising trajectory, R-DiT matches or exceeds standard Diffusion Transformer performance while reducing unique block counts to low single digits."
+          ],
+          "expanded": [
+            "Recursive Diffusion Transformers introduce intra-step recursion as an orthogonal compute-scaling axis for continuous generative models. Standard diffusion scaling laws bind depth directly to unique layer allocation, forcing models into high parameter regimes that saturate hardware memory capacity during training and inference. R-DiT decouples parameter volume from floating-point operations by executing identical transformer weights iteratively across recursive hidden states.",
+            "The framework implements two primary architectural mechanisms: recursion modulation and time-adaptive recursion scheduling. Recursion modulation projects combined embeddings of diffusion time and intra-step recursion time into layer-wise scale and shift parameters, enabling single transformer blocks to distinguish between successive iterative passes. Time-adaptive recursion reallocates a fixed inference budget non-uniformly across the sampling schedule, assigning higher recursion depths to intermediate phases where noise-to-signal transitions require the most computational capacity.",
+            "Empirical benchmarks demonstrate steep parameter compression. On ImageNet 256x256, an R-DiT comprising a single transformer block achieves a Fr\u00e9chet Inception Distance of 2.25, while a three-block configuration records an FID of 1.65. In multimodal text-to-image synthesis, scaling recursive depth within a single transformer block raises the GenEval score from 13.46 to 81.12. Identical structural gains transfer to continuous language generation and molecular structure diffusion benchmarks.",
+            "The primary structural implication is the transformation of the operational arithmetic intensity profile in diffusion inference. By executing multiple mathematical passes over static, cached weights, R-DiT dramatically raises operational intensity, converting memory-bound memory-bandwidth workloads into compute-bound register workloads. This significantly reduces high-bandwidth memory bus traffic and makes high-resolution generation viable on severely memory-constrained edge hardware.",
+            "The architecture invalidates the convention that expressive generative modeling requires sequentially layered parameter divergence. It enables single-block multi-gigawatt compute runs, facilitates micro-footprint edge synthesis, and reframes diffusion model search around optimal recursion scheduling rather than parameter count expansion."
+          ]
+        },
+        {
+          "id": "hf:2612.48731",
+          "headline": "Simulation code generation grounds multimodal physical reasoning",
+          "domain": "AI",
+          "source": "arXiv / HF (13\u2191)",
+          "authors": "Hongcheng Gao, Zelin Zheng, Alex Zhou",
+          "url": "https://arxiv.org/abs/2612.48731",
+          "motif": "clockwork mechanism engraving",
+          "brief": [
+            "Multimodal models fail to ground physical reasoning when trained purely on text question-answering or embodiment-specific robotics data. VisionCoder bypasses both bottlenecks by training a frozen-vision base model to reconstruct interactive 3D objects from video directly as executable physics simulation programs, verifying spatial layout, kinematic constraints, and material dynamics through simulation feedback without reference code or trajectory demonstrations.",
+            "By optimizing programmatic reconstruction against simulator execution via self-bootstrapped supervised fine-tuning and agentic reinforcement learning across 6,311 synthetic assets, the architecture transfers zero-shot to downstream manipulation and spatial evaluation benchmarks, reducing robot policy inference token overhead by up to 43 percent while simultaneously improving task execution success rates."
+          ],
+          "expanded": [
+            "Physical understanding in multimodal foundation models remains fractured between static visual question answering, which lacks interactive physical grounding, and robotic imitation learning, which couples spatial priors to narrow physical embodiments and environments. VisionCoder demonstrates that compiling video demonstrations into executable simulation code resolves this divergence, allowing standard physics engines to serve as scalable, non-embodied ground-truth verifiers for 3D spatial hierarchy, material dynamics, and kinematic feasibility.",
+            "Built on Qwen4-35B-A3B with frozen vision encoders and projection layers, the system trains on VisionCoder-Sim, a dataset containing 6,311 interactive digital assets spanning 1,309 object categories. Training executes in two stages: self-bootstrapped supervised fine-tuning to establish code structure syntax, followed by agentic reinforcement learning. The reward function evaluates compiled simulator states against source video across geometric fidelity, rendering match, and collision-free physical stability without requiring human annotations or expert demonstrations.",
+            "Despite training strictly on single-object code generation, the model transfers zero-shot across three distinct evaluation domains. On 3DHarnessBench, VisionCoder decreases Chamfer distance error by 37 percent while increasing visual fidelity to a 0.922 SigLIP2 metric. On spatial comprehension benchmarks, it yields a 3.4 percentage-point gain on VSI-Bench and a 2.5 percentage-point increase on MMSI-Bench. In robotic manipulation settings across RoboTwin 2.0, RoboDojo, and RoboCasa365, task success rates improve by up to 5.2 points alongside a 43 percent reduction in generated reasoning tokens.",
+            "Decoupling physical intuition from robotic actuation trajectories alters the unit economics of embodied data collection. General physical comprehension no longer requires thousands of teleoperated robot hours or dedicated hardware setups. Because simulation code serves as the representational medium, any standard rigid-body or soft-body physics engine can act as a deterministic programmatic verifier, converting standard 3D asset libraries into self-correcting cognitive supervisors for multimodal model weights.",
+            "This paradigm undermines the prevailing assumption that embodied manipulation requires end-to-end policy supervision on domain-specific robotic demonstrations. It enables a pipeline where multimodal models internalize real-world mechanics as algorithmic primitives, producing systems that interpret spatial boundaries and affordances with lower computational overhead. The significant reduction in runtime reasoning tokens confirms that code generation internalizes physical causality far more efficiently than unstructured natural-language chain-of-thought traces."
+          ]
+        },
+        {
+          "id": "hf:2612.48821",
+          "headline": "Dual speed architecture enables real time computer agents",
+          "domain": "AI",
+          "source": "arXiv / HF (44\u2191)",
+          "authors": "Yuhan Guo, Pengfei Wang, Qiankun Shi",
+          "url": "https://arxiv.org/abs/2612.48821",
+          "motif": "engraved clockwork mechanism",
+          "brief": [
+            "Vision-language models executing computer control tasks suffer structural latency penalties from decoding autoregressive reasoning traces prior to issuing interface actions. The SkyCUA framework addresses this bottleneck through a dual-speed architecture that maps visual inputs to direct execution commands via a single forward pass, retaining explicit reasoning capabilities on a shared frozen backbone.",
+            "The system couples learned thinking slots with structured output heads and distills the pre-action hidden states of a slow teacher into the fast action head, bypassing tokenized rationale generation during standard actions. Ambiguous states trigger dynamic routing back to the deliberate model, which resolves execution hurdles and caches brief action plans to guide subsequent fast-path predictions across desktop, web, and mobile environments."
+          ],
+          "expanded": [
+            "Computer-use agents powered by large multimodal models routinely fail in interactive and temporal operational environments due to the latency imposed by chain-of-thought decoding before every UI event. SkyCUA resolves this structural latency by decoupling tactical execution from strategic deliberation on a shared, frozen vision-language backbone, achieving immediate single-step action execution without discarding long-horizon reasoning.",
+            "The fast-path branch replaces token generation with learned thinking slots and structured prediction heads engineered to emit spatial coordinates and action primitives in one forward pass. Supervised alignment is achieved via hidden-state distillation: the internal latent activations of a slow deliberate teacher are mapped directly into the fast branch action slot, transferring spatial and contextual priors without generating explicit textual rationales.",
+            "When deployed across desktop, mobile web, and gaming benchmarks, the dual-speed configuration eliminates the inference overhead of autoregressive token generation for standard steps, reducing overall interaction latency. By circumventing token drift on routine UI elements while falling back on the frozen deliberate teacher during edge-case visual transitions, the model surpasses native chain-of-thought baselines in absolute task completion rates.",
+            "Fast-slow dynamic routing bifurcates agent cognitive load into distinct asynchronous tiers. Strategic chain-of-thought calculation is reserved solely for high-entropy states, which produce condensed, downstream plans consumed by subsequent fast steps; this operational dynamic minimizes context window consumption, lowers inference compute costs, and prevents the compounding error rates endemic to persistent unconstrained reasoning loops.",
+            "The architecture breaks the assumption that real-time reactivity requires dedicated small models operating independently of foundational multimodal systems. By demonstrating that latent distillation can compress explicit deliberation into non-autoregressive output heads, the method enables deployment into latency-critical surfaces including competitive gaming, live system administration, and dynamic web interfaces where delayed actions invalidate agent state."
+          ]
+        },
+        {
+          "id": "hf:2612.48085",
+          "headline": "Public human video trains causal robot action models",
+          "domain": "AI",
+          "source": "arXiv / HF (8\u2191)",
+          "authors": "Guanjie Chen, Runjia Qian, Zile Wang",
+          "url": "https://arxiv.org/abs/2612.48085",
+          "motif": "clockwork mechanism engraving",
+          "brief": [
+            "Training generalist robot manipulation policies no longer requires proprietary teleoperation fleets. WeaveWAM demonstrates that a 31-billion-parameter causal world action model pre-trained entirely on publicly accessible human, handheld, and robot video achieves state-of-the-art dual-arm manipulation performance.",
+            "The system couples a sparse visual backbone to an action expert via asymmetric block-causal attention, separating visual goal synthesis from action-conditioned dynamics. This decoupling allows sparse visual targets to guide high-frequency action loops without video generation latency, sustaining control frequencies up to 50.0 actions per second on consumer hardware under W4A16 quantization."
+          ],
+          "expanded": [
+            "WeaveWAM reframes generalist physical intelligence by shifting the manipulation bottleneck from hardware teleoperation to curated open-access egocentric video. By combining a 31-billion-parameter causal transformer with asymmetric block-causal attention, the architecture converts unstructured human movements and heterogeneous robotic logs into coordinated closed-loop end-effector trajectories.",
+            "The data curation engine processes over 60,000 hours of public egocentric video across four stages, applying camera-jump filtering, 3D hand-camera reconstruction, and vision-language-audited anti-hindsight captions with radial tanh PRoPE positional encoding. Hand-to-gripper bridges and kinematic filtering unify raw human hand poses and fragmented robot teleoperation logs into normalized coordinate frames, while noisy goal dropout trains the policy to withstand imperfect intermediate targets.",
+            "In standardized evaluations, the model achieved a 96.37% success rate on RoboTwin 2.0, securing the highest score among tested baselines. On exploratory RoboDojo tasks, it reached 28.53% bare and 31.48% with minimal task harnesses. Physical hardware trials utilizing a single RTX 5090 GPU yielded 90.0% and 80.0% completion rates on real-world dual-arm tasks under W4A16 quantization, operating between 37.8 and 50.0 actions per second.",
+            "Decoupling visual world modeling from immediate kinematic execution removes the latency penalty typically imposed by video generation models in physical control. Because the architecture queries visual goals asynchronously while driving action heads synchronously, the marginal cost of compute scales with local control frequency rather than global video generation frames, shifting the technical moat from proprietary teleoperation hardware to automated video filtering pipelines.",
+            "The demonstration invalidates the thesis that embodied robotic agents require closed, fleet-scale teleoperation infrastructure for broad multi-task initialization. It enables consumer edge silicon to deploy 30-billion-parameter generalist policies locally, establishing open video corpuses as a sufficient base for physical manipulation without task-specific kinematic demonstration collections."
+          ]
+        },
+        {
+          "id": "arxiv:2612.47386v1",
+          "headline": "Hilbert spaces formalize complexity gains in return prediction",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Philipp Doersek",
+          "url": "https://arxiv.org/abs/2612.47386v1",
+          "motif": "geometric lattice engraving",
+          "brief": [
+            "Recent econometric literature asserts that model complexity monotonically increases predictive Sharpe ratios, but existing finite-dimensional proofs depend on artificial coefficient independence and scaling assumptions that fail to converge in probability under linear nesting. Formulating cross-sectional return prediction within an infinite-dimensional separable Hilbert space resolves these mathematical inconsistencies and restores asymptotic consistency to overparameterized models.",
+            "Applying Tikhonov regularization with a vanishing shrinkage parameter ensures that empirical ridge timing strategies converge in probability to the theoretical supremum of all linear timing strategies. Unlike previous formulations requiring fixed, non-vanishing penalties, the parameter count can outpace sample size at an arbitrary growth rate while preserving optimal performance under low signal-to-noise regimes."
+          ],
+          "expanded": [
+            "Recent literature on the virtue of complexity demonstrates that highly overparameterized predictive models, such as random Fourier feature regressions, yield consistently higher out-of-sample Sharpe ratios. However, the foundational proofs in Kelly, Malamud, and Zhou (2024) rely on a sequence of finite-dimensional models with stochastic coefficients independent of predictor signals. Introducing a natural linear nesting condition demonstrates that the systematic components of these finite-dimensional models fail to converge in probability, undermining the claim that they represent increasingly rich approximations of an underlying return model.",
+            "The structural defect is resolved by embedding the return-generating process into an infinite-dimensional separable Hilbert space consistent with reproducing kernel Hilbert space methods. Predictor signals are mapped to functional operators, and portfolio policy weights are estimated through kernel ridge regression under Tikhonov regularization. Theoretical behavior is evaluated analytically for Gaussian signals and extended asymptotically to general distributions under low signal-to-noise ratio market limits.",
+            "The infinite-dimensional formulation proves that the empirical Sharpe ratio of ridge-based timing strategies converges in probability to the exact supremum of Sharpe ratios accessible within the minimization space. This optimum requires the shrinkage parameter to decay toward zero sufficiently slowly as sample and parameter counts approach infinity. Crucially, the parameter dimension can scale arbitrarily quickly relative to sample size, contradicting prior requirements for non-vanishing shrinkage penalties in overparameterized regimes.",
+            "These findings indicate that the performance gains attributed to overparameterization are not artifacts of high-dimensional linear algebraic interpolation, but direct consequences of non-parametric functional approximation. The Sharpe ratio trajectory is governed by the spectral decay of the kernel covariance operator rather than the raw ratio of parameters to observations, establishing precise conditions under which machine learning policies outperform truncated factor representations.",
+            "The paper invalidates portfolio construction protocols that maintain static shrinkage penalties when scaling feature sets, showing that fixed regularization forces sub-optimal asymptotic capital allocation. It enables quantitative researchers to bypass inefficient, overparameterized random feature searches in favor of direct kernel ridge regression, guaranteeing theoretical maximum Sharpe ratios without the computational overhead of oversized parameter matrices."
+          ]
+        },
+        {
+          "id": "arxiv:2612.46849v1",
+          "headline": "Transient Noise Masks Persistent ETF Valuation Gaps",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "Alejandro Rodriguez Dominguez, Miquel Noguer i Alonso",
+          "url": "https://arxiv.org/abs/2612.46849v1",
+          "motif": "brass astrolabe engraving",
+          "brief": [
+            "Predictable mean-reversion in asset valuation gaps is routinely misinterpreted as evidence of rapid price correction. When pricing errors or asynchronous observations introduce transient noise, apparent predictability rises while concealing the true, slow dynamics of the underlying disequilibrium.",
+            "Formulating cross-asset valuation gaps as stationary Langevin diffusions reveals that transient noise artificially accelerates apparent correction speeds while suppressing observable probability circulation. Filtering across multi-horizon autocorrelation profiles isolates latent persistence, proving that authorized participant creation and redemption flows react exclusively to persistent fundamental gaps rather than headline price deviations."
+          ],
+          "expanded": [
+            "High statistical predictability in observed valuation gaps does not indicate efficient arbitrage. In imperfectly observed cross-asset systems, additive high-frequency transients inflate the apparent rate of mean reversion, producing an illusion of market efficiency while the structural economic disequilibrium decays far slower than headline metrics indicate.",
+            "The authors model valuation gaps as a vector stationary Langevin system, decomposing predictable kinetic energy into stationarity constraints, correction speed dispersion, and irreversible probability circulation. The theoretical framework is benchmarked against controlled synthetic diffusions and empirical daily exchange-traded fund premiums to net asset value, international fund cross-holdings, and foreign exchange parity bases.",
+            "Transient components account for nearly all daily variance in observed ETF premiums relative to net asset value. Additive noise leaves antisymmetric lagged covariance unaltered but contracts normalized circulation by the square of the signal share, causing apparent circulation to vanish at sampling intervals equal to half-rotation periods. Multi-horizon state-space filtering confirms that authorized participant creation and redemption volume tracks the latent persistent gap exclusively, entirely ignoring the transient noise driven by international market closing asynchrony.",
+            "Single-lag econometric models, including standard vector autoregressions and Ornstein-Uhlenbeck calibrations, systematically overstate arbitrage capacity by conflating time-zone settlement lags with genuine mean-reverting alpha. Observed circulation among cross-currency bases and international funds registers as statistically negligible precisely because high-frequency observational noise masks the underlying latent rotational drift between assets.",
+            "The findings invalidate high-frequency statistical arbitrage strategies that size balance-sheet commitments using single-period autocorrelation metrics. Conversely, multi-horizon state-space decomposition enables liquidity providers and structural arbitrageurs to filter out non-synchronous trading frictions, isolating true fundamental inventory imbalances and realigning capital deployment with genuine correction horizons."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
