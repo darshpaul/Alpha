@@ -6405,7 +6405,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "nber:c84560540b",
+          "headline": "Production Network Concentration Reshapes Capital And Wealth",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36186#fromrss",
+          "motif": "iron gear engraving",
+          "brief": [
+            "Production networks function as risk-allocation engines where input-output structures dictate entrepreneurial profit dispersion, breaking classical static neutrality under incomplete financial markets. Network architecture directly governs uninsurable idiosyncratic earnings risk, altering aggregate capital formation independently of aggregate gross output.",
+            "Channeling intermediate purchases through concentrated supplier nodes increases average individual income variance by 22 percent in baseline symmetric models. When calibrated to the United States production matrix, structural supplier concentration contracts the total aggregate capital stock by 38 percent through unhedged risk exposure and general equilibrium feedbacks."
+          ],
+          "expanded": [
+            "Input-output linkages operate as systemic risk-allocation mechanisms that determine how microeconomic sector shocks distribute profits across entrepreneurs. Under incomplete financial markets, production network topology dictates the variance of uninsurable business income, triggering precautionary capital accumulation patterns that generate dynamic macroeconomic non-neutrality even when static aggregate income remains completely invariant across states.",
+            "The analytical framework integrates intermediate production networks into an incomplete-markets dynamic economy populated by borrowing-constrained entrepreneurs who reinvest sector-specific profits. Sectoral input-output linkages govern the propagation of relative price shocks and profit distributions, permitting comparison between stylized symmetric economies and an empirical calibration fitted to United States input-output accounts and firm-level wealth dynamics.",
+            "In a baseline model with three symmetric sectors, routing intermediate inputs through a single common upstream supplier increases individual income variance by 22 percent and widens wealth inequality, with negligible effects on total capital. Applying identical concentration mechanics to the empirical United States input-output topology induces an asymmetric general equilibrium contraction, reducing total capital by 38 percent while narrowing net wealth inequality.",
+            "Network-induced profit volatility shifts precautionary saving thresholds non-linearly across the entrepreneurial distribution. High-risk upstream concentration drives capital reallocation away from productive enterprise investment toward low-return self-insurance buffers, depressing factor payments, shifting intermediate input prices across downstream chains, and mutating structural capital intensity across asymmetric economic sectors.",
+            "These findings invalidate standard macro-network models that assume input-output topologies affect only static total factor productivity without distorting dynamic capital accumulation. The framework enables policymakers to evaluate supply chain interventions, industrial subsidies, and reshoring mandates through their secondary macroprudential effects on private capital stock formation and wealth concentration."
+          ]
+        },
+        {
+          "id": "arxiv:2612.48485v1",
+          "headline": "Chip Makers Steer Compute Allocations Using Lease Guarantees",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Mengyuan Lu, Fasheng Xu",
+          "url": "https://arxiv.org/abs/2612.48485v1",
+          "motif": "mercantile ledger engraving",
+          "brief": [
+            "Hardware monopolists facing fixed allocation rules use datacenter lease guarantees rather than price adjustments to control downstream supply distribution. By underwriting default risk for power and colocation space, a chip supplier reduces real estate overhead for chosen compute providers, driving targeted order inflation under proportional rationing mechanisms.",
+            "The strategy selectively favors financially fragile operators whose wide credit spreads yield larger order expansions per dollar of guarantee. At intermediate hardware margins, backstopping physical site leases delivers higher supplier profit than price discounts, which suffer from heavy order-to-delivery dilution under severe capacity constraints."
+          ],
+          "expanded": [
+            "An upstream semiconductor supplier rationing fixed compute capacity can steer downstream distribution without altering wholesale prices or public allocation rules by issuing facility lease guarantees. When competing cloud infrastructure providers must contractually secure power and real estate before hardware delivery is verified, landlord credit terms dictate capital efficiency. Backstopping these commercial leases alters marginal bidding capacity and dictates who wins scarce units under proportional allocation.",
+            "The underlying analytical model evaluates two heterogeneous cloud providers operating under stochastic chip supply and capacity rationing. Providers exhibit asymmetric baseline credit risk, and data center landlords incorporate default probabilities directly into per-megawatt facility leases. The framework examines how credit enhancements, unit wholesale discounts, and supplier equity cross-holdings alter equilibrium order volumes, physical chip allocations, and total supply-chain rents.",
+            "The equilibrium demonstrates that suppliers maximize returns by selectively guaranteeing only the riskier, lower-margin cloud provider. Because credit spreads are wider for volatile operators, rent guarantees yield greater reductions in marginal input costs, triggering outsized order inflation that drives total component utilization. At intermediate hardware margins, this dynamic renders lease guarantees more effective than wholesale price cuts, which require steep concessions on delivered volume to achieve equivalent order expansion under rationing.",
+            "These credit interventions systematically distort allocative efficiency, frequently reducing the combined profit of the supplier and cloud operators. Scarce physical processors are diverted away from resilient, higher-surplus platforms toward undercapitalized neoclouds that generate lower pre-rent value. Furthermore, when suppliers hold minority equity stakes, they withhold debt backstops from unowned competitors, accepting lower gross volume to funnel hardware directly to balance-sheet affiliates.",
+            "The mechanism enables dominant component suppliers to bypass antitrust scrutiny and stated neutral rationing policies via third-party commercial real estate commitments. By substituting direct financing with distributed landlord credit guarantees, upstream vendors artificially sustain capital-constrained infrastructure proxies, dictating the operational topology of AI infrastructure while shifting credit risk off balance sheet."
+          ]
+        },
+        {
+          "id": "hf:2612.46057",
+          "headline": "Native omnimodal architecture eliminates separate sensory encoders",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Ningning Wang, Zhiyuan Han, Wenwen Tong",
+          "url": "https://arxiv.org/abs/2612.46057",
+          "motif": "dissected ear engraving",
+          "brief": [
+            "Multimodal foundation models routinely depend on isolated, pre-trained audio and vision encoders patched into language models, inducing semantic bottlenecks and temporal misalignment. NEO-Omni discards external encoders in favor of a unified architecture where raw audio, visual, and textual tokens interact directly within a single dense transformer backbone.",
+            "By chronologically interleaving audio and visual tokens and aligning them across a continuous timeline via Native RoPE, cross-modal synchronization emerges organically within self-attention layers. Trained from scratch on 81 billion multimodal tokens across a three-stage curriculum, the 9B model outperforms Gemma-4-12B Unified by an average of 9.58 points across 10 audio and audio-visual benchmarks."
+          ],
+          "expanded": [
+            "Modular multimodal systems rely on specialized frozen encoders, such as Whisper or CLIP, to translate sensory inputs into text-aligned embeddings. This paradigm fractures latency profiles and discards granular cross-modal timing cues. NEO-Omni establishes that an encoder-free transformer backbone can develop native auditory and visual perception simultaneously, processing heterogeneous sensory tokens within an undivided representation space.",
+            "The model architecture maps audio patches, video frames, and text tokens into a shared token sequence without discrete modality sub-networks. Modality streams are interleaved sequentially by timestamp and positioned using an extended Native Rotary Position Embedding (Native RoPE) framework that enforces unified temporal indexing. Auditory competence is cultivated via an 81-billion-token curriculum divided into speech-text grounding, environmental sound comprehension, and joint audio-visual temporal reasoning.",
+            "Benchmarked at 2B and 9B parameters, NEO-Omni exhibits superior parameter efficiency over encoder-free baselines. NEO-Omni-9B outperforms the 12B Gemma-4 Unified model across all 10 evaluated audio and audio-video suites, maintaining an average performance advantage of 9.58 points. The 2B variant surpasses the 12B Gemma model on eight of the ten evaluations, including all six joint audio-video benchmarks, while equaling dense, encoder-reliant models of comparable size.",
+            "The operational footprint of multimodal serving collapses when external sensory encoders are eliminated. Conventional production pipelines face complex orchestration challenges, variable tensor shapes, and divergent quantization constraints across separate vision and acoustic models. A single native backbone unifies memory allocation into standard key-value cache operations, shifting the inference bottleneck strictly to sequence length management and raw token throughput.",
+            "This architecture undermines the standard development lifecycle that treats audio and vision as upstream pre-processing tasks for language models. Demonstrating that comprehensive auditory perception can be bootstrapped on just 81 billion tokens invalidates the necessity of dedicated sensory pre-training pipelines, clearing a path toward natively continuous, low-latency streaming architectures that consume raw multi-sensory inputs natively."
+          ]
+        },
+        {
+          "id": "arxiv:2612.47607v1",
+          "headline": "Technology Monopolies Create Artificial Scarcity To Manipulate Wages",
+          "domain": "Econ",
+          "source": "arXiv econ.TH",
+          "authors": "Yingkai Li, Kai Hao Yang",
+          "url": "https://arxiv.org/abs/2612.47607v1",
+          "motif": "iron weighing scale",
+          "brief": [
+            "An upstream monopolist licensing production technology to heterogeneous downstream firms maximizes revenue by deliberately restricting capacity through stochastic pricing and administrative rationing. When downstream firms procure inputs in competitive markets, technology access shifts aggregate factor demand. The licensor internalizes these downstream general equilibrium price shifts, generating artificial scarcity that extends far beyond standard monopoly exclusion.",
+            "Optimal extraction across n competitive input markets requires a randomized lottery of at most n plus one posted prices. By rationing willing downstream buyers, the technology monopolist actively manipulates equilibrium factor prices to protect licensee profit margins: marking up wages when technology substitutes for labor, marking them down when complementary, and structurally inverting standard policy interventions such as minimum wage mandates."
+          ],
+          "expanded": [
+            "Theoretical analysis of upstream intellectual property and technology monopolists shows that revenue maximization systematically engineers artificial scarcity across downstream factor markets. Downstream licensees procure complementary or substitutable inputs, such as labor, in competitive markets. Because technology deployment shifts aggregate input demand and factor prices, the seller restricts adoption not merely to harvest downstream surplus, but to steer general equilibrium input costs in favor of its revenue base.",
+            "The authors formulate a mechanism design framework wherein a single technology proprietor contracts with a continuum of downstream firms possessing private productivity types, subject to general equilibrium clearing across n competitive factor markets. The seller's optimization reduces to a constrained distribution problem over allocations, solved via linear programming and convex duality to establish exact upper bounds on the extreme points of optimal licensing mechanisms.",
+            "Across an economy with n endogenous factor prices, the revenue-maximizing contract is fully characterized by a mixture of at most n plus one posted prices. This mechanism introduces strict rationing of firms willing to pay the licensing fee. When labor is the primary variable input, artificial scarcity buffers the labor market: relative to competitive licensing, equilibrium wages are marked up if the technology substitutes for labor and marked down if it complements labor.",
+            "Strategic manipulation of factor prices reverses core comparative statics in industrial organization. Upstream technology market power can invert the directional wage effects of statutory minimum wages, neutralize the output gains of exogenous technological improvements, and cause downstream firm entry to suppress total aggregate output by triggering steeper rationing thresholds from the technology monopolist.",
+            "The findings dismantle the antitrust premise that non-rival digital goods, algorithms, and intellectual property are constrained only by standard Cournot price markups. The model proves that platform monopolists and foundational technology licensors function as de facto central planners across downstream labor and capital markets, weaponizing supply bottlenecks to manage factor price elasticities."
+          ]
+        },
+        {
+          "id": "nber:11ec86dce3",
+          "headline": "Subjective Risk Covariance Drives Sophisticated Household Portfolios",
+          "domain": "Finance",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36176#fromrss",
+          "motif": "brass balance engraving",
+          "brief": [
+            "Canonical consumption-based portfolio theory requires agents to allocate assets based on expected returns, return variance, and the covariance between asset returns and personal consumption growth. Direct elicitation across 10,485 U.S. households demonstrates that this subjective covariance is fundamentally idiosyncratic, largely uncorrelated with demographics or macroeconomic forecasts, and entirely ignored by the general population.",
+            "Theoretical portfolio mechanics function exclusively within the subset of financially sophisticated households. Among this group, deposit shares scale positively with expected deposit rates, drop with return variance, and contract with consumption covariance, yielding structural risk aversion estimates aligned with institutional literature. In contrast, non-sophisticated household capital allocations correlate strictly with general consumer sentiment rather than probabilistic expectations."
+          ],
+          "expanded": [
+            "Modern portfolio theory assumes capital allocation is governed by the joint distribution of asset yields and marginal utility, specifically the covariance between asset returns and future consumption. Directly measuring these subjective joint distributions reveals that aggregate household portfolio decisions diverge sharply from theoretical benchmarks because standard covariance-driven optimization is confined entirely to a financially literate minority.",
+            "The dataset derives from a specialized module administered to 10,485 U.S. households within the Nielsen Homescan panel. Respondents generated subjective bivariate probability grids over their personal spending growth and prospective 12-month bank deposit yields, coupled with hypothetical and realized asset allocations across cash deposits, public equities, and debt. The survey framework systematically isolated risk perceptions from demographic variation, regional macro indicators, and verified financial literacy scores.",
+            "Household beliefs regarding deposit-consumption covariance average near zero but exhibit massive horizontal dispersion that cannot be explained by income, education, or macroeconomic expectations. In pooled regressions, deposit shares display no statistically significant relationship with subjective return moments. When stratified by financial literacy, sophisticated agents display textbook optimization: deposit allocations rise with expected yields and decline with both return variance and consumption covariance, producing an implied coefficient of relative risk aversion matching standard macro-finance calibrations.",
+            "The empirical decoupling of subjective covariance from observable macroeconomic fundamentals reveals that retail capital supply cannot be modeled through representative-agent frameworks informed by objective macro aggregates. For the broader public, deposit flows are dictated by heuristic sentiment indices rather than calculated moments. This dynamic insulates retail deposit markets from theoretical asset pricing shifts and dampens interest rate pass-through across consumer banking balances.",
+            "These findings break structural estimation routines that infer household preference parameters from unconditioned portfolio choice data without accounting for cognitive filtering. Conversely, they enable dual-track macro models that segment aggregate liquidity into a baseline pool of sentiment-driven retail deposits and a marginal tier of sophisticated capital, formalizing the microeconomic foundation behind persistent deposit stickiness and non-neutral monetary transmission."
+          ]
+        },
+        {
+          "id": "nber:d56938011d",
+          "headline": "Financial deregulation triggers credit booms and systemic crises",
+          "domain": "Finance",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36187#fromrss",
+          "motif": "shattered classical column",
+          "brief": [
+            "Financial deregulation that directly lifts credit-supply constraints creates an immediate, debt-fueled expansion in real economic activity that reliably deteriorates into elevated medium-term systemic crisis risk. Across 18 advanced economies in the post-WWII era, policy interventions expanding bank lending capacity induce classic boom-bust dynamics, whereas reforms targeting other regulatory margins fail to produce comparable macro-financial volatility.",
+            "The underlying mechanism operates via an outward shift in bank credit supply channeled primarily into non-tradable sectors and real estate, characterized by surging private debt volumes absent any upward pressure on real interest rates. Because output gains in non-tradable industries are transitory while debt liabilities persist, the resulting balance-sheet fragility leaves economies vulnerable to severe contractions, rendering aggregate welfare gains contingent on unrealistically low levels of risk aversion."
+          ],
+          "expanded": [
+            "Deregulating banking credit supply generates an asymmetric boom-bust trajectory defined by an initial surge in domestic output followed by heightened medium-term financial fragility. The macroeconomic expansion is driven strictly by supply-side regulatory relief rather than fundamental total factor productivity gains or endogenous credit demand shifts, permanently altering private sector leverage profiles while leaving systemic stability compromised.",
+            "The empirical framework relies on a newly constructed granular policy database tracking banking regulation changes across 18 advanced economies from 1950 onward. By isolating regulatory events that specifically dismantle constraints on bank lending\u2014such as reserve requirements, direct credit quotas, and interest rate ceilings\u2014the analysis separates pure credit-supply interventions from broader structural reforms and capital account liberalizations.",
+            "Empirically, credit-supply liberalizations trigger a rapid expansion in private credit-to-GDP and real GDP growth without a concurrent increase in borrowing costs, verifying a structural outward shift in credit supply. The resulting lending is disproportionately absorbed by non-tradable industries and mortgage markets, driving asset prices higher and producing a cyclical peak within three to five years before growth rates mean-revert and default probabilities rise.",
+            "The second-order structural vulnerability stems from capital misallocation: tilting credit toward non-tradable assets binds bank balance sheets to endogenously inflated collateral values rather than tradable-sector productivity. When domestic absorption slows, collateral valuations compress against rigid debt obligations, sharply elevating the hazard rate of a systemic banking crisis and triggering protracted balance-sheet deleveraging.",
+            "These findings break the standard policy thesis that financial deregulation universally enhances long-run capital formation and consumption smoothing. Welfare calculations demonstrate that relaxing credit-supply constraints is net-positive only under low risk-aversion parameters; under standard empirical risk-aversion distributions, the expected utility cost of post-liberalization systemic crises fully offsets the temporary consumption gains of the boom."
+          ]
+        },
+        {
+          "id": "nber:dfe8f22de6",
+          "headline": "Firms Anchor Output Prices to Historical Accounting Costs",
+          "domain": "Econ",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36188#fromrss",
+          "motif": "merchant ledger engraving",
+          "brief": [
+            "Neoclassical economics assumes firms set prices against forward-looking replacement costs, treating acquisition expenses as sunk. Empirical data reveals firms instead anchor prices directly to historical accounting costs, refusing to adjust consumer-facing prices until inventories acquired at pre-shock valuations are exhausted.",
+            "This behavioral convention establishes inventory turnover velocity as the primary determinant of supply-chain inflation transmission. Industries characterized by slow-moving inventories generate persistent price delays that mirror Calvo-style price stickiness, even when nominal menu costs are zero and firms are free to reprice at will."
+          ],
+          "expanded": [
+            "Firms systematically set prices based on backward-looking accounting costs rather than current marginal replacement costs. Because standard financial accounting systems record the purchase prices actually incurred for inputs and raw materials, intermediate cost shocks fail to register immediately in output prices, remaining bottled inside balance-sheet inventories until physical stocks clear.",
+            "The authors document this mechanism using microdata from the airline industry, cross-sector firm-level surveys, and a quantitative multi-sector input-output network model. The airline case isolates the transmission of volatile jet fuel purchase prices through historical cost-accounting schedules into passenger ticket pricing, which is then generalized to broader domestic production networks.",
+            "The quantitative model demonstrates that the speed of price pass-through is governed directly by an industry's inventory turnover rate. Sectors with low inventory turnover demonstrate systematically longer delays in price adjustment following upstream cost shocks. Parameterized against supply chain networks, accounting-cost pricing matches the observed multi-month lag in consumer price pass-through from large structural shocks, including the 2025 tariff schedules, without requiring traditional nominal price rigidity.",
+            "These findings overturn conventional assumptions regarding the transmission latency of supply-side inflation. When accounting conventions dictate pricing across cascading input-output linkages, inventory duration multiplies down the production chain. Upstream commodity or tariff shocks do not dissipate through immediate price spikes; they are amortized into successive accounting quarters, producing protracted inflation persistence that standard models mistakenly attribute to wage stickiness or information frictions.",
+            "The paper breaks the standard central banking assumption that flexible-price industries respond rapidly to policy tightening or supply shifts. In place of Calvo adjustment frequencies and menu-cost calibrations, central bank forecasting frameworks must integrate corporate inventory accounting rules and working-capital cycles to accurately project the transmission lag of cost shocks to headline consumer prices."
+          ]
+        },
+        {
+          "id": "arxiv:2612.48211v1",
+          "headline": "Stablecoins Restructure Bank Balance Sheets and Money Elasticity",
+          "domain": "Finance",
+          "source": "arXiv econ.TH",
+          "authors": "Rhys Bidder, Maria Elena Filippin",
+          "url": "https://arxiv.org/abs/2612.48211v1",
+          "motif": "copper balance scale",
+          "brief": [
+            "Stablecoin issuers operate under strict full-backing constraints distinct from fractional reserve banking, altering the aggregate elasticity of money supply. While commercial banks expand payment deposits endogenously through lending, stablecoin issuers must absorb sovereign bonds and safe assets from existing bank portfolios, structurally decoupling transaction liquidity from bank capital positions.",
+            "Calibrated New Keynesian modeling shows that stablecoins offset over 33 percent of payment liquidity lost during bank capitalization shocks, but paradoxically deepen aggregate liquidity contractions as households rotate into bank savings deposits. The architecture blunts conventional monetary policy transmission to output and inflation while raising sovereign primary surplus requirements via seigniorage erosion."
+          ],
+          "expanded": [
+            "Stablecoin integration bifurcates the mechanics of private money creation between fractional reserve institutions and fully collateralized digital issuers. Commercial banks create transactional liquidity endogenously through asset origination, whereas stablecoin issuers operate as narrow financial intermediaries that must procure safe backing assets from the existing stock, reallocating collateral within the financial system.",
+            "The analysis employs a quantitative New Keynesian framework augmented with household liquidity-in-advance constraints, imperfect competition in banking, regulatory capital requirements, and portfolio adjustment frictions. The model contrasts traditional monetary transmission against an environment where non-bank stablecoin vehicles actively compete against commercial deposits and central bank currency for transactional market share.",
+            "Following an exogenous contraction in bank equity, stablecoins absorb the credit dislocation by replacing more than one-third of the destroyed transactional deposits and cash. However, overall payment liquidity falls more severely than in an economy lacking stablecoins, because the disruption widens deposit spreads and induces households to reallocate liquid funds into illiquid bank savings instruments.",
+            "The substitution toward fully backed stablecoins attenuates the macroeconomic response to central bank rate hikes, reducing the sensitivity of both output and consumer price inflation to monetary tightening. Concurrently, because issuers absorb government debt previously held by banks or offset non-interest-bearing central bank liabilities, the fiscal authority loses seigniorage and must generate a higher primary surplus to service a fixed debt-to-GDP load.",
+            "The structural transition impairs the operational efficacy of the policy rate and degrades traditional sovereign seigniorage mechanics without delivering clear aggregate welfare improvements. The macroeconomic net benefit of stablecoin liquidity remains constrained by the baseline resource costs demanded to operate, verify, and maintain reserve-backed token rails."
+          ]
+        }
+      ]
     }
   }
 }
