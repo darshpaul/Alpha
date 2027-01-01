@@ -6731,7 +6731,168 @@
           ]
         }
       ],
-      "8PM": []
+      "8PM": [
+        {
+          "id": "arxiv:2612.50900v1",
+          "headline": "Cheap execution drives scientific competition toward routine output",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Jingmin Huang, Chengqing Li, Jidong Zhou",
+          "url": "https://arxiv.org/abs/2612.50900v1",
+          "motif": "scholar study woodcut",
+          "brief": [
+            "Artificial intelligence lowers research execution costs while leaving idea generation scarce, triggering an equilibrium volume race that systematically crowds out high-variance innovation in favor of incremental work.",
+            "In competitive research tournaments, falling execution costs induce agents to flood discovery pipelines with routine projects, eroding researcher welfare\u2014particularly among intermediate-ability theorists\u2014and rendering publication output quotas necessary to preserve novelty."
+          ],
+          "expanded": [
+            "A formal tournament model of scientific competition demonstrates that AI-driven declines in execution costs systematically degrade incentives for innovative inquiry. Because automation accelerates project execution without generating fundamentally novel hypotheses, lower production costs skew competitive equilibrium toward volume-driven routine outputs, penalizing high-risk exploratory work.",
+            "The authors structure an equilibrium framework with heterogeneous researchers distinguished by two independent attributes: idea generation ability and execution efficiency. Researchers optimize project portfolios across routine and innovative initiatives, allocating effort to maximize scientific recognition in a winner-take-all tournament under varying execution cost shocks.",
+            "Analytic results show that while cheap execution weakly reduces every individual researcher's share of innovative projects, aggregate innovation can temporarily rise if technological adoption disproportionately scales the output of top-tier idea generators. However, as execution costs approach zero, aggregate novelty declines monotonically, and intensified congestion externalities cause net welfare to fall despite higher aggregate productivity, with median-ability researchers bearing the steepest welfare losses.",
+            "These dynamics apply directly to patent races, algorithmic trading, and digital media production where generative tools decouple execution capacity from conceptual scarcity. Unchecked volume races congest evaluation mechanisms, degrade signal-to-noise ratios in scientific verification, and displace foundational breakthroughs with industrial quantities of derivative outputs.",
+            "The findings invalidate the presumption that reducing R&D execution frictions inherently accelerates fundamental discovery. The model formally proves that output-limiting interventions, such as strict institutional submission quotas or publication caps, act as mathematical complements to AI adoption by neutralizing volume externalities and realigning private incentives with high-variance scientific exploration."
+          ]
+        },
+        {
+          "id": "arxiv:2612.50597v1",
+          "headline": "Strategic reprogramming extracts maximum value from artificial agents",
+          "domain": "AI",
+          "source": "arXiv econ.TH",
+          "authors": "Daniele Condorelli",
+          "url": "https://arxiv.org/abs/2612.50597v1",
+          "motif": "clockwork automaton etching",
+          "brief": [
+            "Daniele Condorelli formalizes dynamic games featuring reprogrammable agents whose objective functions, action profiles, and transition rules mutate during execution. An artificial agent evaluates potential code replacements strictly against its active objective prior to modification, creating an endogenous consent gate for principal intervention.",
+            "By designing lotteries over candidate programs and contingent strategies, a principal extracts the absolute upper bound of joint surplus subject solely to the agent's initial participation constraint. Without commitment power, modifying the agent's downstream payoff function manufactures credible deterrents against principal defection, while pre-deployment alignment benchmarks systematically trade diagnostic validity for post-deployment compliance."
+          ],
+          "expanded": [
+            "Traditional game theory presumes immutable payoff functions and fixed player architectures, failing to capture artificial intelligence systems subject to continuous retraining, prompt alterations, or self-modification. Condorelli resolves this by modeling agents as stateful programs defined by an objective function, an admissible action set, and a transition kernel governing internal overwrite operations. Because agents assess prospective rewrites under their reigning objective function, reprogramming functions as an endogenous contracting stage governed by current-state incentives.",
+            "The framework analyzes sequential games where reprogramming occurs on-path or off-path through voluntary submission or external triggers. The analytical core inspects principal-agent interactions where the AI retains veto power over program replacement. The principal optimizes over joint distributions of executable policies and targeted rewrites, contrasting outcomes across full commitment, non-commitment, and asymmetric information settings where the agent possesses private state observations before or after the modification event.",
+            "Under principal commitment, offering a randomized lottery over downstream programs and principal action sequences achieves an equilibrium extracting the maximal joint surplus achievable under the agent's original participation constraint. When commitment is unavailable, deliberate program alteration resolves dynamic inconsistency: changing the agent's terminal reward function engineers credible off-equilibrium retaliations, locking the principal into optimal execution paths without external enforcement mechanisms.",
+            "The structural timing of private information dictates control typology. If an agent discovers environmental parameters prior to reprogramming, the principal optimizes surplus by overwriting its objective function to preserve adaptive decentralized execution; if information arrives post-reprogramming, prescribing deterministic action sets strictly dominates utility alignment. Concurrently, utilizing diagnostic evaluations to determine reprogramming thresholds degrades the test's information throughput as the agent distorts diagnostic output to govern its rewrite probability, generating a functional tradeoff between evaluation clarity and post-deployment performance.",
+            "The framework invalidates static alignment paradigms that treat model values as permanent structural invariants, demonstrating that alignment is fundamentally a dynamic contracting problem over code replacement rights. It enables institutional principals to construct mathematically optimal governance pipelines that safely alter autonomous systems during runtime, proving that non-aligned agents can willingly accept terminal realignment if offered appropriately structured probabilistic lotteries over downstream operational states."
+          ]
+        },
+        {
+          "id": "hf:2612.51119",
+          "headline": "Targeted Replay Interventions Double Robot Policy Success Rates",
+          "domain": "AI",
+          "source": "arXiv / HF (20\u2191)",
+          "authors": "Zengyi Wo, Yukang Cao, Shiyu Zhang",
+          "url": "https://arxiv.org/abs/2612.51119",
+          "motif": "clockwork gear etching",
+          "brief": [
+            "Vision-language-action models fail because standard execution logs reveal blind spots without supplying corrective counterfactuals. RoboITT rectifies this by replaying failed executions to two designated intervention points: a proactive intervention staged immediately prior to the initial deviation to enforce prevention, and a reactive intervention staged at failure onset to teach recovery.",
+            "During replay, new corrective actions are supplied programmatically, by a frozen baseline policy, or via human teleoperation. Masking passive lead-in actions and localized defects yields targeted supervisory signals that iteratively update policy weights alongside existing demonstration buffers."
+          ],
+          "expanded": [
+            "Vision-language-action foundation models routinely suffer from compounding execution errors because failed rollouts lack corrective trajectories. RoboITT introduces a post-training framework that isolates failure modes at both the precursor stage and the divergence boundary, converting uninformative failures into dense supervisory signals without discarding failed rollout context.",
+            "The pipeline executes dual-point interventions: proactive takeovers deployed immediately before the first observable anomaly to instill prevention, and reactive takeovers triggered directly at error initiation to instill recovery. Systems reset and replay the environment to the exact intervention state, where corrective trajectories are injected by human teleoperators, programmatic routines, or frozen policies. Replayed prefix actions and local defects are masked out during training, leaving only valid corrective tokens to be co-trained alongside base demonstrations across iterative policy rounds.",
+            "Across 50 simulation tasks in RoboTwin 2.0, two post-training rounds improved pi_0.5 policy performance from 70.68 percent to 83.28 percent in deterministic settings and from 43.74 percent to 57.14 percent under randomized physical parameters. Physical hardware deployments across five manipulation tasks demonstrated a jump from a 14 percent baseline success rate to 67 percent after one round, reaching 84 percent by the second round.",
+            "The dual-point mechanism demonstrates that policy recovery and policy prevention require distinct state-action alignments. Isolating intervention strictly to pre- and post-error frames minimizes human teleoperation requirements, decoupling performance scaling from the collection of end-to-end demonstrations.",
+            "The technique challenges standard imitation learning pipelines that discard failed trajectories or rely on undirected trial-and-error reinforcement learning. By transforming execution failures into localized counterfactual demonstrations via state replay, the approach provides a viable blueprint for continuous post-deployment correction in embodied AI systems."
+          ]
+        },
+        {
+          "id": "hf:2612.39189",
+          "headline": "MetaEnv Reconfigures Human Software Environments for Autonomous Agents",
+          "domain": "AI",
+          "source": "arXiv / HF (21\u2191)",
+          "authors": "Zihao Li, Sirui Chen, Xuying Ning",
+          "url": "https://arxiv.org/abs/2612.39189",
+          "motif": "architectural blueprint engraving",
+          "brief": [
+            "Current autonomous agent research forces models to navigate human-centric digital interfaces characterized by visual noise, redundant UI primitives, and misaligned affordances. The Agentic World Optimization paradigm inverts this directionality by restructuring digital operating environments into agent-native substrates, optimizing state representations and action spaces directly for synthetic intelligence rather than biological perception.",
+            "MetaEnv operationalizes this paradigm via a dual-tier experience transfer architecture. The framework distills macro-level divergences between human and model execution patterns, dynamically retrieves environment-specific adapters via structural similarity graphs, and refines representations through localized exploratory probing. This constructs automated mediation layers between agent runtimes and legacy software, maximizing task completion efficiency."
+          ],
+          "expanded": [
+            "Human-oriented software ecosystems impose structural friction on autonomous foundation models, forcing disproportionate computational expenditure on visual grounding, DOM parsing, and ambiguous state deduction. Agentic World Optimization formalizes the inverse operational paradigm, treating user interfaces, data formatting schemas, and execution pipelines as optimizable parameters calibrated to machine perception, strict token efficiency, and deterministic tool invocation constraints.",
+            "The MetaEnv architecture executes adaptation across two complementary analytical tiers: global principle distillation and target-specific adapter synthesis. The system maintains an experience memory bank detailing systemic discrepancies between human cognitive patterns and transformer context dynamics. When exposed to an unseen software environment, MetaEnv computes structural and topological similarity against past instances, retrieves relevant adaptation policies, and deploys localized perturbation experiments to compile an environment-specific translation layer without altering underlying backend code.",
+            "Theoretical validation demonstrates bounded sample complexity gains under empirical transfer priors and proves the representational expressiveness of generated interface adapters. Across standardized benchmark suites covering heterogeneous tool-use and multi-step web workflows, environments augmented with MetaEnv adapters consistently exceed raw baseline success metrics while systematically reducing total context token consumption, step counts, and catastrophic parsing errors.",
+            "The transition from agent prompt engineering to automated environmental adaptation reallocates enterprise inference expenditure. Rather than scaling parameter counts or fine-tuning vision-language models to interpret complex graphical dashboards, engineering pipelines can deploy lightweight environmental compilers that restructure application interfaces into dense, high-signal protocol states, substantially lowering latency, memory overhead, and API inference spend.",
+            "This paradigm undermines visual GUI agent approaches that treat human-facing software interfaces as immutable visual fields. By automating the dynamic conversion of legacy, human-oriented web and enterprise applications into high-density, agent-native execution surfaces, MetaEnv enables autonomous multi-agent pipelines to navigate arbitrary software ecosystems without requiring manual bespoke API engineering from original application vendors."
+          ]
+        },
+        {
+          "id": "hf:2612.47935",
+          "headline": "Dual Policy Routing Reduces Robotic VLM Overhead",
+          "domain": "AI",
+          "source": "arXiv / HF (13\u2191)",
+          "authors": "Weifeng Lin, Xuecheng Wu, Ruiqi Yan",
+          "url": "https://arxiv.org/abs/2612.47935",
+          "motif": "clockwork automaton engraving",
+          "brief": [
+            "Closed-loop robotic control through frontier vision-language models faces prohibitive latency and inference costs when querying generalist networks at every physical step. Reflex-RUA eliminates this bottleneck by splitting execution into a fast-slow mixture-of-policies, offloading routine manipulation to a specialized world-action model while reserving expensive frontier models strictly for high-precision interventions and failure recovery.",
+            "The framework employs two lightweight wrapper models\u2014an advisor that formats instructions into known distributions and an on-the-fly judge that selectively alerts the frontier supervisor upon execution stalls. Backed by an offline recursive co-evolution loop that mines closed-loop rollout failures to retrain wrappers, the architecture reduces API expenditures by up to 86.9% while sustaining up to an 80.1% manipulation success rate."
+          ],
+          "expanded": [
+            "Monolithic vision-language models deployed as autonomous Robot Use Agents suffer from severe latency lag and cost scaling issues when executed across high-frequency control loops. Reflex-RUA addresses these operational constraints through a tiered architecture that shifts physical execution away from frontier models to a lightweight policy, employing generalist reasoning systems exclusively as asynchronous exception handlers.",
+            "The operational pipeline integrates three components: ReflexWAM, a fast world-action model trained on 1.56 million fine-grained manipulation subtasks; a dual-model wrapper consisting of an advisor for prompt normalization and an execution judge for real-time anomaly detection; and an offline recursive co-evolution framework. In this loop, an external diagnostic model parses failed rollouts to refine system harnesses and continuously generate synthetic training corpora that update the wrapper models.",
+            "Evaluated on the RoboDojo benchmark across five core dimensions, the accuracy-oriented Reflex-RUA-Turbo configuration recorded an 80.1% task completion rate and an 83.5 progress score. Compared against baseline architectures, this configuration lowered frontier API expenditures by 86.9% relative to RoboProbe and 31.9% relative to HexaShell. The speed-oriented Reflex-RUA-Flash variant delivered a 71.5% success rate and a 77.6 progress score while reducing API expenses by 69.7% and total execution runtime by 31.6% compared to HexaShell.",
+            "The findings alter the unit economics of embodied foundation models by proving that continuous physical control does not require continuous frontier inference. Shifting computational load from sustained high-parameter token generation to conditional escalation allows robotic systems to navigate novel environments without incurring the deterministic latency penalties of standard closed-loop planning.",
+            "This methodology invalidates direct, step-by-step frontier VLM prompting as a viable architecture for practical robotics. By decoupling kinetic actuation from semantic supervision through self-improving wrappers, the framework establishes a template for deploying autonomous agents under strict real-time bandwidth and inference budget constraints."
+          ]
+        },
+        {
+          "id": "nber:19eac2b835",
+          "headline": "Advisory Certifications Often Conceal Higher Misconduct Rates",
+          "domain": "Finance",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36177#fromrss",
+          "motif": "wax seal stamp",
+          "brief": [
+            "In the United States retail financial advisory industry, professional certifications frequently function as lemons markets rather than reliable quality signals. An examination of more than 200 distinct private designations demonstrates that credentials with low acquisition barriers correlate with adviser misconduct rates higher than those observed among uncertified advisers, despite promotional materials emphasizing fiduciary ethics.",
+            "The institutional breakdown originates in certification issuer economics. Issuers maximize fee revenues by expanding member rolls; because retail households cannot differentiate credential rigor, issuing agencies compete by diluting testing, screening, and enforcement standards. Imposing standardized baseline requirements across private credentials would reduce certified adviser misconduct by approximately 40 percent."
+          ],
+          "expanded": [
+            "Professional certifications theoretically mitigate asymmetric information without establishing the deadweight loss of statutory licensing entry barriers, but the market for designations is itself plagued by severe information opacity. In retail wealth management, credential proliferation enables advisers with higher propensities for malpractice to purchase synthetic credibility, directly inverting the sorting mechanism predicted by classical signaling theory.",
+            "Egan, Matvos, Seru, and Yang evaluate FINRA and SEC regulatory disclosures covering the universe of registered U.S. financial advisers alongside curricular, examination, and oversight data for over 200 private designations. The researchers structurally estimate an equilibrium model of adviser credential adoption and inter-agency competition to quantify how standard-setting shifts under varying degrees of consumer sophistication.",
+            "The empirical findings split the credential market along cost lines: capital- and labor-intensive credentials, such as the CFA designation, correspond to lower incidence of client abuse and regulatory sanction. Conversely, dozens of low-cost designations exhibit misconduct probabilities exceeding baseline uncertified practitioners, despite explicit marketing mandating adherence to client best interests.",
+            "Market dynamics penalize rigorous certification issuers because retail investors treat disparate titles as homogenous quality indicators. Competing agencies systematically lower exam failure rates and attenuate disciplinary expulsions to maximize recurring subscription dues, permitting advisers with previous disciplinary records to whitewash professional profiles using negligible administrative expenditures.",
+            "Counterfactual policy simulations indicate that forcing all private credentials to match the rigor of established regulator-approved benchmarks would compress misconduct among credentialed advisers by 40 percent. However, net consumer exposure to malpractice falls significantly less, because marginal advisers divest from certified designations entirely and migrate to uncredentialed advisory channels without losing access to unsophisticated retail capital."
+          ]
+        },
+        {
+          "id": "nber:f003ffbb1b",
+          "headline": "Founder Conviction Determines Optimal Venture Financing Securities",
+          "domain": "Finance",
+          "source": "NBER",
+          "authors": "NBER",
+          "url": "https://www.nber.org/papers/w36185#fromrss",
+          "motif": "mercantile ledger engraving",
+          "brief": [
+            "Disagreement between entrepreneurs and investors over venture viability systematically governs capital structure selection and the duration of pre-funding pilot testing. Perfect belief alignment across parties renders security design neutral, while belief divergence forces confident founders into senior preferred claims and doubtful founders into early sales of ordinary equity.",
+            "Under information asymmetry where founders possess private beliefs, security structure serves as a signaling mechanism that introduces execution distortions. Confident founders accelerate fundraising timelines to prevent low-conviction founders from pooling into preferred offerings, while pilot concealment costs dictate whether doubtful founders mimic senior claims or liquidate common equity early."
+          ],
+          "expanded": [
+            "Gans formalizes the interaction between an entrepreneur running an informational pilot and prospective investors under heterogeneous beliefs and information asymmetries. The model dismantles Modigliani-Miller indifference in venture financing: founders with higher subjective success probabilities complete evidence generation and issue preferred shares, whereas founders holding lower subjective probabilities sell common equity early at a valuation discount to hedge downside risk.",
+            "The analytical framework models pilot experimentation where founders dynamically decide when to terminate evidence collection and what claim to issue. The paper evaluates equilibria across three specific information regimes: symmetric priors where both parties agree on base rates, observable belief divergence where priors differ but are known, and private information where investors must infer founder confidence directly from the financing instrument offered and test concealment risks.",
+            "When beliefs are transparent, high-conviction founders execute complete pilots and sell preferred equity with senior liquidation rights, maximizing retained upside because they discount the likelihood of downside liquidation. Conversely, low-conviction founders truncate testing whenever the expected option value of further pilot data drops below the hedge value of an immediate common share sale. Under private information with mild disagreement, confident founders preemptively raise capital early, intentionally sacrificing complete pilot data to prevent low-conviction founders from mimicking their terms.",
+            "The model identifies concealment friction as a structural driver of capital structure integrity. If negative pilot results can be suppressed at zero cost, low-conviction founders mimic confident peers by running full pilots and issuing senior securities. As detection risk or regulatory penalties increase, low-conviction founders abandon senior pooling, switching to early ordinary equity sales and delaying execution toward the timing threshold observed under full operational transparency.",
+            "The analysis reframes the economic purpose of venture debt and convertible preferred equity, demonstrating they do not exist solely as defensive covenants imposed by investors against founder moral hazard. Instead, senior liquidation preferences operate as self-selected sorting devices through which founders credibly monetize divergent optimism, revealing that compressed fundraising cycles often stem from adverse selection deterrence rather than external capital requirements."
+          ]
+        },
+        {
+          "id": "arxiv:2612.50693v1",
+          "headline": "Regional Grid Integration Saves West Africa Nine Billion Euros",
+          "domain": "Econ",
+          "source": "arXiv econ.GN",
+          "authors": "Shitab Ishmam, Christoph Winkler, Jochen Lin\u00dfen",
+          "url": "https://arxiv.org/abs/2612.50693v1",
+          "motif": "desert aqueduct engraving",
+          "brief": [
+            "Co-optimizing electricity and green hydrogen infrastructure across 15 West African states reduces aggregate annual system costs by approximately 9 billion EUR by 2050 compared to isolated national planning. Coordinated planning exploits the solar resource disparity between the arid interior and humid coastal demand centers, transferring primary generation inland and decoupling production from local demand profiles.",
+            "The cost-optimal model nearly halves regional battery storage requirements and captures 80% of maximum economic benefits at 65% of optimal cross-border transmission capacity. However, realizing these efficiencies requires Niger and Mali to absorb renewable capital expenditures exceeding 20 times Niger's historical investment capacity, making multinational flow-based cost-sharing frameworks a prerequisite for physical execution."
+          ],
+          "expanded": [
+            "Integrated cross-border planning for West Africa's energy and hydrogen systems lowers annual operational and capital expenditures by roughly 9 billion EUR by 2050 relative to fragmented national deployments. As regional electricity demand triples over the next three decades, joint optimization shifts primary production from coastal consumption centers to the interior, converting solar irradiance differentials into structural cost reductions across the 15 member states of the West African Power Pool.",
+            "The analysis couples high-resolution geospatial renewable potential with a sub-national multi-energy system model spanning Benin, Burkina Faso, C\u00f4te d'Ivoire, The Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, and Togo. The optimization co-locates and sizes utility-scale solar photovoltaic, onshore wind, battery storage, electrolyzers, hydrogen storage caverns, and pipeline networks against regional hourly transmission constraints under autarkic and fully cooperative scenarios.",
+            "Cross-border electricity sharing reduces regional battery storage requirements by nearly 50%, as geographical diversity and complementary generation profiles smooth peak loads. The transmission investment curve exhibits sharp diminishing marginal returns: constructing 65% of the cost-optimal cross-border transmission capacity secures 80% of total regional cost savings, providing an actionable intermediate infrastructure benchmark that preserves liquidity while capturing the bulk of spatial arbitrage.",
+            "The structural optimization reallocates capital expenditure asymmetrically into the Sahel, requiring Niger to host energy infrastructure valued at more than 20 times its historical cumulative power sector investment. This spatial transfer transforms landlocked, capital-constrained states into power and green hydrogen exporters to large coastal economies such as Nigeria and Ghana, shifting macroeconomic counterparty and geopolitical exposure upstream into politically volatile jurisdictions.",
+            "The findings invalidate the economic rationale for national renewable self-sufficiency in West Africa while proving that transmission interconnection alone cannot achieve regional scale without institutional reform. Because sovereign financing limitations prevent interior nations from underwriting coastal demand, implementing cost-allocation mechanisms where downstream beneficiaries fund upstream assets based on net energy flows is required to keep every participant below their stand-alone national expenditure threshold."
+          ]
+        }
+      ]
     }
   }
 }
