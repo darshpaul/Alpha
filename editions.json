@@ -6567,6 +6567,171 @@
           ]
         }
       ]
+    },
+    "01 01 27": {
+      "10AM": [
+        {
+          "id": "arxiv:2612.50312v1",
+          "headline": "Priority fees optimize centralized decentralized exchange arbitrage",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Artem E. Shevchenko, Yury A. Yanovich",
+          "url": "https://arxiv.org/abs/2612.50312v1",
+          "motif": "pendulum clock engraving",
+          "brief": [
+            "Centralized-decentralized exchange arbitrage suffers from an execution asymmetry: centralized order fills execute near-instantly, while decentralized transactions sit in public mempools awaiting block inclusion. A mean-variance stochastic framework shows that arbitrageurs must simultaneously calibrate priority fees to compress duration risk and deploy centralized hedges to absorb residual price exposure during the latency window.",
+            "Under zero-drift price assumptions, optimal centralized hedge ratios remain strictly invariant to priority fees, functioning as a clean orthogonal projection on the centralized instrument. The optimal priority fee equates marginal gas expenditure to the reduction in inventory variance risk, collapsing to network minimums whenever the signal magnitude falls below an analytical power-law threshold."
+          ],
+          "expanded": [
+            "Standard market microstructure models assume simultaneous dual-leg fills for cross-venue arbitrage, ignoring the structural exposure window between instant centralized venue fills and delayed on-chain block inclusion. Shevchenko and Yanovich model this asymmetry as a dual-control optimization problem, where the trader observes a mispricing signal and simultaneously sets a linear centralized hedge ratio and an on-chain priority gas fee to manage the stochastic wait time.",
+            "The analytical framework models transaction confirmation delays via a power-law execution intensity parameter tied directly to priority fees, evaluating performance under a mean-variance utility benchmark. Empirical calibration relies on high-frequency tick data from Binance and Uniswap liquidity pools evaluated across eight distinct historical Ethereum base-fee distributions, capturing varied congestion environments following the EIP-1559 regime.",
+            "The closed-form solution demonstrates that hedge sizing decouples from fee selection when asset price shocks are independent of confirmation latency: the optimal hedge ratio depends purely on the covariance of the centralized instrument and stays constant across fee adjustments. The priority fee scales with observed price divergence and asset volatility, but drops abruptly to the protocol minimum whenever signal profitability fails to exceed marginal gas costs.",
+            "During severe on-chain congestion, escalating base and priority fees render rapid block inclusion uneconomical, forcing arbitrageurs to hold centralized hedges over prolonged intervals rather than overpay validators. This exposure shift structurally widens the no-arbitrage band between centralized and decentralized markets, increasing effective slippage and exacerbating adverse selection for passive decentralized liquidity providers.",
+            "The formulation invalidates naive deterministic latency models that treat priority gas auctions solely as an all-or-nothing race to the top of the block. It replaces heuristic gas overbidding with an explicit risk-budgeted trading rule, providing algorithmic desks with exact quantitative formulas to balance off-chain inventory risk against on-chain transaction cost consumption."
+          ]
+        },
+        {
+          "id": "arxiv:2612.50826v1",
+          "headline": "Singular price impact kernels resolve multiagent execution equilibria",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Steven Campbell, Marcel Nutz, Alessandro Prosperi",
+          "url": "https://arxiv.org/abs/2612.50826v1",
+          "motif": "brass gear engraving",
+          "brief": [
+            "Standard multi-trader execution models based on bounded exponential kernels fail to produce Nash equilibria without artificial quadratic friction penalties. Replacing bounded kernels with a singular power-law transient impact kernel K(t) = t^-alpha natively guarantees a unique, closed-form Nash equilibrium for arbitrary numbers of risk-neutral participants.",
+            "The power-law singularity at the temporal origin renders block trades infinitely penalizing, eliminating discrete price jumps without imposing exogenous transaction fees. Equilibrium inventory trajectories decouple into mean and deviation components, proving that private flow penalties and shared instantaneous price impacts converge to an identical zero-friction limit under an intrinsic energy norm."
+          ],
+          "expanded": [
+            "Multi-player optimal liquidation models have historically required ad-hoc mathematical regularizations because classic transient impact specifications, including the Obizhaeva-Wang exponential model, exhibit nonexistence of Nash equilibria. Introducing a singular power-law decay kernel K(t) = t^-alpha with alpha between 0 and 1 structurally resolves this failure. The integrable singularity at the origin penalizes impulsive trading infinitely, forcing all N competing risk-neutral agents into continuous execution trajectories without exogenous cost adjustments.",
+            "The analytical framework formalizes an N-player deterministic game over a finite horizon where each participant liquidates an arbitrary initial inventory into a shared limit order book. The execution price reflects cumulative past trading rates convolved against the power-law memory kernel. The admissible strategy space is restricted solely by finite expected impact costs, evaluated through fractional integration operators that define an intrinsic energy space rather than conventional square-integrable function spaces.",
+            "The authors derive the unique Nash equilibrium in closed form across arbitrary player counts and asymmetric inventory configurations. The derivation demonstrates that two divergent regularizations\u2014an idiosyncratic quadratic penalty on individual flow and an aggregate Dirac impulse on market-wide volume\u2014converge asymptotically to the unregularized game as regularization coefficients vanish. Equilibrium inventories converge uniformly and trading rates converge strongly under the impact kernel energy norm, even where boundary trading rates diverge from standard square-integrability.",
+            "Strategic interaction under power-law transient impact decouples into an aggregate liquidation schedule dictated by collective inventory and individual deviation paths that neutralize relative position differences. Because the origin singularity penalizes instantaneous volume acceleration, competing algorithms cannot execute predatory sandwich attacks or execute front-running block orders profitably. Terminal inventory trajectories exhibit algebraic decay dynamics near execution horizons, departing structurally from the flat or exponential profiles produced by bounded kernels.",
+            "This formulation invalidates the standard market microstructure assumption that multi-broker algorithmic execution systems require heuristic quadratic penalties to preserve mathematical well-posedness. Execution venues and electronic trading desks can now compute exact, non-cooperative execution curves matched directly to empirical power-law intraday resilience profiles, eliminating parameter instability induced by synthetic friction parameters."
+          ]
+        },
+        {
+          "id": "arxiv:2612.49486v1",
+          "headline": "Execution Delays Eliminate Mean Reversion Trade Profits",
+          "domain": "Finance",
+          "source": "arXiv q-fin.RM",
+          "authors": "Ajay Kumar Verma, Shravya Barkam",
+          "url": "https://arxiv.org/abs/2612.49486v1",
+          "motif": "rusting clockwork engraving",
+          "brief": [
+            "Statistical mean reversion in asset pairs does not translate to investable returns once realistic execution lags and trading frictions are introduced. Across exchange-traded fund and cryptocurrency pairs, the apparent historical convergence of mispriced spreads largely collapses before capital can be deployed.",
+            "Where underlying price gaps covered 87 percent of their dislocation during genuine recoveries, positions executed one day after signal generation captured only 11 percent of that movement. Minor transaction fees eliminate the residual spread, while statistically significant convergence occurs almost exclusively in tight spreads with negligible gross upside."
+          ],
+          "expanded": [
+            "Apparent pricing inefficiencies in paired assets represent phantom liquidity rather than harvestable risk premiums. While statistical convergence frequently appears robust in historical backtests, the timing dynamics of the reversion systematically front-run execution. The economic spread reliably collapses before orders fill and evaporates before positions can be liquidated.",
+            "Researchers evaluated standardized pairs trading rules across more than one hundred pairs of exchange-traded funds and cryptocurrencies spanning 2008 to 2026. The framework measured the difference between gross theoretical spread closure and actual net capture when subject to a standard one-day execution delay at entry and exit, factoring in market bid-ask spreads and brokerage overhead.",
+            "In regimes where price recovery exceeded random drift, asset spreads closed an average of 87 percent of their initial divergence. However, entering and exiting positions one trading day post-signal reduced captured spread convergence to 11 percent. Execution lag absorbed 76 percentage points of gross recovery, and marginal trading frictions wiped out the remainder. Furthermore, verifiable non-random convergence was restricted to spreads that were initially small, mathematically capping gross returns.",
+            "Common validation metrics fail to predict real-world profitability in spread-trading systems. High win rates provide false confidence, matching the baseline win rates produced by random Brownian motion across identical intervals. Extending holding durations fails to improve mean performance, while entering pairs trades during periods of elevated volatility merely magnifies drawdown depth without yielding higher terminal spreads.",
+            "The findings invalidate legacy statistical arbitrage models that omit granular microstructure execution latency from alpha verification. Viable mean-reversion frameworks require four distinct validation gates: explicit economic mechanisms for cointegration, non-random spread decay proofs, microstructure-aware capture ratios, and net-of-cost hurdle tests. Strategies failing any single gate represent structural cost sinks."
+          ]
+        },
+        {
+          "id": "arxiv:2612.51177v1",
+          "headline": "Nonincreasing Carbon Mandates Impose Additive Tax Premiums",
+          "domain": "Econ",
+          "source": "arXiv q-fin.MF",
+          "authors": "Florian Bourgey, St\u00e9phane Cr\u00e9pey, Dounia Essaket",
+          "url": "https://arxiv.org/abs/2612.51177v1",
+          "motif": "bronze scale engraving",
+          "brief": [
+            "Imposing an absolute mandate that atmospheric carbon stocks never exceed current levels alters optimal carbon taxation by introducing an explicit shadow price premium onto standard Pigouvian formulas. In an analytical extension of the Golosov general equilibrium climate-economy framework under full capital depreciation and sub-unitary energy substitution elasticity, the social cost of carbon decouples into baseline damage valuation and an endogenous ceiling multiplier.",
+            "The market-clearing carbon tax equals the unconstrained Golosov rate adjusted for a one-period damage lag plus the Lagrange multiplier of the non-increasing stock constraint. Below an analytical excess-carbon threshold, the ceiling binds permanently, restricting fossil fuel emissions to exact parity with natural carbon sink removal; at or above this threshold, the constraint turns slack and the policy premium collapses to zero."
+          ],
+          "expanded": [
+            "Mandating that atmospheric carbon stocks remain monotonically non-increasing transforms standard marginal damage accounting into a dual-variable optimization problem. Extending the deterministic general equilibrium model of Golosov et al., researchers derived closed-form solutions for optimal carbon taxation under an absolute non-accumulation constraint, demonstrating that climate targets bound by physical stock ceilings require an endogenous policy premium on top of classical discounted damages.",
+            "The framework models a decentralized economy with capital, labor, and a CES production function combining brown fossil fuels and green clean energy, solved via the social planner's Bellman equation under 100 percent per-period capital depreciation and an elasticity of substitution strictly below unity. Carbon taxation is operationalized as the wedge between the marginal products of labor in brown extraction versus final-good production normalized by emissions per labor unit, mapping the exact tax schedule required for competitive markets to reproduce the constrained planner's allocation.",
+            "Under geometric atmospheric carbon decay, the stationary value function yields an exact additive decomposition of the carbon tax into the standard Golosov tax evaluated at the constrained allocation, adjusted for a one-period damage lag, and a non-negative shadow cost proportional to the mandate's multiplier. An explicit critical threshold on excess atmospheric carbon governs regime shifts: below this threshold, the mandate binds tightly, forcing fossil emissions to precisely match the rate of natural carbon absorption, whereas above it, the constraint becomes slack and the marginal shadow premium collapses to zero.",
+            "The presence of the stock ceiling forces immediate reallocation of labor from fossil extraction to green energy production and final goods without waiting for cumulative damage to erode capital stocks. Because the brown-green energy elasticity of substitution is bounded below unity, clean energy cannot seamlessly replace fossil inputs in the short run, meaning the additive tax premium disproportionately raises intermediate energy prices and compresses non-energy output until the capital stock adjusts to the clean energy equilibrium.",
+            "The closed-form analytical solution invalidates heuristic flat-tax schedules and empirical social cost estimates that omit hard ecological boundaries. By proving that fixed atmospheric targets generate a mathematically tractable, step-function shadow tax rather than an intractable infinite series of dynamic wedges, the model enables policymakers to benchmark carbon pricing directly against biological carbon sink capacities rather than relying exclusively on contentious long-horizon discount rates."
+          ]
+        },
+        {
+          "id": "hf:2612.51192",
+          "headline": "Video Only Dreaming Enables Robotic Self Improvement",
+          "domain": "AI",
+          "source": "arXiv / HF (24\u2191)",
+          "authors": "Junyu Zhang, Mingtong Zhang, Runpei Dong",
+          "url": "https://arxiv.org/abs/2612.51192",
+          "motif": "clockwork mechanism engraving",
+          "brief": [
+            "Unified world-action models can self-improve physical task execution without physical rollouts or teleoperated demonstrations by training exclusively on generated visual rollouts. The DreamOne framework operates by prompting a model to imagine future video trajectories for unseen tasks, scoring trajectory success via integrated multimodal comprehension, and fine-tuning the base architecture solely on validated visual futures.",
+            "Evaluating synthesized visual dynamics eliminates the verification bottleneck inherent to predicting raw joint positions and end-effector actions. Fine-tuning the shared model representations on successful imagined video sequences directly improves subsequent motor trajectory execution, enabling continuous test-time adaptation across simulated environments and physical Franka manipulators without human intervention."
+          ],
+          "expanded": [
+            "DreamOne demonstrates that unified world-action models can improve downstream physical policy execution exclusively through synthetic video self-supervision. The architecture removes the requirement for physical trial-and-error or teleoperated action capture by reframing robotic adaptation as an internal video generation and visual self-verification loop.",
+            "The framework prompts a dual world-action model to synthesize prospective video futures from an initial scene frame and a natural language task description. Leveraging its native multimodal video-understanding capabilities, the model scores task completion across the hallucinated frames to isolate successful rollouts. The filtered video-only trajectories are then ingested to fine-tune the core representation space via standard video generation objectives, deliberately omitting action labels and motor telemetry.",
+            "Across simulated benchmarks and physical Franka robotic manipulation trials, test-time adaptation via DreamOne delivers substantial performance gains on out-of-distribution tasks compared to zero-shot baselines. Repeated iterations of synthetic video generation, visual reward filtering, and fine-tuning produce compounding success rate improvements while preserving baseline proficiency on pre-trained tasks, validating positive scaling behavior without catastrophic forgetting.",
+            "The decoupling of physical policy optimization from ground-truth motor data establishes high-fidelity video generation as an actionable proxy for physical intelligence. Video represents a dense, readily available medium that bypasses the sample inefficiency of hardware rollouts, accelerating zero-shot transfer across disparate physical setups, novel object geometries, and variable operational contexts.",
+            "The method challenges the necessity of physical execution loops and hardware-level reward signals for test-time policy improvement. By shifting verification into latent visual space, DreamOne provides an operational blueprint for unified foundation models that self-correct and expand manipulation capabilities during idle compute cycles without risking hardware damage."
+          ]
+        },
+        {
+          "id": "arxiv:2612.49610v1",
+          "headline": "Volatility Drag Systematically Depresses Leveraged ETF Option Pricing",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PR",
+          "authors": "Juhyep Lee, Hyungbin Park",
+          "url": "https://arxiv.org/abs/2612.49610v1",
+          "motif": "eroded balance scale",
+          "brief": [
+            "Compounding drag inherent to leveraged exchange-traded funds actively discounts short-maturity options rather than acting merely as a negligible long-horizon drift. A universal asymptotic scaling rule establishes that near-the-money implied volatility smiles scale deterministically with the fund leverage multiple across all standard stochastic volatility specifications as expiration approaches zero.",
+            "By constructing a theoretical benchmark that isolates instantaneous leverage and financing terms from compounding decay, the framework quantifies the explicit option premium destroyed by variance bleed. This structural drag depresses pricing across European calls and extracts an amplified penalty on path-dependent derivatives, including down-and-out barrier and fixed-strike lookback structures."
+          ],
+          "expanded": [
+            "Volatility drag, the geometric compounding loss driven by the continuous rebalancing of leveraged exchange-traded funds, mechanistically compresses option premiums even at ultra-short maturities. Standard market intuition treats volatility drag as an artifact relevant solely over multi-month holding periods, but analytic limit derivations demonstrate that compounding erosion directly reshapes the near-the-money implied volatility surface as time to expiration approaches zero.",
+            "The analysis establishes an asymptotic scaling law for near-the-money implied volatility smiles across a broad class of continuous-time stochastic volatility models parameterized by leverage factor beta. To disentangle drag from simple directional beta exposure and borrowing costs, the authors construct an idealized benchmark asset that captures identical instantaneous exposure and financing friction while synthetically eliminating the quadratic variance drag generated by path-dependent rebalancing.",
+            "The resulting scaling rule shows that implied volatility level, skew, and smile curvature adhere to fixed mathematical transformations governed by leverage beta in the short-maturity limit. Compared to the drag-free benchmark, standard European call values drop substantially, while path-dependent contracts absorb compounded losses. Down-and-out barrier calls and fixed-strike lookback calls display severe pricing degradation, as continuous rebalancing drag suppresses running maxima and increases the likelihood of downside barrier breaches.",
+            "These findings indicate that off-the-shelf option pricing models systematically misprice short-dated contracts on leveraged underlying assets. Desk traders who map implied volatility surfaces from the unleveraged parent asset to the leveraged vehicle using naive linear beta scaling systematically overestimate call values and miscalculate hedging deltas, neglecting the permanent drift penalty exacted by intraday realized variance.",
+            "The derivation breaks cross-asset volatility arbitrage strategies that treat short-tenor leveraged ETF options as clean linear proxies for magnified parent index volatility. Conversely, it provides market makers with a formal closed-form adjustment to quote, risk-manage, and hedge weekly options, barriers, and exotic payoffs written directly on high-beta exchange-traded funds without accumulating unhedged rebalancing drift."
+          ]
+        },
+        {
+          "id": "arxiv:2612.50316v1",
+          "headline": "Nested Calibration Certifies Decentralized Solver Backup Quality",
+          "domain": "Finance",
+          "source": "arXiv q-fin.ST",
+          "authors": "Wen-Ting Wang",
+          "url": "https://arxiv.org/abs/2612.50316v1",
+          "motif": "balance scale etching",
+          "brief": [
+            "Batch-auction decentralized exchanges depend on secondary solvers to absorb order flow when winning routes fail, yet nominal participant counts fail to indicate whether runner-up execution prices sit within acceptable tolerances. A rigorous testing framework maps multi-solver quote profiles to joint threshold certifications, establishing distribution-free guarantees on whether ranked backups simultaneously match top-tier execution quality.",
+            "Formulating quote validation as fixed-sequence hypothesis testing over nested threshold chains collapses intractable joint rejection probabilities into single binomial tails, making the search for optimal testing paths solvable via dynamic programming. Empirical validation on historical CoW Protocol auctions proves that fixed, monotonic staircases outperform data-driven chain discovery by eliminating sample-splitting penalties on finite calibration profiles."
+          ],
+          "expanded": [
+            "Batch-auction decentralized exchanges and dealer request-for-quote systems evaluate protocol resilience using gross solver participation numbers rather than price proximity. When a primary solver experiences execution failure or local revert, settlement integrity hinges entirely on whether secondary quotes provide near-identical consumer surplus. The research establishes an exact non-parametric framework to certify that multiple ranked backups simultaneously clear defined margin thresholds relative to the optimal quote.",
+            "The framework tests joint empirical calibration profiles via ordered hypothesis testing under exact family-wise error rate guarantees. Arbitrary testing orders yield combinatorial joint rejection probabilities that resist direct computation. Restricting candidate sequences to nested chains reduces transition probabilities to independent binomial tails across directed edges, allowing dynamic programming to identify the maximum-weight certification path for any defined objective function without imposing parametric distributional assumptions on solver quotes.",
+            "Empirical backtests on CoW Protocol auction records reveal systematic performance divides between pre-designed staircases and data-driven learned chains. Although data-driven chains demonstrate asymptotically vanishing regret when true threshold content deviates from the target, fixed geometric staircases dominate across finite real-world sample sizes. Learned chains sacrifice statistical power by splitting historical auctions between edge-selection and calibration phases, whereas prespecified sequences allocate the entire data budget to confidence bounding.",
+            "The resulting certification model establishes a programmatic mechanism to penalize quote-stuffing and synthetic routing redundancy. Solvers submitting peripheral quotes that inflate headline participation metrics fail the joint margin tests, allowing protocol operators to quantify true structural market depth. Auction clearing engines can dynamically calculate reserve execution guarantees across volatile gas and price regimes, pricing backup liquidity risk directly into fee routing models.",
+            "This methodology invalidates standard DeFi governance heuristics that treat solver quantity as a proxy for competitive security. By replacing raw headcounts with statistically certified fallback thresholds, decentralized batch auctions can automate slashing triggers and solver demotions when verifiable redundancy collapses, removing subjective human oversight from protocol-level contingency routing."
+          ]
+        },
+        {
+          "id": "arxiv:2612.50578v1",
+          "headline": "Coupled Transport Equations Resolve Hedging Under Price Impact",
+          "domain": "Finance",
+          "source": "arXiv math.PR",
+          "authors": "Erhan Bayraktar, Shuoqing Deng, Daxin Huang",
+          "url": "https://arxiv.org/abs/2612.50578v1",
+          "motif": "engraved geometric scale",
+          "brief": [
+            "Researchers establish a coupled Brenier-Strassen decomposition for one-period price-impact martingale optimal transport, transforming liquidity-constrained superhedging into a sequential two-stage transport problem.",
+            "For sufficiently small price impact under martingale Spence-Mirrlees conditions, the optimal coupling and dual superhedging strategies collapse into a solvable system of coupled ordinary differential equations governed by an adjusted payoff exchange inequality."
+          ],
+          "expanded": [
+            "Bayraktar, Deng, and Huang establish an analytical structure for one-period price-impact martingale optimal transport, replacing frictionless martingale assumptions with convex penalties on trading-induced price deviations. The paper proves that robust model-independent pricing under market impact decomposes into an initial monotone transport map followed by a martingale coupling.",
+            "The methodology advances the Gozlan-Juillet decomposition by resolving a bidirectional dependency: the initial monotone transport dictates the terminal payoff of the subsequent martingale phase, while the value of that martingale coupling retroactively determines the intermediate probability law. The authors enforce this equilibrium via a newly formulated exchange inequality that acts as a generalized monotonicity principle on the impact-adjusted payoff.",
+            "Under structural dispersion conditions and the classical martingale Spence-Mirrlees condition, the coupled optimization resolves into a closed system of ordinary differential equations. This derivation directly generalizes the benchmark Henry-Labordere and Touzi framework from frictionless transport to nonlinear liquidity-drag regimes, establishing existence and uniqueness for sufficiently small impact parameters.",
+            "The formulation quantifies the exact premium required to insulate option writers against endogenous feedback loops, where hedging activity directly alters underlying spot prices. By embedding execution friction directly into the transport cost, the model removes the asymptotic divergence typically observed when applying frictionless superhedging bounds to illiquid order books.",
+            "This proof breaks the reliance on idealized non-arbitrage bounds that systematically misprice options in thin markets. It enables risk desks to compute mathematically sharp, model-independent superhedges under localized market impact using low-overhead numerical ODE integration rather than high-dimensional non-convex optimization."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
