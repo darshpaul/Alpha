@@ -6893,6 +6893,171 @@
           ]
         }
       ]
+    },
+    "01 02 27": {
+      "10AM": [
+        {
+          "id": "hf:2612.49296",
+          "headline": "Value dropout stabilizes minute scale video generation",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Zanwei Zhou, Yizhen Zhang, Xijun Wang",
+          "url": "https://arxiv.org/abs/2612.49296",
+          "motif": "hourglass sand engraving",
+          "brief": [
+            "Autoregressive video generators suffer from compounding temporal drift because imperfect historical key-value states pollute downstream predictions. Naive methods that drop historical tokens during training destabilize the network, as omitting keys shifts the softmax normalizer and static masking permanently starves the denoiser of critical past frames.",
+            "Dropout Forcing resolves this divergence by retaining all historical keys to maintain exact attention distributions while applying inverted dropout exclusively to historical values, resampled at each denoising step. This unbiased regularization trains the model to withstand partial context, enabling direct historical key-value token pruning at inference to cut per-chunk latency by 11.1% across 60- and 240-second runs."
+          ],
+          "expanded": [
+            "Autoregressive diffusion models generate long-horizon video by conditioning on previously synthesized frames via cached key-value states. While this architectural design enforces temporal continuity, early generation artifacts become locked into context memory, triggering compounding distribution shift and catastrophic visual degradation over horizons exceeding 60 seconds.",
+            "Direct historical token ablation during training fails due to structural mathematical distortion. Dropping keys alters the attention softmax denominator, introducing systematic bias into attention allocations, while applying static dropout masks across all denoising steps permanently blinds downstream steps to specific temporal slices. Dropout Forcing preserves all keys in the softmax to leave routing unchanged, applying standard inverted dropout strictly to historical values and resampling masks dynamically at every individual diffusion step to preserve expected attention outputs.",
+            "Evaluated across Self Forcing, Causal Forcing, and LongLive frameworks, the architecture sustained structural fidelity and motion dynamics through 60-second and 240-second generations. Because the training phase actively forces tolerance to missing historical content, the inference pipeline can discard historical key-value pairs without performance degradation, yielding an 11.1% reduction in per-chunk inference latency alongside higher temporal consistency scores.",
+            "The findings indicate that temporal coherence in autoregressive video synthesis does not require dense contextual value preservation, provided temporal alignment keys remain available. By treating value tokens as stochastically dropable signals, the model learns to interpolate missing temporal dynamics rather than over-indexing on corrupted high-frequency pixel histories.",
+            "The framework eliminates the computational trade-off between temporal window length and inference throughput in autoregressive video models. By proving that inference-time key-value cache pruning can enhance rather than degrade synthesis quality after unbiased regularization, it enables minute-scale continuous generation pipelines to operate on substantially smaller hardware memory footprints."
+          ]
+        },
+        {
+          "id": "hf:2612.48314",
+          "headline": "Executable Programs Align Multimodal Generation With Structured Inputs",
+          "domain": "AI",
+          "source": "arXiv / HF (9\u2191)",
+          "authors": "Yanlin Li, Hongzhan Lin, Meng Luo",
+          "url": "https://arxiv.org/abs/2612.48314",
+          "motif": "architectural blueprint engraving",
+          "brief": [
+            "Contemporary omni-modal artificial intelligence systems bifurcate understanding and synthesis, relying either on semantically misaligned unified weights or loose natural-language prompt pipelines that drift across generative distributions. UniPR replaces heuristic prompt chaining and raw token autoregression with an executable intermediate programmatic representation, decoupling high-level semantic specification from modality-specific rendering code.",
+            "The architecture operates training-free via a single frozen multimodal foundation model serving as both decompiler and compiler. Incoming multimodal streams are decompiled into a declarative schema encoding entities, temporal events, and relational constraints, which downstream execution blocks compile into synchronized audio, image, and text outputs, maintaining strict semantic invariance across iterative editing turns."
+          ],
+          "expanded": [
+            "Omni-modal machine intelligence requires mutual semantic consistency between comprehension and generation across arbitrary input-output combinations. Existing end-to-end models exhibit semantic misalignment due to shared latent vector compromises, whereas multi-agent routing frameworks pass unstructured natural language prompts that delegate unspecified details to stochastic generative priors. UniPR resolves this structural gap by designating executable programmatic logic as the common intermediate format for both multimodal parsing and generation.",
+            "The UniPR architecture partitions content into two distinct strata: a declarative layer that binds structured facts, discrete entities, spatial-temporal relations, and execution schedules, followed by an imperatively defined realization layer that renders target modalities via deterministic code calls and generative model invocations. A single pretrained multimodal model operates as a bidirectional bridge, decompiling heterogeneous multi-turn inputs into unified programs and compiling revised scripts back into coordinated outputs without parameter tuning.",
+            "Empirical evaluations show UniPR matches the perceptual output quality of specialized generative stacks while exceeding current end-to-end multimodal systems in alignment accuracy and cross-modal synergy. By routing continuous representations through discrete, structured schemas, the framework preserves identity invariants, temporal synchrony, and relational constraints across extended conversational turns and cross-modal translations without the semantic drift endemic to pure text prompting.",
+            "Establishing executable code as the semantic transport layer decouples multimodal capability from brute-force joint pretraining. Inference pipelines transition from probabilistic black-box generation to inspectable compilation sequences, allowing direct unit-testing, deterministic constraint enforcement, and selective intervention on entities or attributes prior to asset rendering. Compute allocation shifts from training unified omni-modal weights toward lightweight symbolic mediation between specialized foundation models.",
+            "The framework breaks the prevailing assumption that native end-to-end multimodal tokenization is required to achieve coherent omni-modal synergy. It enables fully auditable, stateful generation pipelines capable of precise local edits, multi-turn programmatic diffing, and deterministic content replication across disparate generative engines, converting erratic diffusion and autoregressive sampling into an addressable, runtime-executable compiler pipeline."
+          ]
+        },
+        {
+          "id": "arxiv:2612.49985v1",
+          "headline": "Asymmetric trend feedback alters Hawkes process stability limits",
+          "domain": "Finance",
+          "source": "arXiv q-fin.TR",
+          "authors": "Jan Novotny",
+          "url": "https://arxiv.org/abs/2612.49985v1",
+          "motif": "fractured bronze scale",
+          "brief": [
+            "Quadratic Hawkes processes driven by directional price trends exhibit structural instability governed by a principal eigenvalue rather than simple parameter sums. When upward and downward trends trigger volatility at asymmetric rates, critical endogeneity thresholds decouple from linear mass and vary strictly with the ratio of kernel decay times.",
+            "Market jump-escape barriers scale inversely with quadratic feedback intensity, decaying toward a dilogarithm limit during feedback-dominated regimes. Empirical validation on Dukascopy tick data across 18 currency weeks confirms a 0.33-second continuation kernel combined with a slow quadratic feedback term consistently outperforms standard exponential specifications."
+          ],
+          "expanded": [
+            "Microstructural self-excitation models historically treat positive and negative price momentum symmetrically when estimating systemic endogeneity. Integrating sign-dependent quadratic Zumbach feedback into Hawkes point processes reveals that stationarity depends on the negativity of a principal matrix eigenvalue rather than linear Hawkes mass sums. Under unequal directional coefficients, the critical boundary for explosive activity shifts as a direct function of memory decay rate ratios, making stability inherently timescale-dependent.",
+            "The analytical framework establishes necessity and sufficiency for stationary distributions using shifted cut-off sub-solutions on single-exponential kernels with unpredictable unit signs. Large-deviation theory characterizes systemic rupture via the action functional of the underlying jump process. Empirical estimation utilizes public tick-level Dukascopy foreign exchange order streams for GBPUSD and USDJPY across 18 calendar weeks, filtered at a 0.5-pip event horizon, evaluated against novel kink tests and variance-burst-robust symmetry metrics.",
+            "In all 18 analyzed FX weeks, adding a slow quadratic feedback term improves likelihood fits over standard linear self-excitation. High-frequency price continuation exhibits a sharp 0.33-second kernel memory, decisively outperforming single- and double-exponential baseline kernels. When feedback dominates baseline arrival rates at the crash boundary, the structural escape barrier decays as the reciprocal of the feedback parameter, converging to a dilogarithm limiting distribution.",
+            "Directional asymmetry breaks the classical invariance of endogeneity metrics across aggregation horizons. Because the stability eigenvalue integrates the ratio of fast transaction-level memory to slow trend-accumulation decay, sudden liquidity shifts alter the distance to critical reflexivity without requiring an increase in total traded volume. The sign split implies downward cascading liquidations can cross stationarity boundaries even when aggregate linear Hawkes parameters indicate an ostensibly stable market.",
+            "The model invalidates standard symmetric Hawkes calibrations used in high-frequency market making and real-time margin computation, which consistently misjudge tail risk by averaging directional feedback. In their place, it establishes an operational testing architecture that remains size-valid under extreme volatility bursts, enabling risk engines to compute precise escape times and position liquidation barriers directly from asymmetric high-frequency order flow."
+          ]
+        },
+        {
+          "id": "hf:2612.49973",
+          "headline": "Targeted post-training automates scientific ablation experiment design",
+          "domain": "AI",
+          "source": "arXiv / HF (28\u2191)",
+          "authors": "Cai Xu, Zheyuan Yang, Yilun Zhao",
+          "url": "https://arxiv.org/abs/2612.49973",
+          "motif": "brass dividers engraving",
+          "brief": [
+            "Causal validation in empirical machine learning relies on ablation studies, but designing valid counterfactual controls requires identifying isolated targets and constructing strict negative baselines. Current foundational models consistently fail to synthesize complete experimental protocols due to omitted procedural context in published papers and weak causal isolation logic.",
+            "ABForge addresses this limitation via an asymmetric post-training framework that pairs a task-constrained generator with a full-paper auditor to reconstruct missing experimental steps and synthesize step-by-step reasoning traces. Supervised fine-tuning and reinforcement learning over these traces allow an 8-billion parameter model to exceed the experimental synthesis performance of substantially larger open-weights models."
+          ],
+          "expanded": [
+            "Empirical scientific progress depends on isolating the exact structural drivers of an algorithm's performance, yet automated agents routinely fail to design valid ablation protocols. Researchers from Peking University, Tsinghua, and UIUC introduce ABForge, a post-training framework that decouples experimental design into ablation objective identification and ablation experiment synthesis, targeting the automated generation of controlled comparative baselines.",
+            "The data engine operates by parsing existing literature to recover complete experimental specifications that original papers leave underspecified. A generator model receives only partial task inputs to propose an ablation, while an auditor model with access to the unredacted source paper critiques omissions and protocol flaws. These verified trajectories are used to fine-tune Qwen-3-8B via supervised fine-tuning followed by Group Relative Policy Optimization (GRPO) using target-specific rubric rewards.",
+            "Benchmarking on Ablation-Eval\u2014a curated suite of 1,000 expert-annotated papers\u2014demonstrates that ABForge-8B outperforms all prior open-source systems on a 200-instance evaluation split. Objective identification scores rose from 45.8 to 59.2, while experiment synthesis advanced from 51.8 to 67.8. Removing the asymmetric audit critique loop triggered a 10.3-point decline in experiment synthesis, confirming that dual-agent adversarial reconstruction provides the primary performance signal.",
+            "The findings indicate that scientific reasoning can be systematized via post-training on asymmetric information games without requiring direct environment execution or wet-lab validation loops. Omniscient retrospective auditing forces the generator to anticipate confounders, embedding counterfactual reasoning directly into parameter weights rather than depending on sprawling, unstructured chain-of-thought prompting.",
+            "This methodology bypasses the assumption that automated hypothesis verification requires frontier-scale proprietary architectures. By operationalizing literature-grounded audit loops, research teams can deploy specialized local models to automate experimental sanity-checking, flag uncontrolled variables in peer review, and construct rigorous ablation suites for novel machine learning models prior to compute-heavy training runs."
+          ]
+        },
+        {
+          "id": "arxiv:2612.47527v1",
+          "headline": "Portfolio reallocation dominates leverage limits against correlation shocks",
+          "domain": "Finance",
+          "source": "arXiv q-fin.PM",
+          "authors": "William S. Smyth",
+          "url": "https://arxiv.org/abs/2612.47527v1",
+          "motif": "iron balance engraving",
+          "brief": [
+            "Protecting minimum-variance portfolios against worst-case residual correlations via asset reallocation structurally dominates gross leverage compression, delivering identical or superior risk protection at strictly lower baseline variance penalties.",
+            "Because marginal insurance costs scale quadratically under weight reallocation compared to linearly under binding gross exposure limits, reallocation halved worst-case variance across 80% of US equity test periods while lowering out-of-sample realized variance by roughly 30%."
+          ],
+          "expanded": [
+            "Minimum-variance portfolio optimization remains inherently fragile to estimation noise in residual correlation matrices, where off-diagonal pairwise relationships turn maximally adverse while asset-level volatilities and benchmark covariances remain static. Institutional risk frameworks routinely counter this vulnerability by reducing aggregate gross leverage limits. Structural asset reallocation within existing gross exposure constraints consistently matches or exceeds the risk mitigation achievable via deleveraging, without demanding equivalent sacrifices in baseline expected variance.",
+            "The analytical framework derives a deterministic closed-form upper bound for worst-case portfolio variance under adversarial correlation matrices, circumventing non-convex numerical search procedures while establishing rigorous guarantees of portfolio optimality. The trade-off is evaluated by pricing protection, defined as the percentage increase in estimated portfolio variance accepted to reduce worst-case variance. This optimization methodology was benchmarked empirically against standard gross exposure tightening across historical United States equity market regimes.",
+            "The marginal price of protection under asset reallocation scales with the square of the protection obtained, ensuring that initial tiers of tail insulation carry near-zero variance penalties. Conversely, a levered portfolio subject to gross tightening pays a cost strictly proportional to protection. In US equity allocations, reallocation achieved a 50% reduction in worst-case variance across 80% of decision cycles, whereas gross tightening attained that reduction threshold in fewer than 10% of cases. Where reallocation halved worst-case variance, realized portfolio variance dropped by approximately 30%.",
+            "Relying on gross exposure cuts to mitigate correlation breakdown introduces systematic performance drag and unnecessary turnover. Mandating aggregate deleveraging during market stress forces indiscriminate asset liquidations and forfeits structural alpha. Because reallocation absorbs residual correlation risk by reorganizing constituent weights rather than compressing balance sheet capacity, funds maintain full factor exposure while insulating downside variance against cluster-risk contagion.",
+            "The deterministic formula eliminates the computational overhead of iterative matrix re-optimization in robust portfolio construction, permitting real-time correlation stress testing within high-frequency risk systems. Practically, these findings invalidate the standard practice of using gross leverage limits as the primary defensive mechanism against correlation uncertainty, demonstrating that robust downside protection is achieved more efficiently through targeted residual weight redistribution."
+          ]
+        },
+        {
+          "id": "arxiv:2612.50130v1",
+          "headline": "Transaction Costs Restore Equilibrium Against Predatory Back Runners",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Shuoqing Deng, Xihao He, Zhichao Luo",
+          "url": "https://arxiv.org/abs/2612.50130v1",
+          "motif": "shadowed chess players",
+          "brief": [
+            "Continuous-time Kyle-Back models break when a predatory back-runner observes real-time order flow, generating mathematical non-existence in classical linear-Gaussian equilibria. Enforcing quadratic transaction costs penalizes trading velocity and successfully suppresses explosive feedback loops, restoring a unique Nash equilibrium under sufficiently noisy order-flow leakage.",
+            "Equilibrium viability relies on execution friction dampening the adversary's instantaneous parasitic tracking rate. In the weak-signal regime, greater signal precision initially slows price discovery as the informed trader aggressively throttles early execution, though terminal price informativeness rises. Lower transaction costs increase back-runner aggregate net extraction while accelerating the decay of their informational advantage before maturity."
+          ],
+          "expanded": [
+            "Naive continuous-time extensions of informed trading games fail because unconstrained, zero-friction front-running and back-running destroy linear-Gaussian market stability. Deng, He, and Luo establish that adding quadratic transaction costs regularizes trader response functions, formally restoring Nash equilibrium existence in continuous Kyle-Back environments where an informed trader is monitored by a parasitic adversary.",
+            "The authors formulate a finite-horizon continuous market comprising a competitive market maker, a primary informed trader holding terminal asset information, and an adversary observing the primary trader's volume corrupted by independent Brownian noise. The resulting stochastic differential game reduces to a tightly coupled system of forward-backward ordinary differential equations that parameterize pricing sensitivity alongside the dynamic trading intensities of both agents.",
+            "The forward-backward ODE system guarantees a regular solution across all strictly positive signal precisions, collapsing to a unique linear-Gaussian Nash equilibrium when signal precision remains below an explicit bounded threshold. In this weak-leakage regime, enhanced surveillance precision counterintuitively depresses the rate of early-stage price discovery due to structural order-shading by the informed trader, yet yields superior terminal price accuracy at horizon end.",
+            "Shifting the transaction cost coefficient alters the division of market rents and informational decay. When signal precision is small, lowering execution penalties expands the back-runner's expected net dollar profit through higher tactical volume, but paradoxically destroys their terminal informational edge faster as aggressive position accumulation impounds private order data into public market quotes prematurely.",
+            "The proof invalidates prior assumptions that continuous order flow sniffing inevitably forces market collapse absent discrete-time batching mechanisms. The framework equips quantitative market makers and alternative execution venues with formal parametric boundaries to calibrate quadratic inventory fees, thereby neutralising predatory latency arbitrage without terminating continuous price discovery."
+          ]
+        },
+        {
+          "id": "arxiv:2612.49526v1",
+          "headline": "Latent vitality depletion dictates optimal retirement timing",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Criscent Birungi, Cody Hyndman",
+          "url": "https://arxiv.org/abs/2612.49526v1",
+          "motif": "broken hourglass engraving",
+          "brief": [
+            "Traditional lifecycle finance relies on deterministic age-indexed mortality curves, mispricing personal longevity risk and miscalculating optimal retirement timing. Replacing age tables with a continuous stochastic health reserve\u2014where mortality represents a first-passage-time default\u2014reveals that health volatility directly drives late-career labor withdrawal and front-loads capital depletion.",
+            "Formulated as a two-dimensional variational inequality governing consumption, labor, and irreversible annuitization, the framework resolves optimal controls via frozen-flow Hamilton-Jacobi-Bellman approximations. Increased vitality variance accelerates consumption and contracts labor supply, establishing an explicit wealth floor beneath which irreversible annuity purchase is mathematically suboptimal."
+          ],
+          "expanded": [
+            "Standard lifecycle asset allocation models evaluate longevity risk using deterministic actuarial tables, ignoring personalized stochastic variations in health degradation. Birungi and Hyndman replace static Gompertz-Makeham mortality laws with a latent vitality process, modeling death as the exact moment a stochastic health reserve drops to zero. This first-hitting-time mechanism couples mortality hazard dynamically to individual biological states rather than chronological age, radically altering the endogenous timing of retirement and annuitization.",
+            "The economic agent maximizes expected discounted utility across habit-adjusted consumption and leisure, operating under concurrent financial market risk and biological depletion. The control problem translates into a two-dimensional variational inequality with an optimal stopping boundary for irreversible annuity conversion. By freezing the non-linear flow terms within the reduced Hamilton-Jacobi-Bellman equation, the authors derive analytical continuation proxies that yield closed-form policy functions for consumption, labor supply, and the standard separable Merton equity share.",
+            "Higher volatility in the vitality process steepens the consumption schedule and curtails labor supply at identical wealth and health reserves. This consumption surge peaks when vitality is critically depressed, as impending mortality lowers the subjective value of future asset preservation. The model defines a closed-form lower bound on the wealth-to-vitality ratio necessary to trigger optimal annuitization, proving that low-vitality individuals face adverse selection pricing that renders early private annuitization inefficient.",
+            "Because annuity pricing and eligibility scale directly with instantaneous vitality, health shocks transmit instantaneously into capital market decisions. Labor income acts as an uncollateralized internal annuity during working life, but accelerating health depreciation rapidly collapses labor capacity precisely when precautionary savings are most vulnerable. Consequently, fixed statutory retirement ages misallocate human capital by penalizing high-vitality workers while forcing biologically depleted cohorts into market insolvency before annuitization thresholds can be cleared.",
+            "The framework breaks conventional life-cycle financial advisory algorithms that calibrate asset decumulation purely on chronological life expectancy. It enables institutional insurers and defined-contribution pension systems to underwrite personalized, vitality-contingent tontines and longevity derivatives based on real-time biological telemetry. Structuring pension access around observable vitality rather than calendar age aligns public safety nets with actual solvency thresholds, eliminating structural under-annuitization across high-variance demographic strata."
+          ]
+        },
+        {
+          "id": "arxiv:2612.48194v1",
+          "headline": "Endogenous waiting times reshape optimal swing option exercise",
+          "domain": "Finance",
+          "source": "arXiv q-fin.MF",
+          "authors": "Mustapha Regragui, Mich\u00e8le Vanmaele, Fred Espen Benth",
+          "url": "https://arxiv.org/abs/2612.48194v1",
+          "motif": "brass pendulum engraving",
+          "brief": [
+            "Classical commodity swing options assume fixed or zero refractory periods between exercises, failing to reflect physical operational realities. Incorporating path-dependent waiting constraints that fluctuate based on prior exercise decisions converts the valuation problem into a coupled system of partial integro-differential equations and quasi-variational inequalities (PIDE-QVI) governed by Markovian jump-diffusions.",
+            "The formulation establishes existence, uniqueness, and a comparison principle for viscosity solutions under non-local jump operators. Valuing these instruments via the Dynamic Chebyshev method eliminates standard Monte Carlo dimensionality bottlenecks, directly mapping how state-dependent delays compress exercise boundaries and alter optimal dispatch thresholds in volatile power markets."
+          ],
+          "expanded": [
+            "Energy swing options inherently manage volumetric flexibilities across power and gas grids, yet prevailing pricing models decouple exercise history from downstream physical constraints. Introducing waiting times that scale with the magnitude or frequency of prior extraction rights forces optimal stopping boundaries to depend non-linearly on remaining operational capacity, exposing structural mispricing in contracts featuring turbine thermal recovery limits or pipeline pressure recharge periods.",
+            "The underlying spot price dynamics are defined via a Markovian jump-diffusion process to capture baseline mean reversion alongside Poisson-driven price discontinuities. The finite-horizon multi-exercise problem is reduced to an iterative sequence of optimal stopping problems. Each exercise right induces a coupled PIDE-QVI system with nonlocal integral terms, whose analytical tractability requires establishing the existence of viscosity solutions alongside a strict comparison principle to rule out boundary discontinuities.",
+            "Numerical resolution relies on the Dynamic Chebyshev interpolation algorithm rather than conventional regression-based Monte Carlo. Chebyshev polynomial expansions across the jump-diffusion state space maintain exponential spatial convergence. The quantitative output demonstrates that exercise boundaries exhibit discontinuous shifts: short-term price spikes that justify exercise under fixed delays are systematically rejected when subsequent waiting penalties risk stranding capacity during multi-day grid stress events.",
+            "For merchant power plants and commodity trading desks, these dynamics structurally depress the realized value of high-frequency low-volume exercise policies. Constant-wait heuristics systematically overestimate intrinsic optionality by ignoring the opportunity cost of forced inaction. Factoring in state-dependent constraints shifts optimal dispatch strategies away from opportunistic micro-arbitrage and toward tail-risk hedging during severe supply shocks.",
+            "This methodology breaks traditional Longstaff-Schwartz least-squares regressions, which degenerate when backward induction depends on exercise-dependent non-Markovian delays. It enables utility desks and structured originators to engineer exact bilateral swing contracts tied to strict physical plant constraints\u2014such as cooling cycles and ramp rates\u2014without applying ad hoc empirical risk markdowns."
+          ]
+        }
+      ],
+      "8PM": []
     }
   }
 }
